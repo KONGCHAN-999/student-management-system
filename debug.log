@@ -1,0 +1,1634 @@
+INFO 2024-05-22 15:45:09,656 Watching for file changes with StatReloader
+INFO 2024-05-22 15:45:53,135 D:\MYFinal_SCHOOL\Django-School-Management-System-master\school_app\settings.py changed, reloading.
+INFO 2024-05-22 15:45:54,085 Watching for file changes with StatReloader
+INFO 2024-05-22 15:46:18,504 D:\MYFinal_SCHOOL\Django-School-Management-System-master\school_app\settings.py changed, reloading.
+INFO 2024-05-22 15:46:19,286 Watching for file changes with StatReloader
+ERROR 2024-05-22 15:46:23,136 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: corecode_academicsession
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.get(current=True)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: corecode_academicsession
+ERROR 2024-05-22 15:46:23,184 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\middleware.py", line 48, in process_response
+    if request.session.get_expire_at_browser_close():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 285, in get_expire_at_browser_close
+    if (expiry := self.get("_session_expiry")) is None:
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 68, in get
+    return self._session.get(key, default)
+           ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+                          ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-05-22 15:46:23,188 "GET / HTTP/1.1" 500 165290
+INFO 2024-05-22 15:47:23,941 "GET / HTTP/1.1" 302 0
+INFO 2024-05-22 15:47:23,988 "GET /accounts/login/?next=/ HTTP/1.1" 200 3981
+INFO 2024-05-22 15:47:24,006 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,011 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,018 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,019 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,019 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,020 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,025 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,026 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,026 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,031 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,032 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:47:24,146 "GET /static/dist/img/login.png HTTP/1.1" 200 144918
+INFO 2024-05-22 15:47:24,150 "GET /static/dist/css/login-page.css HTTP/1.1" 200 8610
+INFO 2024-05-22 15:47:24,405 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-05-22 15:48:32,759 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-05-22 15:48:32,813 "GET / HTTP/1.1" 200 9290
+INFO 2024-05-22 15:48:32,832 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 15:48:32,834 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+INFO 2024-05-22 15:48:32,941 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-05-22 15:48:40,976 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 15:48:41,565 "GET /finance/list/ HTTP/1.1" 200 9925
+INFO 2024-05-22 15:48:42,034 "GET /result/create/ HTTP/1.1" 200 10386
+INFO 2024-05-22 15:48:42,397 "GET /result/edit-results/ HTTP/1.1" 200 10104
+INFO 2024-05-22 15:48:42,670 "GET /result/view/all HTTP/1.1" 200 8834
+INFO 2024-05-22 15:48:43,688 "GET /session/list/ HTTP/1.1" 200 11598
+INFO 2024-05-22 15:48:45,555 "GET /term/list/ HTTP/1.1" 200 12231
+INFO 2024-05-22 15:48:47,355 "GET /subject/list/ HTTP/1.1" 200 11397
+INFO 2024-05-22 15:48:48,080 "GET /result/create/ HTTP/1.1" 200 10386
+INFO 2024-05-22 15:48:48,537 "GET /finance/list/ HTTP/1.1" 200 9925
+INFO 2024-05-22 15:48:48,987 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 15:48:49,456 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 15:48:53,220 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 15:48:54,290 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 15:48:54,924 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 15:48:55,798 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 15:49:00,937 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 271, in post
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 6, in site_defaults
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 15:49:00,943 "POST /current-session/ HTTP/1.1" 500 124974
+ERROR 2024-05-22 15:49:03,587 Internal Server Error: /student/list
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 15:49:03,588 "GET /student/list HTTP/1.1" 500 73174
+ERROR 2024-05-22 15:49:05,252 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 15:49:05,253 "GET /staff/list/ HTTP/1.1" 500 73161
+INFO 2024-05-22 16:01:42,723 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\models.py changed, reloading.
+INFO 2024-05-22 16:01:43,604 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:02:07,069 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:07,071 "GET /staff/list/ HTTP/1.1" 500 73298
+ERROR 2024-05-22 16:02:07,722 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:07,723 "GET /staff/list/ HTTP/1.1" 500 73298
+ERROR 2024-05-22 16:02:07,899 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:07,900 "GET /staff/list/ HTTP/1.1" 500 73298
+ERROR 2024-05-22 16:02:08,075 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:08,077 "GET /staff/list/ HTTP/1.1" 500 73298
+ERROR 2024-05-22 16:02:15,363 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:15,364 "GET /staff/list/ HTTP/1.1" 500 73161
+ERROR 2024-05-22 16:02:18,433 Internal Server Error: /student/list
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:02:18,434 "GET /student/list HTTP/1.1" 500 73174
+ERROR 2024-05-22 16:04:00,251 Internal Server Error: /student/list
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:00,252 "GET /student/list HTTP/1.1" 500 73311
+ERROR 2024-05-22 16:04:03,603 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:03,604 "GET /current-session/ HTTP/1.1" 500 73357
+ERROR 2024-05-22 16:04:08,670 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:08,671 "GET /current-session/ HTTP/1.1" 500 73217
+ERROR 2024-05-22 16:04:28,394 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:28,395 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:04:28,981 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:28,983 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:04:29,196 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:29,197 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:04:29,507 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:29,508 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:04:30,024 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:30,025 "GET /current-session/ HTTP/1.1" 500 73354
+INFO 2024-05-22 16:04:50,250 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:04:51,052 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:04:53,205 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 251, in get
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:53,209 "GET /current-session/ HTTP/1.1" 500 93191
+ERROR 2024-05-22 16:04:53,901 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 251, in get
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:53,902 "GET /current-session/ HTTP/1.1" 500 93191
+ERROR 2024-05-22 16:04:54,100 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 251, in get
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:54,102 "GET /current-session/ HTTP/1.1" 500 93191
+ERROR 2024-05-22 16:04:54,275 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 251, in get
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:04:54,276 "GET /current-session/ HTTP/1.1" 500 93191
+INFO 2024-05-22 16:05:31,274 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:05:32,041 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:05:34,713 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 254, in get
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 9, in site_defaults
+    "current_session": current_session.name,
+                       ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:05:34,718 "GET /current-session/ HTTP/1.1" 500 116454
+INFO 2024-05-22 16:05:47,424 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py changed, reloading.
+INFO 2024-05-22 16:05:48,199 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:05:49,645 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 254, in get
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 6, in site_defaults
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:05:49,654 "GET /current-session/ HTTP/1.1" 500 124754
+INFO 2024-05-22 16:05:57,367 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:05:58,223 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:05:58,695 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:05:58,697 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:05:59,543 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:05:59,544 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:06:14,586 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:14,587 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:06:15,252 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:15,254 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:06:15,442 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:15,443 "GET /current-session/ HTTP/1.1" 500 73354
+ERROR 2024-05-22 16:06:15,749 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py", line 10, in __call__
+    current_term = AcademicTerm.objects.get(current=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:15,750 "GET /current-session/ HTTP/1.1" 500 73354
+INFO 2024-05-22 16:06:26,855 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:06:27,593 Watching for file changes with StatReloader
+INFO 2024-05-22 16:06:28,748 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:06:30,169 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:06:31,474 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:06:32,430 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:06:33,071 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:06:33,888 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 16:06:35,921 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:35,923 "POST /current-session/ HTTP/1.1" 500 94094
+INFO 2024-05-22 16:06:38,834 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:06:39,832 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:06:40,265 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:06:41,182 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:06:41,684 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 16:06:47,779 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:47,781 "POST /current-session/ HTTP/1.1" 500 94094
+ERROR 2024-05-22 16:06:53,553 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:53,555 "POST /current-session/ HTTP/1.1" 500 94094
+ERROR 2024-05-22 16:06:57,941 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:06:57,942 "POST /current-session/ HTTP/1.1" 500 94094
+INFO 2024-05-22 16:07:27,570 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py changed, reloading.
+INFO 2024-05-22 16:07:28,380 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:07:32,159 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:07:32,162 "POST /current-session/ HTTP/1.1" 500 94094
+ERROR 2024-05-22 16:07:34,971 Internal Server Error: /student/list
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:34,973 "GET /student/list HTTP/1.1" 500 97095
+ERROR 2024-05-22 16:07:37,340 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:37,341 "GET /staff/list/ HTTP/1.1" 500 97231
+INFO 2024-05-22 16:07:40,036 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:07:40,845 Watching for file changes with StatReloader
+ERROR 2024-05-22 16:07:41,817 Internal Server Error: /staff/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:41,820 "GET /staff/list/ HTTP/1.1" 500 97231
+ERROR 2024-05-22 16:07:43,282 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 254, in get
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:43,285 "GET /current-session/ HTTP/1.1" 500 116344
+ERROR 2024-05-22 16:07:45,620 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 254, in get
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:45,622 "GET /current-session/ HTTP/1.1" 500 116344
+ERROR 2024-05-22 16:07:45,839 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 254, in get
+    return render(request, self.template_name, {"form": form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 169, in render
+    with context.bind_template(self):
+  File "C:\Users\K\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\context.py", line 254, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py", line 10, in site_defaults
+    "current_term": current_term.name,
+                    ^^^^^^^^^^^^^^^^^
+AttributeError: 'QuerySet' object has no attribute 'name'
+ERROR 2024-05-22 16:07:45,841 "GET /current-session/ HTTP/1.1" 500 116344
+INFO 2024-05-22 16:07:48,690 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py changed, reloading.
+INFO 2024-05-22 16:07:49,634 Watching for file changes with StatReloader
+INFO 2024-05-22 16:07:51,754 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:07:52,629 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:07:53,053 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:07:53,510 "GET /finance/list/ HTTP/1.1" 200 9925
+INFO 2024-05-22 16:07:53,906 "GET /result/create/ HTTP/1.1" 200 10386
+INFO 2024-05-22 16:07:54,282 "GET /result/edit-results/ HTTP/1.1" 200 10104
+INFO 2024-05-22 16:07:54,907 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:07:55,351 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:07:56,257 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 16:08:00,321 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:08:00,324 "POST /current-session/ HTTP/1.1" 500 94094
+INFO 2024-05-22 16:08:13,621 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\context_processors.py changed, reloading.
+INFO 2024-05-22 16:08:14,378 Watching for file changes with StatReloader
+INFO 2024-05-22 16:08:22,204 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:08:23,001 Watching for file changes with StatReloader
+INFO 2024-05-22 16:08:27,115 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:08:28,047 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:08:58,800 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:08:59,285 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:09:02,135 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\middleware.py changed, reloading.
+INFO 2024-05-22 16:09:02,919 Watching for file changes with StatReloader
+INFO 2024-05-22 16:09:06,886 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:09:07,317 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:09:07,842 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 16:09:09,228 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:09:09,232 "POST /current-session/ HTTP/1.1" 500 94094
+ERROR 2024-05-22 16:09:12,351 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:09:12,353 "POST /current-session/ HTTP/1.1" 500 94094
+INFO 2024-05-22 16:09:15,487 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:09:15,838 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:09:16,455 "GET / HTTP/1.1" 200 9290
+INFO 2024-05-22 16:09:17,102 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:09:19,477 "GET /result/edit-results/ HTTP/1.1" 200 10104
+INFO 2024-05-22 16:09:20,144 "GET /finance/list/ HTTP/1.1" 200 9925
+INFO 2024-05-22 16:09:20,678 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:09:39,381 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:09:40,192 Watching for file changes with StatReloader
+INFO 2024-05-22 16:09:42,589 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:09:43,646 "GET /current-session/ HTTP/1.1" 200 10609
+ERROR 2024-05-22 16:09:44,804 Internal Server Error: /current-session/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py", line 261, in post
+    "current_term": AcademicTerm.objects.get(current=True),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+apps.corecode.models.AcademicTerm.MultipleObjectsReturned: get() returned more than one AcademicTerm -- it returned 2!
+ERROR 2024-05-22 16:09:44,806 "POST /current-session/ HTTP/1.1" 500 94094
+INFO 2024-05-22 16:10:09,320 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:10:10,135 Watching for file changes with StatReloader
+INFO 2024-05-22 16:10:11,736 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:13,167 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:14,965 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:17,640 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:19,329 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:10:20,398 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:22,889 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:24,885 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:25,889 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:27,987 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:36,993 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:10:37,771 Watching for file changes with StatReloader
+INFO 2024-05-22 16:10:42,889 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:43,810 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:44,746 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:10:45,719 "GET /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:47,305 "POST /current-session/ HTTP/1.1" 200 10609
+INFO 2024-05-22 16:10:48,275 "GET /term/create/?next=current-session/ HTTP/1.1" 200 10141
+INFO 2024-05-22 16:10:54,175 "POST /term/create/?next=current-session/ HTTP/1.1" 302 0
+INFO 2024-05-22 16:10:54,297 "GET /term/list/ HTTP/1.1" 200 12704
+INFO 2024-05-22 16:10:58,813 - Broken pipe from ('127.0.0.1', 62601)
+INFO 2024-05-22 16:10:58,858 "GET /staff/list/ HTTP/1.1" 200 9684
+INFO 2024-05-22 16:10:58,883 - Broken pipe from ('127.0.0.1', 62602)
+INFO 2024-05-22 16:10:59,453 "GET / HTTP/1.1" 200 9287
+INFO 2024-05-22 16:11:00,253 "GET /current-session/ HTTP/1.1" 200 10642
+INFO 2024-05-22 16:11:03,275 "POST /current-session/ HTTP/1.1" 200 10645
+INFO 2024-05-22 16:11:04,684 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:05,476 "GET /current-session/ HTTP/1.1" 200 10645
+INFO 2024-05-22 16:11:07,293 "POST /current-session/ HTTP/1.1" 200 10645
+INFO 2024-05-22 16:11:08,130 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:08,801 "GET /current-session/ HTTP/1.1" 200 10645
+INFO 2024-05-22 16:11:10,883 "POST /current-session/ HTTP/1.1" 200 10645
+INFO 2024-05-22 16:11:13,330 "GET /session/create/?next=current-session/ HTTP/1.1" 200 10174
+INFO 2024-05-22 16:11:15,875 "POST /session/create/?next=current-session/ HTTP/1.1" 302 0
+INFO 2024-05-22 16:11:15,901 "GET /session/list/ HTTP/1.1" 200 12086
+INFO 2024-05-22 16:11:17,418 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:11:18,021 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:22,263 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:23,540 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:24,601 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:24,998 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:11:25,475 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:27,664 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:28,561 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:29,030 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:11:29,360 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:29,867 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:32,032 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:34,026 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:34,206 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:36,179 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:11:36,707 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:11:37,302 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:39,735 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:41,694 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:43,784 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:45,847 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:47,687 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:49,449 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:11:54,916 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:04,354 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:07,940 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:10,146 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:12,592 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:22,473 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:12:23,252 Watching for file changes with StatReloader
+INFO 2024-05-22 16:12:24,169 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:26,660 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:29,101 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:30,131 "GET /finance/list/ HTTP/1.1" 200 9925
+INFO 2024-05-22 16:12:30,623 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:12:31,762 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:33,879 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:35,853 "GET /student/list HTTP/1.1" 200 9946
+INFO 2024-05-22 16:12:36,506 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:39,119 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:40,393 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:41,042 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:41,456 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:41,806 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:42,180 "GET /current-session/ HTTP/1.1" 200 10676
+INFO 2024-05-22 16:12:46,651 D:\MYFinal_SCHOOL\Django-School-Management-System-master\apps\corecode\views.py changed, reloading.
+INFO 2024-05-22 16:12:47,428 Watching for file changes with StatReloader
+INFO 2024-05-22 16:12:50,989 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:52,322 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:53,199 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:54,145 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:54,631 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:55,647 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:57,688 "POST /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:58,592 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:12:59,361 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:13:00,048 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:13:00,254 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:13:00,658 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:13:00,856 "GET /current-session/ HTTP/1.1" 200 10685
+INFO 2024-05-22 16:13:02,280 "GET /term/create/?next=current-session/ HTTP/1.1" 200 10141
+INFO 2024-05-22 16:13:05,841 "POST /term/create/?next=current-session/ HTTP/1.1" 302 0
+INFO 2024-05-22 16:13:05,864 "GET /term/list/ HTTP/1.1" 200 13037
+INFO 2024-05-22 16:13:07,379 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:13:09,085 "GET /student/list HTTP/1.1" 200 9943
+INFO 2024-05-22 16:13:09,573 "GET /staff/list/ HTTP/1.1" 200 9684
+INFO 2024-05-22 16:13:11,113 "GET / HTTP/1.1" 200 9287
+INFO 2024-05-22 16:13:12,451 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:13:14,434 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:13:15,160 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:13:20,173 "POST /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:26,320 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:27,245 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:30,422 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:30,878 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:31,543 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:32,384 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:33,124 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:34,189 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:34,725 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:37,769 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:39,582 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:39,909 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:40,344 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:40,566 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:40,776 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:40,996 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:41,416 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:42,356 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:42,886 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:43,418 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:43,948 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:46,222 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:13:46,819 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:47,932 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:49,621 "POST /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:50,320 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:51,264 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:51,716 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:54,083 "POST /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:54,832 "GET /staff/list/ HTTP/1.1" 200 9687
+INFO 2024-05-22 16:13:55,631 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:13:58,834 "POST /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:14:00,077 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:14:03,578 "POST /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:14:04,483 "GET /current-session/ HTTP/1.1" 200 10721
+INFO 2024-05-22 16:14:17,288 "GET /result/view/all HTTP/1.1" 200 8834
+INFO 2024-05-22 16:14:19,531 "GET /term/list/ HTTP/1.1" 200 13111
+INFO 2024-05-22 16:14:28,742 "GET /session/list/ HTTP/1.1" 200 11941
+INFO 2024-05-22 16:14:31,172 "GET /session/2/update/ HTTP/1.1" 200 10169
+INFO 2024-05-22 16:14:33,084 "POST /session/2/update/ HTTP/1.1" 302 0
+INFO 2024-05-22 16:14:33,106 "GET /session/list/ HTTP/1.1" 200 12085
+INFO 2024-05-22 16:14:36,632 "GET /term/list/ HTTP/1.1" 200 13111
+INFO 2024-05-22 16:14:38,732 "GET /term/5/update/ HTTP/1.1" 200 10155
+INFO 2024-05-22 16:14:39,906 "POST /term/5/update/ HTTP/1.1" 302 0
+INFO 2024-05-22 16:14:39,931 "GET /term/list/ HTTP/1.1" 200 13036
+INFO 2024-05-22 16:14:45,809 "GET /staff/list/ HTTP/1.1" 200 9684
+INFO 2024-05-22 16:14:49,830 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:14:51,206 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:14:52,159 "GET /current-session/ HTTP/1.1" 200 10718
+INFO 2024-05-22 16:18:32,907 "GET /current-session/ HTTP/1.1" 200 11703
+INFO 2024-05-22 16:18:49,156 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:19:25,961 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:19:28,187 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:19:57,304 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:19,114 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:20,129 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:20,475 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:20,773 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:44,160 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:44,597 "GET /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:45,173 "POST /current-session/ HTTP/1.1" 200 11712
+INFO 2024-05-22 16:20:46,398 "GET /staff/list/ HTTP/1.1" 200 10678
+INFO 2024-05-22 16:20:47,557 "GET /student/list HTTP/1.1" 200 10937
+INFO 2024-05-22 16:20:51,362 "GET /student/list HTTP/1.1" 200 10937
+INFO 2024-05-22 16:20:51,669 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58578
+INFO 2024-05-22 16:20:51,672 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-05-22 16:20:51,673 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19724
+INFO 2024-05-22 16:20:51,674 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25780
+INFO 2024-05-22 16:20:51,684 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 686707
+INFO 2024-05-22 16:20:51,700 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13632
+INFO 2024-05-22 16:20:51,712 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5251
+INFO 2024-05-22 16:20:51,721 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 57530
+INFO 2024-05-22 16:20:51,729 "GET /static/dist/js/demo.js HTTP/1.1" 200 12616
+INFO 2024-05-22 16:20:51,737 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-05-22 16:20:51,738 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80698
+INFO 2024-05-22 16:20:51,743 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42383
+INFO 2024-05-22 16:20:51,744 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-05-22 16:20:51,758 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88145
+INFO 2024-05-22 16:20:52,092 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042446
+WARNING 2024-05-22 16:20:52,278 Not Found: /favicon.ico
+WARNING 2024-05-22 16:20:52,278 "GET /favicon.ico HTTP/1.1" 404 6202
+INFO 2024-05-22 16:20:54,118 "GET /student/list HTTP/1.1" 200 10937
+WARNING 2024-05-22 16:20:56,413 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:20:56,417 "GET /static/dist/js/adminlte.js.map HTTP/1.1" 200 113276
+INFO 2024-05-22 16:20:56,422 "GET /static/plugins/toastr/toastr.js.map HTTP/1.1" 200 25633
+INFO 2024-05-22 16:20:56,432 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js.map HTTP/1.1" 200 318045
+INFO 2024-05-22 16:20:56,484 "GET /static/dist/css/adminlte.min.css.map HTTP/1.1" 200 2149167
+INFO 2024-05-22 16:21:25,662 "GET / HTTP/1.1" 200 10281
+WARNING 2024-05-22 16:21:26,139 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:23:30,510 "GET / HTTP/1.1" 200 10283
+WARNING 2024-05-22 16:23:30,972 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:23:48,150 "GET / HTTP/1.1" 200 10285
+INFO 2024-05-22 16:24:20,821 "GET / HTTP/1.1" 200 10313
+INFO 2024-05-22 16:24:34,885 "GET / HTTP/1.1" 200 10313
+INFO 2024-05-22 16:28:54,129 "GET / HTTP/1.1" 200 10327
+INFO 2024-05-22 16:29:17,788 "GET / HTTP/1.1" 200 10343
+INFO 2024-05-22 16:29:34,871 "GET / HTTP/1.1" 200 10340
+INFO 2024-05-22 16:29:48,568 "GET /term/list/ HTTP/1.1" 200 13948
+INFO 2024-05-22 16:29:48,971 "GET /session/list/ HTTP/1.1" 200 12991
+INFO 2024-05-22 16:30:01,406 "GET /session/list/ HTTP/1.1" 200 12996
+INFO 2024-05-22 16:30:04,812 "GET /term/list/ HTTP/1.1" 200 13953
+INFO 2024-05-22 16:30:06,611 "GET /session/list/ HTTP/1.1" 200 12996
+INFO 2024-05-22 16:30:09,241 "GET /term/list/ HTTP/1.1" 200 13953
+INFO 2024-05-22 16:30:35,015 "GET /staff/list/ HTTP/1.1" 200 10742
+INFO 2024-05-22 16:31:23,524 "GET /staff/list/ HTTP/1.1" 200 10788
+INFO 2024-05-22 16:31:29,814 "GET /staff/list/ HTTP/1.1" 200 10788
+INFO 2024-05-22 16:31:46,538 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:32:20,125 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:36:29,565 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:36:30,120 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:36:30,297 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:36:30,493 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:37:31,008 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:37:31,554 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:37:31,719 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:38:24,622 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:38:25,244 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:39:20,521 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-05-22 16:40:29,528 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:41:53,315 "GET /staff/list/ HTTP/1.1" 200 10718
+WARNING 2024-05-22 16:41:53,913 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:42:01,130 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:42:01,543 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:42:04,757 "GET /staff/list/ HTTP/1.1" 200 10757
+WARNING 2024-05-22 16:42:05,146 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:43:32,211 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:43:32,855 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:43:49,012 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:43:49,568 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:44:13,649 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:44:14,173 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:44:51,604 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:44:52,193 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:45:46,557 "GET /staff/list/ HTTP/1.1" 200 10824
+WARNING 2024-05-22 16:45:47,070 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:45:56,222 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:45:56,249 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-05-22 16:45:56,252 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58578
+INFO 2024-05-22 16:45:56,253 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19724
+INFO 2024-05-22 16:45:56,255 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13632
+INFO 2024-05-22 16:45:56,255 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25780
+INFO 2024-05-22 16:45:56,259 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88145
+INFO 2024-05-22 16:45:56,261 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5251
+INFO 2024-05-22 16:45:56,264 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80698
+INFO 2024-05-22 16:45:56,265 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42383
+INFO 2024-05-22 16:45:56,266 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 57530
+INFO 2024-05-22 16:45:56,267 "GET /static/dist/js/demo.js HTTP/1.1" 200 12616
+INFO 2024-05-22 16:45:56,278 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 802734
+INFO 2024-05-22 16:45:56,287 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042446
+INFO 2024-05-22 16:45:56,321 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-05-22 16:45:56,322 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-05-22 16:45:56,546 Not Found: /favicon.ico
+WARNING 2024-05-22 16:45:56,547 "GET /favicon.ico HTTP/1.1" 404 6202
+INFO 2024-05-22 16:45:59,965 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:45:59,993 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-05-22 16:45:59,994 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19724
+INFO 2024-05-22 16:45:59,996 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25780
+INFO 2024-05-22 16:45:59,997 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58578
+INFO 2024-05-22 16:46:00,002 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5251
+INFO 2024-05-22 16:46:00,002 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13632
+INFO 2024-05-22 16:46:00,003 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88145
+INFO 2024-05-22 16:46:00,008 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80698
+INFO 2024-05-22 16:46:00,009 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42383
+INFO 2024-05-22 16:46:00,011 "GET /static/dist/js/demo.js HTTP/1.1" 200 12616
+INFO 2024-05-22 16:46:00,012 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 57530
+INFO 2024-05-22 16:46:00,017 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 802734
+INFO 2024-05-22 16:46:00,028 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042446
+INFO 2024-05-22 16:46:00,068 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-05-22 16:46:00,069 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-05-22 16:46:00,231 Not Found: /favicon.ico
+WARNING 2024-05-22 16:46:00,231 "GET /favicon.ico HTTP/1.1" 404 6202
+INFO 2024-05-22 16:46:38,768 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:46:38,800 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 803034
+INFO 2024-05-22 16:46:40,259 "GET /staff/list/ HTTP/1.1" 200 10824
+INFO 2024-05-22 16:46:40,287 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-05-22 16:46:40,288 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19724
+INFO 2024-05-22 16:46:40,288 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25780
+INFO 2024-05-22 16:46:40,292 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58578
+INFO 2024-05-22 16:46:40,296 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5251
+INFO 2024-05-22 16:46:40,298 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13632
+INFO 2024-05-22 16:46:40,299 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88145
+INFO 2024-05-22 16:46:40,303 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80698
+INFO 2024-05-22 16:46:40,305 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42383
+INFO 2024-05-22 16:46:40,306 "GET /static/dist/js/demo.js HTTP/1.1" 200 12616
+INFO 2024-05-22 16:46:40,307 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 57530
+INFO 2024-05-22 16:46:40,314 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 803034
+INFO 2024-05-22 16:46:40,323 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042446
+INFO 2024-05-22 16:46:40,365 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-05-22 16:46:40,365 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-05-22 16:46:40,518 Not Found: /favicon.ico
+WARNING 2024-05-22 16:46:40,519 "GET /favicon.ico HTTP/1.1" 404 6202
+INFO 2024-05-22 16:48:09,904 "GET /site-config HTTP/1.1" 200 11999
+INFO 2024-05-22 16:48:09,927 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 16:48:20,669 "POST /site-config HTTP/1.1" 200 12017
+INFO 2024-05-22 16:48:20,694 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 16:48:23,515 "POST /site-config HTTP/1.1" 200 12017
+INFO 2024-05-22 16:50:06,836 "GET /finance/list/ HTTP/1.1" 200 11057
+INFO 2024-05-22 16:50:06,858 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 16:50:08,382 "GET /student/list HTTP/1.1" 200 11078
+INFO 2024-05-22 16:50:09,258 "GET /student/list HTTP/1.1" 200 11078
+INFO 2024-05-22 16:50:09,892 "GET /student/list HTTP/1.1" 200 11078
+INFO 2024-05-22 16:50:15,767 "GET /site-config HTTP/1.1" 200 11994
+INFO 2024-05-22 16:50:43,313 "POST /site-config HTTP/1.1" 200 12013
+INFO 2024-05-22 16:50:43,328 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 16:50:48,063 "GET /result/edit-results/ HTTP/1.1" 200 11236
+INFO 2024-05-22 16:50:50,014 "GET /site-config HTTP/1.1" 200 11994
+INFO 2024-05-22 16:50:58,166 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:51:00,303 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:51:00,513 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:51:00,732 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:51:01,177 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:55:15,891 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-05-22 16:55:16,153 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:57:00,330 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 16:57:00,353 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-05-22 16:57:00,786 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 16:57:22,286 "POST /site-config HTTP/1.1" 200 12015
+WARNING 2024-05-22 16:57:22,718 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 17:10:38,568 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:38,589 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-05-22 17:10:39,007 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 17:10:43,692 "POST /site-config HTTP/1.1" 200 12015
+WARNING 2024-05-22 17:10:44,108 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-05-22 17:10:48,797 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:50,194 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:50,825 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:51,041 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:51,449 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:10:52,034 "POST /site-config HTTP/1.1" 200 12015
+INFO 2024-05-22 17:11:31,293 "POST /site-config HTTP/1.1" 200 12096
+INFO 2024-05-22 17:11:49,066 "POST /site-config HTTP/1.1" 200 12213
+INFO 2024-05-22 17:11:50,269 "POST /site-config HTTP/1.1" 200 12213
+INFO 2024-05-22 17:11:52,842 "POST /site-config HTTP/1.1" 200 12213
+INFO 2024-05-22 17:11:54,400 "GET /subject/list/ HTTP/1.1" 200 12529
+INFO 2024-05-22 17:11:55,648 "GET /site-config HTTP/1.1" 200 12111
+INFO 2024-05-22 17:12:05,029 "GET /site-config HTTP/1.1" 200 12030
+INFO 2024-05-22 17:12:06,383 "POST /site-config HTTP/1.1" 200 12128
+INFO 2024-05-22 17:12:12,079 "POST /site-config HTTP/1.1" 200 12128
+INFO 2024-05-22 17:12:13,170 "GET /subject/list/ HTTP/1.1" 200 12529
+INFO 2024-05-22 17:12:14,443 "GET /site-config HTTP/1.1" 200 12030
+INFO 2024-05-22 17:12:17,734 "POST /site-config HTTP/1.1" 200 12128
+INFO 2024-05-22 17:12:33,156 "GET /class/list/ HTTP/1.1" 200 12542
+INFO 2024-05-22 17:12:33,772 "GET /site-config HTTP/1.1" 200 12030
+INFO 2024-05-22 17:13:07,376 "GET /site-config HTTP/1.1" 200 12063
+INFO 2024-05-22 17:13:07,394 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-05-22 17:13:10,549 "POST /site-config HTTP/1.1" 200 12161
+INFO 2024-05-22 17:13:22,182 "POST /site-config HTTP/1.1" 200 11981
+INFO 2024-05-22 17:13:23,493 "POST /site-config HTTP/1.1" 200 11981
+INFO 2024-05-22 17:17:55,087 "POST /site-config HTTP/1.1" 200 11948
+INFO 2024-05-22 17:17:55,107 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-05-22 17:17:58,312 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870

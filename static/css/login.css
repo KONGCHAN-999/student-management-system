@@ -1,9 +1,18 @@
-.body {
-    background-color: red;
+.container_box_frist {
+    display: grid;
+    justify-content: center;
 }
 
-.conteent_back_f {
-    background-color: red;
+.box_content_l {
+    margin-top: 5rem;
+    width: 100%;
+    padding: 40px 80px;
+    box-shadow: 0 0 6px rgb(0, 0, 0, 0.2);
+}
+
+
+.validate-input{
+    margin-top: 1rem;
 }
 
 .color_bg {

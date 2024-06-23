@@ -32,15 +32,11 @@
 <body>
   <div class="limiter">
     <div class="container_box_frist">
-      <div class="wrap-login100">
-        <div class="login100-pic js-tilt" style="width: 400px;">
-          <img src="{% static 'dist/img/login.png' %}">
-        </div>
-
-        <form class="login100-form validate-form" method="post" action="{% url 'login' %}">
+      <div class="a">
+        <form class="validate-form box_content_l" method="post" action="{% url 'login' %}">
           {% csrf_token %}
           <span class="login100-form-title">
-            Lao-Krean college
+            <img src="{% static 'dist/img/images.jfif' %}">
           </span>
           <span class="error-msg">
             {% if form.errors %}

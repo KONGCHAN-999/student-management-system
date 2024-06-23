@@ -15,8 +15,8 @@ class Student(models.Model):
         max_length=10, choices=STATUS_CHOICES, default="active"
     )
     registration_number = models.CharField(max_length=200, unique=True)
-    surname = models.CharField(max_length=200)
     firstname = models.CharField(max_length=200)
+    surname = models.CharField(max_length=200)
     other_name = models.CharField(max_length=200, blank=True)
     gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
     date_of_birth = models.DateField(default=timezone.now)

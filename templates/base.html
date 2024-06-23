@@ -73,7 +73,7 @@
     <!-- Main Sidebar Container -->
     <aside class="main-sidebar sidebar-dark-primary elevation-4">
       <!-- Brand Logo -->
-      <a href="{% url 'home' %}" class="brand-link" style="text-align: center;">{{ school_name | default:"MySchool" }}</a>
+      <a href="{% url 'home' %}" class="brand-link" style="text-align: center;">Lao-Korean College</a>
 
       <!-- Sidebar -->
       <div class="sidebar">
@@ -81,6 +81,10 @@
         <!-- Sidebar Menu -->
         <nav class="mt-2">
           <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+
+
+
+            <li class="nav-header">ຈັດການຂໍ້ມູນ</li>
             <li class="nav-item">
               <a href="{% url 'student-list' %}" class="nav-link">
                 <i class="nav-icon fas fa-graduation-cap"></i>
@@ -93,61 +97,15 @@
               <a href="{% url 'staff-list' %}" class="nav-link">
                 <i class="nav-icon fas fa-users"></i>
                 <p>
+                  ຈັດການຂໍ້ມູນພະນັກງານ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'staff-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-users"></i>
+                <p>
                   ຈັດການຂໍ້ມູນອາຈານ
-                </p>
-              </a>
-            </li>
-
-            <li class="nav-header">Finance</li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Invoices
-                </p>
-              </a>
-            </li>
-            <li class="nav-header">Results</li>
-            <li class="nav-item">
-              <a href="{% url 'create-result' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Create Results
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'edit-results' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Update Results
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'view-results' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  View Results
-                </p>
-              </a>
-            </li>
-
-            <li class="nav-header">Others</li>
-            <li class="nav-item">
-              <a href="{% url 'sessions' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ປີ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'terms' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ເທີມ
-                  <i class="right"></i>
                 </p>
               </a>
             </li>
@@ -155,7 +113,32 @@
               <a href="{% url 'subjects' %}" class="nav-link">
                 <i class="nav-icon fas fa-bars"></i>
                 <p>
-                  ວິຊາຮຽນ
+                  ຂໍ້ມູນວິຊາຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'terms' %}" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຂໍ້ມູນພາກຮຽນ
+                  <i class="right"></i>
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'sessions' %}" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຂໍ້ມູນຊັ້ນຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'sessions' %}" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຂໍ້ມູນສົກຮຽນ
                 </p>
               </a>
             </li>
@@ -163,10 +146,113 @@
               <a href="{% url 'classes' %}" class="nav-link">
                 <i class="nav-icon fas fa-bars"></i>
                 <p>
-                  ຫ້ອງຮຽນ
+                  ຂໍ້ມູນຫ້ອງຮຽນ
                 </p>
               </a>
             </li>
+            <li class="nav-item">
+              <a href="{% url 'classes' %}" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຂໍ້ມູນຄ່າຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'classes' %}" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຂໍ້ມູນຜູ້ໃຊ້
+                </p>
+              </a>
+            </li>
+
+            <li class="nav-header">ຈັດການຂໍ້ມູນລົງທະບຽນ</li>
+            <li class="nav-item">
+              <a href="{% url 'create-result' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  Create ຊຳລະຄ່າຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'edit-results' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  Update ຊຳລະຄ່າຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'view-results' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  View ຂໍ້ມູນລົງທະບຽນຮຽນ
+                </p>
+              </a>
+            </li>
+
+            <li class="nav-header">ລາຍງານ</li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ການລົງທະບຽນຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ປະເມີນຜົນການຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ຂໍ້ມູນນັກຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ຂໍ້ມູນອາຈານ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ຄ້າງຈ່າຍຄ່າຮຽນ
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ຜົນການເລື່ອນຊັ້ນ
+                </p>
+              </a>
+            </li>
+            <!-- <li class="nav-header">Finance</li>
+            <li class="nav-item">
+              <a href="{% url 'invoice-list' %}" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  Invoices
+                </p>
+              </a>
+            </li> -->
+
+
             <!-- <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
                 <i class="nav-icon fas fa-copy"></i>

@@ -1,0 +1,23 @@
+.body {
+    background-color: red;
+}
+
+.conteent_back_f {
+    background-color: red;
+}
+
+.color_bg {
+    color: #FFF;
+    background-color: #264CC8;
+    font-family: Poppins-Medium;
+    font-size: 15px;
+    line-height: 1.5;
+    width: 100%;
+    height: 50px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.color_bg:hover {
+    background-color: rgba(32, 69, 190, 0.918)
+}

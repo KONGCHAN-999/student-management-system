@@ -44,6 +44,36 @@ class Student(models.Model):
 
     def get_absolute_url(self):
         return reverse("student-detail", kwargs={"pk": self.pk})
+    
+# class Students(models.Model):
+#     STATUS_CHOICES = [("active", "Active"), ("inactive", "Inactive")]
+
+#     GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
+
+#     current_status = models.CharField(
+#         max_length=10, choices=STATUS_CHOICES, default="active"
+#     )
+#     studentname = models.CharField(max_length=200, unique=True)
+#     studentsurname = models.CharField(max_length=200)
+#     age = models.CharField(max_length=200, blank=True)
+#     gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
+#     tel = models.CharField(max_length=200)
+#     village = models.CharField(max_length=200)
+#     district = models.CharField(max_length=200)
+#     country = models.CharField(max_length=200)
+#     fathername = models.CharField(max_length=200)
+#     fathersurname = models.CharField(max_length=200)
+#     fatherage = models.CharField(max_length=200)
+#     fathertel = models.CharField(max_length=200)
+
+#     class Meta:
+#         ordering = ["surname", "firstname", "other_name"]
+
+#     def __str__(self):
+#         return f"{self.surname} {self.firstname} {self.other_name} ({self.registration_number})"
+
+#     def get_absolute_url(self):
+#         return reverse("student-detail", kwargs={"pk": self.pk})
 
 
 class StudentBulkUpload(models.Model):

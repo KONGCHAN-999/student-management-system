@@ -6,46 +6,7 @@ from django.utils import timezone
 from apps.corecode.models import StudentClass
 
 
-class Student(models.Model):
-    STATUS_CHOICES = [("active", "Active"), ("inactive", "Inactive")]
-
-    GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
-
-    current_status = models.CharField(
-        max_length=10, choices=STATUS_CHOICES, default="active"
-    )
-    registration_number = models.CharField(max_length=200, unique=True)
-    firstname = models.CharField(max_length=200)
-    surname = models.CharField(max_length=200)
-    other_name = models.CharField(max_length=200, blank=True)
-    gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
-    date_of_birth = models.DateField(default=timezone.now)
-    current_class = models.ForeignKey(
-        StudentClass, on_delete=models.SET_NULL, blank=True, null=True
-    )
-    date_of_admission = models.DateField(default=timezone.now)
-
-    mobile_num_regex = RegexValidator(
-        regex="^[0-9]{10,15}$", message="Entered mobile number isn't in a right format!"
-    )
-    parent_mobile_number = models.CharField(
-        validators=[mobile_num_regex], max_length=13, blank=True
-    )
-
-    address = models.TextField(blank=True)
-    others = models.TextField(blank=True)
-    passport = models.ImageField(blank=True, upload_to="students/passports/")
-
-    class Meta:
-        ordering = ["surname", "firstname", "other_name"]
-
-    def __str__(self):
-        return f"{self.surname} {self.firstname} {self.other_name} ({self.registration_number})"
-
-    def get_absolute_url(self):
-        return reverse("student-detail", kwargs={"pk": self.pk})
-    
-# class Students(models.Model):
+# class Student(models.Model):
 #     STATUS_CHOICES = [("active", "Active"), ("inactive", "Inactive")]
 
 #     GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
@@ -53,18 +14,27 @@ class Student(models.Model):
 #     current_status = models.CharField(
 #         max_length=10, choices=STATUS_CHOICES, default="active"
 #     )
-#     studentname = models.CharField(max_length=200, unique=True)
-#     studentsurname = models.CharField(max_length=200)
-#     age = models.CharField(max_length=200, blank=True)
+#     registration_number = models.CharField(max_length=200, unique=True)
+#     firstname = models.CharField(max_length=200)
+#     surname = models.CharField(max_length=200)
+#     other_name = models.CharField(max_length=200, blank=True)
 #     gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
-#     tel = models.CharField(max_length=200)
-#     village = models.CharField(max_length=200)
-#     district = models.CharField(max_length=200)
-#     country = models.CharField(max_length=200)
-#     fathername = models.CharField(max_length=200)
-#     fathersurname = models.CharField(max_length=200)
-#     fatherage = models.CharField(max_length=200)
-#     fathertel = models.CharField(max_length=200)
+#     date_of_birth = models.DateField(default=timezone.now)
+#     current_class = models.ForeignKey(
+#         StudentClass, on_delete=models.SET_NULL, blank=True, null=True
+#     )
+#     date_of_admission = models.DateField(default=timezone.now)
+
+#     mobile_num_regex = RegexValidator(
+#         regex="^[0-9]{10,15}$", message="Entered mobile number isn't in a right format!"
+#     )
+#     parent_mobile_number = models.CharField(
+#         validators=[mobile_num_regex], max_length=13, blank=True
+#     )
+
+#     address = models.TextField(blank=True)
+#     others = models.TextField(blank=True)
+#     passport = models.ImageField(blank=True, upload_to="students/passports/")
 
 #     class Meta:
 #         ordering = ["surname", "firstname", "other_name"]
@@ -74,7 +44,35 @@ class Student(models.Model):
 
 #     def get_absolute_url(self):
 #         return reverse("student-detail", kwargs={"pk": self.pk})
+    
+class Student(models.Model):
+   
+    GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
+    
+    studentname = models.CharField(max_length=200, unique=True)
+    studentsurname = models.CharField(max_length=200)
+    age = models.CharField(max_length=50, blank=True)
+    gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
+    tel = models.CharField(max_length=100)
+    village = models.CharField(max_length=200)
+    district = models.CharField(max_length=200)
+    country = models.CharField(max_length=200)
+    ethnic = models.CharField(max_length=50)
+    email = models.CharField(max_length=50)
+    date_of_birth = models.DateField(default=timezone.now)
 
+    profileimage = models.ImageField(blank=True, upload_to="students/profile/")
+
+
+    class Meta:
+        ordering = ["studentsurname", "studentname"]
+
+    def __str__(self):
+        return f"{self.studentsurname} {self.studentname} )"
+
+    def get_absolute_url(self):
+        return reverse("student-detail", kwargs={"pk": self.pk})
+ 
 
 class StudentBulkUpload(models.Model):
     date_uploaded = models.DateTimeField(auto_now=True)

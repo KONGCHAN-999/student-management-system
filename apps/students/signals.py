@@ -17,49 +17,34 @@ def create_bulk_student(sender, created, instance, *args, **kwargs):
         reading = csv.DictReader(opened, delimiter=",")
         students = []
         for row in reading:
-            if "registration_number" in row and row["registration_number"]:
-                reg = row["registration_number"]
-                surname = row["surname"] if "surname" in row and row["surname"] else ""
-                firstname = (
-                    row["firstname"] if "firstname" in row and row["firstname"] else ""
-                )
-                other_names = (
-                    row["other_names"]
-                    if "other_names" in row and row["other_names"]
-                    else ""
-                )
-                gender = (
-                    (row["gender"]).lower() if "gender" in row and row["gender"] else ""
-                )
-                phone = (
-                    row["parent_number"]
-                    if "parent_number" in row and row["parent_number"]
-                    else ""
-                )
-                address = row["address"] if "address" in row and row["address"] else ""
-                current_class = (
-                    row["current_class"]
-                    if "current_class" in row and row["current_class"]
-                    else ""
-                )
-                if current_class:
-                    theclass, kind = StudentClass.objects.get_or_create(
-                        name=current_class
-                    )
+            if "studentname" in row and row["studentname"]:
+                studentname = row["studentname"]
+                studentsurname = row["studentsurname"] if "studentsurname" in row and row["studentsurname"] else ""
+                age = row["age"] if "age" in row and row["age"] else ""
+                gender = (row["gender"]).lower() if "gender" in row and row["gender"] else "male"
+                tel = row["tel"] if "tel" in row and row["tel"] else ""
+                village = row["village"] if "village" in row and row["village"] else ""
+                district = row["district"] if "district" in row and row["district"] else ""
+                country = row["country"] if "country" in row and row["country"] else ""
+                ethnic = row["ethnic"] if "ethnic" in row and row["ethnic"] else ""
+                email = row["email"] if "email" in row and row["email"] else ""
+                date_of_birth = row["date_of_birth"] if "date_of_birth" in row and row["date_of_birth"] else timezone.now()
 
-                check = Student.objects.filter(registration_number=reg).exists()
+                check = Student.objects.filter(studentname=studentname, studentsurname=studentsurname).exists()
                 if not check:
                     students.append(
                         Student(
-                            registration_number=reg,
-                            surname=surname,
-                            firstname=firstname,
-                            other_name=other_names,
+                            studentname=studentname,
+                            studentsurname=studentsurname,
+                            age=age,
                             gender=gender,
-                            current_class=theclass,
-                            parent_mobile_number=phone,
-                            address=address,
-                            current_status="active",
+                            tel=tel,
+                            village=village,
+                            district=district,
+                            country=country,
+                            ethnic=ethnic,
+                            email=email,
+                            date_of_birth=date_of_birth,
                         )
                     )
 
@@ -81,6 +66,6 @@ def delete_csv_file(sender, instance, *args, **kwargs):
 
 
 @receiver(post_delete, sender=Student)
-def delete_passport_on_delete(sender, instance, *args, **kwargs):
-    if instance.passport:
-        _delete_file(instance.passport.path)
+def delete_profile_image_on_delete(sender, instance, *args, **kwargs):
+    if instance.profileimage:
+        _delete_file(instance.profileimage.path)

@@ -37,8 +37,6 @@ class StudentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
         """add date picker in forms"""
         form = super(StudentCreateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["address"].widget = widgets.Textarea(attrs={"rows": 2})
-        form.fields["others"].widget = widgets.Textarea(attrs={"rows": 2})
         return form
 
 
@@ -51,12 +49,6 @@ class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
         """add date picker in forms"""
         form = super(StudentUpdateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["date_of_admission"].widget = widgets.DateInput(
-            attrs={"type": "date"}
-        )
-        form.fields["address"].widget = widgets.Textarea(attrs={"rows": 2})
-        form.fields["others"].widget = widgets.Textarea(attrs={"rows": 2})
-        # form.fields['passport'].widget = widgets.FileInput()
         return form
 
 
@@ -73,7 +65,7 @@ class StudentBulkUploadView(LoginRequiredMixin, SuccessMessageMixin, CreateView)
     success_message = "Successfully uploaded students"
 
 
-class DownloadCSVViewdownloadcsv(LoginRequiredMixin, View):
+class DownloadCSVView(LoginRequiredMixin, View):
     def get(self, request, *args, **kwargs):
         response = HttpResponse(content_type="text/csv")
         response["Content-Disposition"] = 'attachment; filename="student_template.csv"'
@@ -81,14 +73,17 @@ class DownloadCSVViewdownloadcsv(LoginRequiredMixin, View):
         writer = csv.writer(response)
         writer.writerow(
             [
-                "registration_number",
-                "surname",
-                "firstname",
-                "other_names",
+                "studentname",
+                "studentsurname",
+                "age",
                 "gender",
-                "parent_number",
-                "address",
-                "current_class",
+                "tel",
+                "village",
+                "district",
+                "country",
+                "ethnic",
+                "email",
+                "date_of_birth",
             ]
         )
 

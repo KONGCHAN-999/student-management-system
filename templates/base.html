@@ -84,8 +84,52 @@
 
 
 
-            <li class="nav-header">ຈັດການຂໍ້ມູນ</li>
-            <li class="nav-item">
+            <!-- <li class="nav-header">ຈັດການຂໍ້ມູນພື້ນຖານ</li> -->
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class="nav-icon fas fa-copy"></i>
+                <p>
+                  ຈັດການຂໍ້ມູນພື້ນຖານ
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview">
+                <li class="nav-item">
+                  <a href="{% url 'sessions' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Sessions
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'terms' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Terms
+                      <i class="right"></i>
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'subjects' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Subjects
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'classes' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Classes
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <!-- <li class="nav-item">
               <a href="{% url 'student-list' %}" class="nav-link">
                 <i class="nav-icon fas fa-graduation-cap"></i>
                 <p>
@@ -241,19 +285,11 @@
                   ຜົນການເລື່ອນຊັ້ນ
                 </p>
               </a>
-            </li>
-            <!-- <li class="nav-header">Finance</li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Invoices
-                </p>
-              </a>
             </li> -->
 
 
-            <!-- <li class="nav-item has-treeview">
+            <li class="nav-header">Finance</li>
+            <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
                 <i class="nav-icon fas fa-copy"></i>
                 <p>
@@ -296,7 +332,7 @@
                   </a>
                 </li>
               </ul>
-            </li> -->
+            </li>
             <li class="nav-item">
               <a href="{% url 'configs' %}" class="nav-link">
                 <i class="nav-icon fas fa-cog"></i>

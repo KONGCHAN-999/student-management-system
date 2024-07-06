@@ -1,6 +1,5 @@
 from django.contrib.messages.views import SuccessMessageMixin
 from django.forms import widgets
-from django.shortcuts import render
 from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
@@ -26,11 +25,9 @@ class StaffCreateView(SuccessMessageMixin, CreateView):
         """add date picker in forms"""
         form = super(StaffCreateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["date_of_admission"].widget = widgets.DateInput(
-            attrs={"type": "date"}
-        )
-        form.fields["address"].widget = widgets.Textarea(attrs={"rows": 1})
-        form.fields["others"].widget = widgets.Textarea(attrs={"rows": 1})
+        form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
+        form.fields["village"].widget = widgets.Textarea(attrs={"rows": 1})
+        form.fields["district"].widget = widgets.Textarea(attrs={"rows": 1})
         return form
 
 
@@ -43,11 +40,9 @@ class StaffUpdateView(SuccessMessageMixin, UpdateView):
         """add date picker in forms"""
         form = super(StaffUpdateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["date_of_admission"].widget = widgets.DateInput(
-            attrs={"type": "date"}
-        )
-        form.fields["address"].widget = widgets.Textarea(attrs={"rows": 1})
-        form.fields["others"].widget = widgets.Textarea(attrs={"rows": 1})
+        form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
+        form.fields["village"].widget = widgets.Textarea(attrs={"rows": 1})
+        form.fields["district"].widget = widgets.Textarea(attrs={"rows": 1})
         return form
 
 

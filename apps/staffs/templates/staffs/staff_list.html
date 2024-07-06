@@ -1,10 +1,9 @@
 {% extends 'base.html' %}
 
-{% block title %}staffs{% endblock title %}
+{% block title %}Staffs{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'staff-create' %}"><i
-    class="fas fa-plus"></i> New staff</a>
+<a class="btn btn-primary" href="{% url 'staff-create' %}"><i class="fas fa-plus"></i> New Staff</a>
 {% endblock breadcrumb %}
 
 {% block content %}
@@ -19,27 +18,26 @@
       </tr>
     </thead>
     <tbody>
-
       {% for staff in object_list %}
         <tr class='clickable-row' data-href="{% url 'staff-detail' staff.id %}">
-          <td>{{ forloop.counter}}</td>
-          <td>{{ staff.surname}} {{staff.firstname }} {{staff.other_name }}</td>
-          <td>{{ staff.get_gender_display}}</td>
-          <td>{{ staff.mobile_number}}</td>
-          <td>{{ staff.get_current_status_display}}</td>
+          <td>{{ forloop.counter }}</td>
+          <td>{{ staff.last_name }} {{ staff.first_name }}</td>
+          <td>{{ staff.get_gender_display }}</td>
+          <td>{{ staff.mobile_number }}</td>
+          <td>{{ staff.get_current_status_display }}</td>
         </tr>
       {% endfor %}
-
     </tbody>
   </table>
 {% endblock content %}
-
 
 {% block morejs %}
 <script>
    $('#stafftable').DataTable({
     select: false
-    });
+   });
+   $('.clickable-row').on('click', function() {
+      window.location = $(this).data('href');
+   });
 </script>
-
 {% endblock morejs %}

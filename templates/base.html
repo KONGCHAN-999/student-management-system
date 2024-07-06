@@ -82,23 +82,47 @@
         <nav class="mt-2">
           <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
 
-
-
-            <!-- <li class="nav-header">ຈັດການຂໍ້ມູນພື້ນຖານ</li> -->
+            <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
                 <i class="nav-icon fas fa-copy"></i>
                 <p>
-                  ຈັດການຂໍ້ມູນພື້ນຖານ
+                  Basic management
                   <i class="fas fa-angle-left right"></i>
                 </p>
               </a>
-              <ul class="nav nav-treeview">
+              <ul class="nav nav-treeview box_link_native_menu">
+
                 <li class="nav-item">
-                  <a href="{% url 'sessions' %}" class="nav-link">
+                  <a href="{% url 'student-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-graduation-cap"></i>
+                    <p>
+                      Student
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'staff-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-users"></i>
+                    <p>
+                      Member of Staff
+                    </p>
+                  </a>
+                </li>
+                
+                <li class="nav-item">
+                  <a href="{% url 'student-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-graduation-cap"></i>
+                    <p>
+                      Teacher
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'subjects' %}" class="nav-link">
                     <i class="nav-icon fas fa-bars"></i>
                     <p>
-                      Sessions
+                      Subjects
                     </p>
                   </a>
                 </li>
@@ -112,10 +136,20 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'subjects' %}" class="nav-link">
+                  <a href="{% url 'terms' %}" class="nav-link">
                     <i class="nav-icon fas fa-bars"></i>
                     <p>
-                      Subjects
+                      Year
+                      <i class="right"></i>
+                    </p>
+                  </a>
+                </li>
+
+                <li class="nav-item">
+                  <a href="{% url 'sessions' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Sessions
                     </p>
                   </a>
                 </li>
@@ -127,8 +161,25 @@
                     </p>
                   </a>
                 </li>
+                <li class="nav-item">
+                  <a href="{% url 'classes' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      Cost
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'classes' %}" class="nav-link">
+                    <i class="nav-icon fas fa-bars"></i>
+                    <p>
+                      User
+                    </p>
+                  </a>
+                </li>
               </ul>
             </li>
+
             <!-- <li class="nav-item">
               <a href="{% url 'student-list' %}" class="nav-link">
                 <i class="nav-icon fas fa-graduation-cap"></i>
@@ -288,51 +339,94 @@
             </li> -->
 
 
-            <li class="nav-header">Finance</li>
+            <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
                 <i class="nav-icon fas fa-copy"></i>
                 <p>
-                  Management
+                  Registration
                   <i class="fas fa-angle-left right"></i>
                 </p>
               </a>
-              <ul class="nav nav-treeview">
+              <ul class="nav nav-treeview box_link_native_menu">
                 <li class="nav-item">
-                  <a href="{% url 'sessions' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                  <a href="{% url 'edit-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
-                      Sessions
+                      ລົງທະບຽນຮຽນ
                     </p>
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'terms' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                  <a href="{% url 'view-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
-                      Terms
-                      <i class="right"></i>
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'subjects' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
-                    <p>
-                      Subjects
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'classes' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
-                    <p>
-                      Classes
+                      ຊຳລະຄ່າຮຽນ
                     </p>
                   </a>
                 </li>
               </ul>
             </li>
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class="nav-icon fas fa-copy"></i>
+                <p>
+                  Assessment
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+                <li class="nav-item">
+                  <a href="{% url 'edit-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      Record the score
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'view-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      Absence
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class="nav-icon fas fa-copy"></i>
+                <p>
+                  Report
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+                <li class="nav-item">
+                  <a href="{% url 'edit-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      Record the score
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'view-results' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      Absence
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+
+            <li class="nav-header"></li>
             <li class="nav-item">
               <a href="{% url 'configs' %}" class="nav-link">
                 <i class="nav-icon fas fa-cog"></i>

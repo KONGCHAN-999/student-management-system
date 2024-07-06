@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-
+{% load static %}
 
 {% block content-header %}
 <div class="card-header">
@@ -16,58 +16,68 @@
 {% endblock content-header %}
 
 {% block content %}
-    <div class="row">
-      <div class="col-sm-4">
-        <div>
-          <h3>{{ object }} </h3>
-          <h5>{{ object.current_class }} </h5>
-          <h5>{{ object.get_gender_display }} </h5>
-          <h5>{{ object.get_current_status_display }} </h5>
-        </div>
-      </div>
-      <div class="col-sm-8">
-        <div>
-          <div class="form-group border-bottom row">
-            <label class="col">
-              Date of Birth
-            </label>
-            <div class="col">
-              {{ object.date_of_birth }}
-            </div>
-          </div>
+<div class="row">
+  <div class="col-sm-4">
+    {% if object.profile_image %}
+    <img src="{{ object.profile_image.url }}" class="float-left rounded-circle mr-3"
+      style="width: 120px; height: 120px;">
+    {% else %}
+    <img src="{% static 'dist/img/avatar.png' %}" class="float-left rounded-circle mr-3"
+      style="width: 120px; height: 120px;">
+    {% endif %}
 
-          <div class="form-group border-bottom row">
-            <label class="col">
-               Mobile Number
-            </label>
-            <div class="col">
-              {{ object.mobile_number}}
-            </div>
-          </div>
-
-          <div class="form-group border-bottom row">
-            <label class="col">
-              Address
-            </label>
-            <div class="col">
-              {{ object.address }}
-            </div>
-          </div>
-          <div class="form-group border-bottom row">
-            <label class="col">
-              Comments
-            </label>
-            <div class="col">
-              {{ object.others }}
-            </div>
-          </div>
-
-        </div>
-
-      </div>
+    <div>
+      <h3>{{ object.first_name }} {{ object.last_name }}</h3>
+      <h5>{{ object.get_gender_display }}</h5>
+      <h5>{{ object.get_current_status_display }}</h5>
     </div>
+  </div>
+  <div class="col-sm-8">
+    <div>
+      <div class="form-group border-bottom row">
+        <label class="col">
+          Date of Birth
+        </label>
+        <div class="col">
+          {{ object.date_of_birth }}
+        </div>
+      </div>
 
+      <div class="form-group border-bottom row">
+        <label class="col">
+          Mobile Number
+        </label>
+        <div class="col">
+          {{ object.mobile_number }}
+        </div>
+      </div>
 
+      <div class="form-group border-bottom row">
+        <label class="col">
+          Village
+        </label>
+        <div class="col">
+          {{ object.village }}
+        </div>
+      </div>
+      <div class="form-group border-bottom row">
+        <label class="col">
+          District
+        </label>
+        <div class="col">
+          {{ object.district }}
+        </div>
+      </div>
+      <div class="form-group border-bottom row">
+        <label class="col">
+          Province
+        </label>
+        <div class="col">
+          {{ object.province }}
+        </div>
+      </div>
 
-
+    </div>
+  </div>
+</div>
 {% endblock content %}

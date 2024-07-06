@@ -1,10 +1,10 @@
 {% extends 'base.html' %}
 
-{% block title %}ຈັດການຂໍ້ມູນນັກຮຽນ{% endblock title %}
+{% block title %}Student information{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມຂໍ້ມູນນັກຮຽນ</a>
-<a class="btn btn-primary" href="{% url 'student-upload' %}"><i class="fas fa-upload"></i> ອັບໂຫຼດຂໍ້ມູນນັກຮຽນ</a>
+<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> Add student</a>
+<a class="btn btn-primary" href="{% url 'student-upload' %}"><i class="fas fa-upload"></i> Upload student</a>
 {% endblock breadcrumb %}
 
 {% block content %}
@@ -12,17 +12,17 @@
   <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
     <thead class="thead-light">
       <tr>
-        <th>ລຳດັບ</th>
-        <th>ຊື່/ນາມສະກຸນ</th>
-        <th>ເພດ</th>
-        <th>ອາຍຸ</th>
-        <th>ເບີໂທ</th>
-        <th>ບ້ານ</th>
-        <th>ເມືອງ</th>
-        <th>ແຂວງ</th>
-        <th>ຊົນເຜົ່າ</th>
-        <th>ອີເມວ</th>
-        <th>ວັນເດືອນປີເກິດ</th>
+        <th>S/N</th>
+        <th>Fullname</th>
+        <th>Gender</th>
+        <th>Age</th>
+        <th>Phone number</th>
+        <th>Village</th>
+        <th>District</th>
+        <th>Province</th>
+        <th>Ethnicity</th>
+        <th>Email</th>
+        <th>Birthday</th>
       </tr>
     </thead>
     <tbody>

@@ -1,4 +1,5 @@
 from django.urls import path
+from apps.corecode import views
 
 from .views import (
     ClassCreateView,
@@ -60,4 +61,8 @@ urlpatterns = [
         SubjectDeleteView.as_view(),
         name="subject-delete",
     ),
+    
+    #Years link
+    path("years/", views.YearListView.as_view(), name="years-list"),
+    
 ]

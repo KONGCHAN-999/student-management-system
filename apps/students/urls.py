@@ -1,21 +1,15 @@
 from django.urls import path
-
-from .views import (
-    StudentListView,
-    StudentDetailView,
-    StudentCreateView,
-    StudentUpdateView,
-    StudentDeleteView,
-    StudentBulkUploadView,
-    DownloadCSVView,
-)
+from apps.students import views
 
 urlpatterns = [
-    path('students/', StudentListView.as_view(), name='student-list'),
-    path('students/<int:pk>/', StudentDetailView.as_view(), name='student-detail'),
-    path('students/create/', StudentCreateView.as_view(), name='student-create'),
-    path('students/<int:pk>/update/', StudentUpdateView.as_view(), name='student-update'),
-    path('students/<int:pk>/delete/', StudentDeleteView.as_view(), name='student-delete'),
-    path('students/upload/', StudentBulkUploadView.as_view(), name='student-upload'),
-    path('students/download-template/', DownloadCSVView.as_view(), name='student-download-template'),
+    path('students/', views.StudentListView.as_view(), name='student-list'),
+    path('students/<int:pk>/', views.StudentDetailView.as_view(), name='student-detail'),
+    path('students/create/', views.StudentCreateView.as_view(), name='student-create'),
+    path('students/<int:pk>/update/', views.StudentUpdateView.as_view(), name='student-update'),
+    path('students/<int:pk>/delete/', views.StudentDeleteView.as_view(), name='student-delete'),
+    path('students/upload/', views.StudentBulkUploadView.as_view(), name='student-upload'),
+    path('students/download-template/', views.DownloadCSVView.as_view(), name='student-download-template'),
+    #Teacher link
+    path('teachers/', views.TeacherListView.as_view(), name='teacher-list'),
+    
 ]

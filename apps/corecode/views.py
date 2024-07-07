@@ -269,3 +269,9 @@ class CurrentSessionAndTermView(LoginRequiredMixin, View):
             AcademicTerm.objects.filter(name=term).update(current=True)
 
         return render(request, self.template_name, {"form": form})
+
+
+#Years
+class YearListView(LoginRequiredMixin, ListView):
+    model = AcademicTerm
+    template_name = "years/year_list.html"

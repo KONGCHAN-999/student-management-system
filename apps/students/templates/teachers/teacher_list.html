@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Teacher information{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> Add student</a>
+<a class="btn btn-primary" href="{% url 'student-upload' %}"><i class="fas fa-upload"></i> Upload student</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+    <thead class="thead-light">
+      <tr>
+        <th>S/N</th>
+        <th>Fullname</th>
+        <th>Gender</th>
+        <th>Age</th>
+        <th>Phone number</th>
+        <th>Village</th>
+        <th>District</th>
+        <th>Province</th>
+        <th>Ethnic</th>
+        <th>Email</th>
+        <th>Birthday</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      {% for student in object_list %}
+      <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
+        <td>{{ forloop.counter }}</td>
+        <td>{{ student.studentsurname }} {{ student.studentname }}</td>
+        <td>{{ student.get_gender_display }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.tel }}</td>
+        <td>{{ student.village }}</td>
+        <td>{{ student.district }}</td>
+        <td>{{ student.country }}</td>
+        <td>{{ student.ethnic }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.date_of_birth }}</td>
+      </tr>
+      {% endfor %}
+
+    </tbody>
+  </table>
+</div>
+{% endblock content %}
+
+{% block morejs %}
+<script>
+  $('#studenttable').DataTable({
+  });
+</script>
+{% endblock morejs %}

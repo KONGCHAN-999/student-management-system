@@ -10,7 +10,7 @@ from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
 from apps.finance.models import Invoice
 
-from .models import Student, StudentBulkUpload
+from .models import Student, Teacher, StudentBulkUpload
 
 
 class StudentListView(LoginRequiredMixin, ListView):
@@ -88,3 +88,8 @@ class DownloadCSVView(LoginRequiredMixin, View):
         )
 
         return response
+
+#Teachers
+class TeacherListView(LoginRequiredMixin, ListView):
+    model = Teacher
+    template_name = "teachers/teacher_list.html"

@@ -61,3 +61,27 @@ class StudentClass(models.Model):
 
     def __str__(self):
         return self.name
+
+
+class Year(models.Model):
+    name = models.CharField(max_length=125, unique=True)
+
+    class Meta:
+        verbose_name = "Year"
+        ordering = ["name"]
+
+    def __str__(self):
+        return self.name
+    
+    
+class CostSchool(models.Model):
+    cost_school_id = models.AutoField(primary_key=True)
+    cost = models.CharField(max_length=255)
+    session_id = models.IntegerField()
+    year_level_id = models.IntegerField()
+
+    def __str__(self):
+        return f"{self.cost} (Session: {self.session_id}, Year Level: {self.year_level_id})"
+
+    def get_absolute_url(self):
+        return reverse('costschool-detail', kwargs={'pk': self.pk})

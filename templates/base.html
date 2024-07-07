@@ -13,6 +13,7 @@
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="{% static 'plugins/fontawesome-free/css/all.min.css' %}">
   <link rel="stylesheet" href="{% static 'plugins/toastr/toastr.min.css' %}">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
   <!-- overlayScrollbars -->
   <link rel="stylesheet" href="{% static 'plugins/overlayScrollbars/css/OverlayScrollbars.min.css' %}">
   <link rel="stylesheet" href="{% static 'plugins/Datatables/datatables.min.css' %}" />
@@ -85,7 +86,7 @@
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-copy"></i>
+                <i class="nav-icon fas fa-bars"></i>
                 <p>
                   Basic management
                   <i class="fas fa-angle-left right"></i>
@@ -109,10 +110,11 @@
                     </p>
                   </a>
                 </li>
-                
+
                 <li class="nav-item">
                   <a href="{% url 'teacher-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-graduation-cap"></i>
+                    <i class="nav-icon fas fa-users"></i>
+
                     <p>
                       Teacher
                     </p>
@@ -120,7 +122,7 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'subjects' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bx-receipt'></i>
                     <p>
                       Subjects
                     </p>
@@ -128,7 +130,8 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'terms' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bx-receipt'></i>
+
                     <p>
                       Terms
                       <i class="right"></i>
@@ -137,7 +140,8 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'years-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bx-receipt'></i>
+
                     <p>
                       Year
                       <i class="right"></i>
@@ -147,7 +151,8 @@
 
                 <li class="nav-item">
                   <a href="{% url 'sessions' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bx-receipt'></i>
+
                     <p>
                       Sessions
                     </p>
@@ -155,15 +160,16 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'classes' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bx-receipt'></i>
+
                     <p>
                       Classes
                     </p>
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'classes' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                  <a href="{% url 'costschool-list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-wallet' ></i>
                     <p>
                       Cost
                     </p>
@@ -171,7 +177,7 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'classes' %}" class="nav-link">
-                    <i class="nav-icon fas fa-bars"></i>
+                    <i class='nav-icon bx bxs-user-detail'></i>
                     <p>
                       User
                     </p>
@@ -179,165 +185,6 @@
                 </li>
               </ul>
             </li>
-
-            <!-- <li class="nav-item">
-              <a href="{% url 'student-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-graduation-cap"></i>
-                <p>
-                  ຈັດການຂໍ້ມູນນັກຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'staff-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-users"></i>
-                <p>
-                  ຈັດການຂໍ້ມູນພະນັກງານ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'staff-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-users"></i>
-                <p>
-                  ຈັດການຂໍ້ມູນອາຈານ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'subjects' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນວິຊາຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'terms' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນພາກຮຽນ
-                  <i class="right"></i>
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'sessions' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນຊັ້ນຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'sessions' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນສົກຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'classes' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນຫ້ອງຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'classes' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນຄ່າຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'classes' %}" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຂໍ້ມູນຜູ້ໃຊ້
-                </p>
-              </a>
-            </li>
-
-            <li class="nav-header">ຈັດການຂໍ້ມູນລົງທະບຽນ</li>
-            <li class="nav-item">
-              <a href="{% url 'create-result' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Create ຊຳລະຄ່າຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'edit-results' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  Update ຊຳລະຄ່າຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'view-results' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  View ຂໍ້ມູນລົງທະບຽນຮຽນ
-                </p>
-              </a>
-            </li>
-
-            <li class="nav-header">ລາຍງານ</li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ການລົງທະບຽນຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ປະເມີນຜົນການຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ຂໍ້ມູນນັກຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ຂໍ້ມູນອາຈານ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ຄ້າງຈ່າຍຄ່າຮຽນ
-                </p>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="{% url 'invoice-list' %}" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ຜົນການເລື່ອນຊັ້ນ
-                </p>
-              </a>
-            </li> -->
-
 
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">

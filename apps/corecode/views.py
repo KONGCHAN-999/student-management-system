@@ -6,7 +6,7 @@ from django.shortcuts import HttpResponseRedirect, redirect, render
 from django.urls import reverse_lazy
 from django.views.generic import ListView, TemplateView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
-
+from django.views.generic import DetailView, ListView, CreateView, UpdateView, DeleteView
 from .forms import (
     AcademicSessionForm,
     AcademicTermForm,
@@ -14,6 +14,7 @@ from .forms import (
     SiteConfigForm,
     StudentClassForm,
     SubjectForm,
+    YearForm,
 )
 from .models import (
     AcademicSession,
@@ -21,6 +22,8 @@ from .models import (
     SiteConfig,
     StudentClass,
     Subject,
+    Year,
+    CostSchool,
 )
 
 
@@ -273,5 +276,45 @@ class CurrentSessionAndTermView(LoginRequiredMixin, View):
 
 #Years
 class YearListView(LoginRequiredMixin, ListView):
-    model = AcademicTerm
+    model = Year
     template_name = "years/year_list.html"
+    
+ 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context["form"] = YearForm()
+        return context
+    
+class YearsCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+    model = Year
+    form_class = YearForm
+    template_name = "corecode/mgt_form.html"
+    success_url = reverse_lazy("years")
+    success_message = "New year successfully added"
+ 
+ 
+#Cost
+
+class CostSchoolListView(ListView):
+    model = CostSchool
+    template_name = 'costschool/costschool_list.html'
+    context_object_name = 'costschools'
+
+class CostSchoolDetailView(DetailView):
+    model = CostSchool
+    template_name = 'costschool/costschool_detail.html'
+
+class CostSchoolCreateView(CreateView):
+    model = CostSchool
+    fields = '__all__'
+    template_name = 'costschool/costschool_form.html'
+
+class CostSchoolUpdateView(UpdateView):
+    model = CostSchool
+    fields = '__all__'
+    template_name = 'costschool/costschool_form.html'
+
+class CostSchoolDeleteView(DeleteView):
+    model = CostSchool
+    template_name = 'costschool/costschool_confirm_delete.html'
+    success_url = reverse_lazy('costschool-list')

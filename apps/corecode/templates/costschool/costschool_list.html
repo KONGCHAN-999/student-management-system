@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Cost Schools{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'costschool-create' %}"><i class="fas fa-plus"></i> New Cost School</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<table id="costschooltable" class="table table-bordered table-hover">
+    <thead class="thead-light">
+        <tr>
+            <th>S/N</th>
+            <th>Cost</th>
+            <th>Session ID</th>
+            <th>Year Level ID</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for costschool in costschool %}
+        <tr class='clickable-row' data-href="{% url 'costschool-detail' costschool.id %}">
+            <td>{{ forloop.counter }}</td>
+            <td>{{ costschool.cost }}</td>
+            <td>{{ costschool.session_id }}</td>
+            <td>{{ costschool.year_level_id }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock content %}
+
+{% block morejs %}
+<script>
+    $('#costschooltable').DataTable({
+        select: false
+    });
+    $('.clickable-row').on('click', function () {
+        window.location = $(this).data('href');
+    });
+</script>
+{% endblock morejs %}

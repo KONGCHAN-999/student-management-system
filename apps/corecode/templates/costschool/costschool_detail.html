@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content-header %}
+<div class="card-header">
+    <div class="card-tools">
+        <a href="#" class="btn btn-tool">Print</a>
+        <a href="{% url 'costschool-update' object.id %}" class="btn btn-tool">
+            <i class="fas fa-edit"></i>
+        </a>
+        <a href="{% url 'costschool-delete' object.id %}" class="btn btn-tool">
+            <i class="fas fa-times"></i>
+        </a>
+    </div>
+</div>
+{% endblock content-header %}
+
+{% block content %}
+<div class="row">
+    <div class="col-sm-4">
+        <div>
+            <h3>{{ object }} </h3>
+        </div>
+    </div>
+    <div class="col-sm-8">
+        <div>
+            <div class="form-group border-bottom row">
+                <label class="col">
+                    Cost
+                </label>
+                <div class="col">
+                    {{ object.cost }}
+                </div>
+            </div>
+
+            <div class="form-group border-bottom row">
+                <label class="col">
+                    Session ID
+                </label>
+                <div class="col">
+                    {{ object.session_id }}
+                </div>
+            </div>
+
+            <div class="form-group border-bottom row">
+                <label class="col">
+                    Year Level ID
+                </label>
+                <div class="col">
+                    {{ object.year_level_id }}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}

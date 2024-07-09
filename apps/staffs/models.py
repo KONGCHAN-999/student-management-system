@@ -2,6 +2,8 @@ from django.core.validators import RegexValidator, EmailValidator
 from django.db import models
 from django.urls import reverse
 from django.utils import timezone
+from apps.students.models import Teacher
+
 
 class Staff(models.Model):
     STATUS_CHOICES = [("active", "Active"), ("inactive", "Inactive")]
@@ -34,4 +36,15 @@ class Staff(models.Model):
 
     def get_absolute_url(self):
         return reverse("staff-detail", kwargs={"pk": self.pk})
+
+
+# class User(models.Model):
+#     STATUS_CHOICES = [("active", "Active"), ("inactive", "Inactive")]
+    
+#     current_status = models.CharField(max_length=10, choices=STATUS_CHOICES, default="active")
+#     teacher = models.ForeignKey(
+#         Teacher, on_delete=models.CASCADE, verbose_name="teacher"
+#     )
+#     name = models.CharField(max_length=200)
+#     password = models.CharField(max_length=200)
 

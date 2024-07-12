@@ -7395,3 +7395,1176 @@ WARNING 2024-07-12 21:11:33,257 Not Found: /student/teachers/assets/data.js
 WARNING 2024-07-12 21:11:33,261 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
 WARNING 2024-07-12 21:11:33,413 Not Found: /student/teachers/assets/scripts.js
 WARNING 2024-07-12 21:11:33,416 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:15:21,327 "GET /class/list/ HTTP/1.1" 200 17951
+WARNING 2024-07-12 21:15:21,531 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 21:15:21,536 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:15:21,693 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:15:21,695 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:15:21,837 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:15:21,838 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:15:21,964 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 21:15:21,973 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:15:22,303 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:15:22,304 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:15:22,552 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:15:22,553 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 21:15:48,538 "GET /subject/list/ HTTP/1.1" 200 17922
+WARNING 2024-07-12 21:15:48,771 Not Found: /subject/list/assets/styles.css
+WARNING 2024-07-12 21:15:48,775 "GET /subject/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:15:48,916 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:15:48,917 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:15:49,038 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:15:49,039 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:15:49,173 Not Found: /subject/list/dist/apexcharts.js
+WARNING 2024-07-12 21:15:49,180 "GET /subject/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:15:49,606 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:15:49,610 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:15:49,808 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:15:49,811 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:16:40,578 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:16:40,754 "GET /subject/list/ HTTP/1.1" 200 18375
+WARNING 2024-07-12 21:16:41,027 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:16:41,030 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:16:41,172 Not Found: /subject/list/dist/apexcharts.js
+WARNING 2024-07-12 21:16:41,173 "GET /subject/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:16:41,282 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:16:41,283 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:16:41,443 Not Found: /subject/list/assets/styles.css
+WARNING 2024-07-12 21:16:41,445 "GET /subject/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:16:41,866 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:16:41,870 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:16:42,032 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:16:42,033 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:16:45,246 "GET /subject/1/update/ HTTP/1.1" 200 16948
+WARNING 2024-07-12 21:16:45,475 Not Found: /subject/1/update/dist/apexcharts.js
+WARNING 2024-07-12 21:16:45,503 "GET /subject/1/update/dist/apexcharts.js HTTP/1.1" 404 8106
+WARNING 2024-07-12 21:16:45,631 Not Found: /subject/1/update/assets/scripts.js
+WARNING 2024-07-12 21:16:45,636 "GET /subject/1/update/assets/scripts.js HTTP/1.1" 404 8103
+WARNING 2024-07-12 21:16:45,817 Not Found: /subject/1/update/assets/styles.css
+WARNING 2024-07-12 21:16:45,821 "GET /subject/1/update/assets/styles.css HTTP/1.1" 404 8103
+WARNING 2024-07-12 21:16:45,949 Not Found: /subject/1/update/assets/data.js
+WARNING 2024-07-12 21:16:45,950 "GET /subject/1/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:16:46,241 Not Found: /subject/1/update/assets/data.js
+WARNING 2024-07-12 21:16:46,244 "GET /subject/1/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:16:46,401 Not Found: /subject/1/update/assets/scripts.js
+WARNING 2024-07-12 21:16:46,406 "GET /subject/1/update/assets/scripts.js HTTP/1.1" 404 8103
+INFO 2024-07-12 21:17:15,095 "POST /subject/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:17:15,337 "GET /subject/list/ HTTP/1.1" 200 18383
+WARNING 2024-07-12 21:17:15,609 Not Found: /subject/list/assets/styles.css
+WARNING 2024-07-12 21:17:15,618 "GET /subject/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:17:15,754 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:17:15,757 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:17:15,886 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:17:15,889 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:17:16,019 Not Found: /subject/list/dist/apexcharts.js
+WARNING 2024-07-12 21:17:16,021 "GET /subject/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:17:16,408 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:17:16,411 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:17:16,640 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:17:16,649 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:17:27,496 "GET /student/teachers/ HTTP/1.1" 200 17100
+WARNING 2024-07-12 21:17:27,726 Not Found: /student/teachers/dist/apexcharts.js
+WARNING 2024-07-12 21:17:27,736 "GET /student/teachers/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:17:27,868 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:17:27,871 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:28,006 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:17:28,007 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:28,140 Not Found: /student/teachers/assets/styles.css
+WARNING 2024-07-12 21:17:28,142 "GET /student/teachers/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:28,605 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:17:28,606 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:28,773 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:17:28,774 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:17:32,506 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:17:32,751 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:17:32,752 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:17:32,933 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:17:32,940 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:17:33,109 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:17:33,118 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:17:33,255 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:17:33,258 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:17:33,574 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:17:33,575 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:17:33,739 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:17:33,740 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:17:45,227 "GET /student/teachers/ HTTP/1.1" 200 17100
+WARNING 2024-07-12 21:17:45,442 Not Found: /student/teachers/dist/apexcharts.js
+WARNING 2024-07-12 21:17:45,445 "GET /student/teachers/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:17:45,603 Not Found: /student/teachers/assets/styles.css
+WARNING 2024-07-12 21:17:45,608 "GET /student/teachers/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:45,774 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:17:45,776 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:45,895 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:17:45,896 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:46,357 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:17:46,358 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:46,628 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:17:46,635 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:17:48,298 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:17:48,522 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:17:48,527 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:17:48,665 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:17:48,666 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:17:48,808 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:17:48,811 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:17:48,935 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:17:48,940 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:17:49,285 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:17:49,286 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:17:49,518 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:17:49,519 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:17:52,432 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:17:52,688 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:17:52,694 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:52,845 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:17:52,870 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:53,007 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:17:53,007 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:17:53,173 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:17:53,174 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:17:53,586 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:17:53,589 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:17:53,731 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:17:53,738 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:18:02,996 "GET /subject/list/ HTTP/1.1" 200 18239
+WARNING 2024-07-12 21:18:03,174 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:18:03,175 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:18:03,329 Not Found: /subject/list/assets/styles.css
+WARNING 2024-07-12 21:18:03,330 "GET /subject/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:18:03,458 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:18:03,461 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:18:03,600 Not Found: /subject/list/dist/apexcharts.js
+WARNING 2024-07-12 21:18:03,603 "GET /subject/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:18:03,994 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-12 21:18:04,003 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:18:04,221 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-12 21:18:04,227 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:19:51,575 "GET /session/list/ HTTP/1.1" 200 18283
+WARNING 2024-07-12 21:19:51,787 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-12 21:19:51,793 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:19:51,921 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-12 21:19:51,924 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:19:52,054 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-12 21:19:52,057 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:19:52,205 Not Found: /session/list/assets/data.js
+WARNING 2024-07-12 21:19:52,208 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:19:52,521 Not Found: /session/list/assets/data.js
+WARNING 2024-07-12 21:19:52,524 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:19:52,692 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-12 21:19:52,699 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:19:57,944 "GET /session/list/ HTTP/1.1" 200 18283
+WARNING 2024-07-12 21:19:58,171 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-12 21:19:58,180 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:19:58,431 Not Found: /session/list/assets/data.js
+WARNING 2024-07-12 21:19:58,434 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:19:58,579 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-12 21:19:58,584 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:19:58,718 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-12 21:19:58,720 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:19:59,053 Not Found: /session/list/assets/data.js
+WARNING 2024-07-12 21:19:59,054 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:19:59,220 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-12 21:19:59,233 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:21:03,362 "GET /years/ HTTP/1.1" 200 16723
+WARNING 2024-07-12 21:21:03,592 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:21:03,600 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:21:03,721 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-12 21:21:03,722 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-12 21:21:03,833 Not Found: /years/assets/styles.css
+WARNING 2024-07-12 21:21:03,836 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:21:03,978 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:21:03,989 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:21:04,418 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:21:04,433 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:21:04,670 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:21:04,675 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-12 21:21:08,902 "GET /years/create/ HTTP/1.1" 200 17023
+WARNING 2024-07-12 21:21:09,145 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-12 21:21:09,148 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:21:09,298 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-12 21:21:09,302 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-12 21:21:09,457 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-12 21:21:09,480 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-12 21:21:09,618 Not Found: /years/create/assets/data.js
+WARNING 2024-07-12 21:21:09,622 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:21:10,000 Not Found: /years/create/assets/data.js
+WARNING 2024-07-12 21:21:10,010 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-12 21:21:10,171 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-12 21:21:10,183 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-12 21:21:33,846 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:21:34,013 "GET /years/ HTTP/1.1" 200 16980
+WARNING 2024-07-12 21:21:34,270 Not Found: /years/assets/styles.css
+WARNING 2024-07-12 21:21:34,274 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:21:34,424 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:21:34,428 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:21:34,556 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-12 21:21:34,559 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-12 21:21:34,688 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:21:34,690 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:21:35,071 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:21:35,075 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:21:35,243 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:21:35,244 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-12 21:21:44,458 "GET /years/1/update/ HTTP/1.1" 200 17043
+WARNING 2024-07-12 21:21:44,654 Not Found: /years/1/update/assets/styles.css
+WARNING 2024-07-12 21:21:44,656 "GET /years/1/update/assets/styles.css HTTP/1.1" 404 8097
+WARNING 2024-07-12 21:21:44,799 Not Found: /years/1/update/dist/apexcharts.js
+WARNING 2024-07-12 21:21:44,802 "GET /years/1/update/dist/apexcharts.js HTTP/1.1" 404 8100
+WARNING 2024-07-12 21:21:44,922 Not Found: /years/1/update/assets/scripts.js
+WARNING 2024-07-12 21:21:44,923 "GET /years/1/update/assets/scripts.js HTTP/1.1" 404 8097
+WARNING 2024-07-12 21:21:45,033 Not Found: /years/1/update/assets/data.js
+WARNING 2024-07-12 21:21:45,036 "GET /years/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:21:45,355 Not Found: /years/1/update/assets/data.js
+WARNING 2024-07-12 21:21:45,364 "GET /years/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:21:45,535 Not Found: /years/1/update/assets/scripts.js
+WARNING 2024-07-12 21:21:45,543 "GET /years/1/update/assets/scripts.js HTTP/1.1" 404 8097
+INFO 2024-07-12 21:22:08,690 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:22:08,910 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:22:08,911 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:09,044 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:22:09,045 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:22:09,156 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:22:09,157 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:09,276 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:22:09,278 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:09,626 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:22:09,633 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:09,823 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:22:09,826 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:22:18,969 "GET /years/ HTTP/1.1" 200 16980
+WARNING 2024-07-12 21:22:19,179 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-12 21:22:19,181 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-12 21:22:19,301 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:22:19,303 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:22:19,422 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:22:19,423 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:22:19,544 Not Found: /years/assets/styles.css
+WARNING 2024-07-12 21:22:19,545 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+WARNING 2024-07-12 21:22:19,988 Not Found: /years/assets/data.js
+WARNING 2024-07-12 21:22:19,989 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-12 21:22:20,145 Not Found: /years/assets/scripts.js
+WARNING 2024-07-12 21:22:20,146 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-12 21:22:32,824 "GET /finance/list/ HTTP/1.1" 200 17024
+WARNING 2024-07-12 21:22:33,023 Not Found: /finance/list/assets/data.js
+WARNING 2024-07-12 21:22:33,025 "GET /finance/list/assets/data.js HTTP/1.1" 404 9529
+WARNING 2024-07-12 21:22:33,200 Not Found: /finance/list/dist/apexcharts.js
+WARNING 2024-07-12 21:22:33,204 "GET /finance/list/dist/apexcharts.js HTTP/1.1" 404 9541
+WARNING 2024-07-12 21:22:33,311 Not Found: /finance/list/assets/scripts.js
+WARNING 2024-07-12 21:22:33,317 "GET /finance/list/assets/scripts.js HTTP/1.1" 404 9538
+WARNING 2024-07-12 21:22:33,448 Not Found: /finance/list/assets/styles.css
+WARNING 2024-07-12 21:22:33,450 "GET /finance/list/assets/styles.css HTTP/1.1" 404 9538
+WARNING 2024-07-12 21:22:33,835 Not Found: /finance/list/assets/data.js
+WARNING 2024-07-12 21:22:33,839 "GET /finance/list/assets/data.js HTTP/1.1" 404 9529
+WARNING 2024-07-12 21:22:34,056 Not Found: /finance/list/assets/scripts.js
+WARNING 2024-07-12 21:22:34,060 "GET /finance/list/assets/scripts.js HTTP/1.1" 404 9538
+INFO 2024-07-12 21:22:38,787 "GET /student/teachers/ HTTP/1.1" 200 17100
+WARNING 2024-07-12 21:22:39,025 Not Found: /student/teachers/assets/styles.css
+WARNING 2024-07-12 21:22:39,063 "GET /student/teachers/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:39,191 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:22:39,230 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:39,323 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:22:39,334 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:39,478 Not Found: /student/teachers/dist/apexcharts.js
+WARNING 2024-07-12 21:22:39,481 "GET /student/teachers/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:22:39,827 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:22:39,838 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:40,013 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:22:40,014 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:22:44,900 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:22:45,100 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:22:45,101 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:45,245 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:22:45,246 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:45,488 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:22:45,489 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:22:45,678 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:22:45,679 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:22:45,999 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:22:46,001 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:22:46,140 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:22:46,145 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:24:16,626 "GET /site-config HTTP/1.1" 200 16914
+WARNING 2024-07-12 21:24:16,824 Not Found: /assets/data.js
+WARNING 2024-07-12 21:24:16,829 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:24:16,978 Not Found: /assets/styles.css
+WARNING 2024-07-12 21:24:16,980 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:24:17,093 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:24:17,105 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:24:17,245 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 21:24:17,248 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 21:24:17,597 Not Found: /assets/data.js
+WARNING 2024-07-12 21:24:17,604 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:24:17,758 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:24:17,776 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 21:24:29,547 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:24:29,576 "GET / HTTP/1.1" 302 0
+INFO 2024-07-12 21:24:29,594 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-12 21:24:29,626 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-12 21:24:29,626 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:24:29,626 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:24:34,556 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-12 21:29:55,930 "POST /accounts/login/ HTTP/1.1" 200 3578
+INFO 2024-07-12 21:29:55,970 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,972 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,980 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,984 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,984 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,986 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,989 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:55,991 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:56,018 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:56,020 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:29:56,020 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+WARNING 2024-07-12 21:30:06,520 Not Found: /accounts
+WARNING 2024-07-12 21:30:06,521 "GET /accounts HTTP/1.1" 404 8025
+INFO 2024-07-12 21:30:21,687 "GET /accounts/login/ HTTP/1.1" 200 3183
+INFO 2024-07-12 21:30:25,632 "POST /accounts/login/ HTTP/1.1" 200 3400
+INFO 2024-07-12 21:30:26,773 "POST /accounts/login/ HTTP/1.1" 200 3400
+INFO 2024-07-12 21:30:27,944 "POST /accounts/login/ HTTP/1.1" 200 3400
+INFO 2024-07-12 21:30:49,747 "POST /accounts/login/ HTTP/1.1" 200 3400
+WARNING 2024-07-12 21:30:55,392 Not Found: /accounts
+WARNING 2024-07-12 21:30:55,394 "GET /accounts HTTP/1.1" 404 8025
+INFO 2024-07-12 21:31:00,876 "GET /accounts/login/ HTTP/1.1" 200 3183
+INFO 2024-07-12 21:31:16,387 "GET /accounts/login/ HTTP/1.1" 200 3102
+INFO 2024-07-12 21:31:29,151 "GET /accounts/login/ HTTP/1.1" 200 3102
+INFO 2024-07-12 21:31:32,517 "GET /accounts/login/ HTTP/1.1" 200 3102
+INFO 2024-07-12 21:32:07,209 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:32:07,364 "GET / HTTP/1.1" 200 18915
+INFO 2024-07-12 21:32:07,450 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+WARNING 2024-07-12 21:32:07,454 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:32:07,457 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:32:07,474 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+INFO 2024-07-12 21:32:07,475 "GET /static/css/home_page.css HTTP/1.1" 304 0
+WARNING 2024-07-12 21:32:07,482 "GET /static/assets/data.js HTTP/1.1" 404 1801
+INFO 2024-07-12 21:32:07,510 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 21:32:07,638 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 21:32:07,644 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 21:32:07,856 Not Found: /assets/styles.css
+WARNING 2024-07-12 21:32:07,859 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:32:07,986 Not Found: /assets/data.js
+WARNING 2024-07-12 21:32:07,989 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:32:08,119 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:32:08,120 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:32:08,444 Not Found: /assets/data.js
+WARNING 2024-07-12 21:32:08,447 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:32:08,617 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:32:08,620 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 21:32:11,313 "GET / HTTP/1.1" 200 18915
+WARNING 2024-07-12 21:32:11,418 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 21:32:11,430 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:32:11,432 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:32:11,433 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 21:32:11,599 Not Found: /assets/styles.css
+WARNING 2024-07-12 21:32:11,600 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:32:11,743 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:32:11,744 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:32:11,868 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 21:32:11,869 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 21:32:11,999 Not Found: /assets/data.js
+WARNING 2024-07-12 21:32:12,000 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:32:12,375 Not Found: /assets/data.js
+WARNING 2024-07-12 21:32:12,376 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:32:12,534 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:32:12,535 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 21:32:16,024 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:32:16,225 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:32:16,230 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:32:16,377 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:32:16,379 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:32:16,535 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:32:16,540 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:32:16,641 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:32:16,642 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:32:17,087 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:32:17,091 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:32:17,294 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:32:17,307 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:35:57,497 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 21:36:00,449 Watching for file changes with StatReloader
+INFO 2024-07-12 21:36:04,659 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:36:04,942 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:36:04,945 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:36:05,136 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:36:05,137 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:36:05,257 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:36:05,263 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:36:05,412 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:36:05,413 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:36:05,778 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:36:05,779 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:36:05,912 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:36:05,913 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:36:08,080 - Broken pipe from ('127.0.0.1', 58024)
+INFO 2024-07-12 21:36:08,269 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:36:08,505 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:36:08,512 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:36:08,640 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:36:08,643 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:36:08,769 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:36:08,770 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:36:08,913 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:36:08,916 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:36:09,513 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:36:09,514 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:36:09,711 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:36:09,712 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:36:34,303 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:36:34,479 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:36:34,481 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:36:34,670 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:36:34,674 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:36:34,856 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:36:34,865 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:36:35,046 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:36:35,047 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:36:35,449 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:36:35,450 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:36:35,612 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:36:35,613 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:38:09,409 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 21:38:13,683 Watching for file changes with StatReloader
+INFO 2024-07-12 21:40:33,075 "GET /staff/list/ HTTP/1.1" 200 16996
+WARNING 2024-07-12 21:40:33,349 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:40:33,350 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:40:33,499 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 21:40:33,501 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+INFO 2024-07-12 21:40:33,557 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 21:40:33,557 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 21:40:33,649 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 21:40:33,650 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:40:33,773 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:40:33,774 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:40:34,202 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:40:34,205 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:40:34,381 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:40:34,385 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 21:40:37,445 "GET /staff/create/ HTTP/1.1" 200 20728
+WARNING 2024-07-12 21:40:37,708 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:40:37,712 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:40:37,845 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:40:37,846 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:40:37,995 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:40:37,996 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:40:38,121 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:40:38,124 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:40:38,604 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:40:38,605 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:40:38,793 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:40:38,794 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:41:52,029 "POST /staff/create/ HTTP/1.1" 200 20956
+WARNING 2024-07-12 21:41:52,268 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:41:52,271 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:41:52,394 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:41:52,395 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:41:52,520 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:41:52,526 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:41:52,661 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:41:52,662 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:41:53,039 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:41:53,040 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:41:53,174 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:41:53,175 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:42:07,052 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:42:07,229 "GET /staff/1/ HTTP/1.1" 200 18047
+WARNING 2024-07-12 21:42:07,428 Not Found: /staff/1/assets/styles.css
+WARNING 2024-07-12 21:42:07,429 "GET /staff/1/assets/styles.css HTTP/1.1" 404 8909
+INFO 2024-07-12 21:42:07,459 "GET /static/dist/img/avatar.png HTTP/1.1" 200 8543
+WARNING 2024-07-12 21:42:07,592 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:42:07,596 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:42:07,708 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:42:07,711 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:42:07,972 Not Found: /staff/1/dist/apexcharts.js
+WARNING 2024-07-12 21:42:07,973 "GET /staff/1/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 21:42:08,408 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:42:08,409 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:42:08,563 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:42:08,564 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 21:42:44,399 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:42:44,674 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:42:44,676 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:42:44,834 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:42:44,843 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:42:44,959 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:42:44,961 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:42:45,143 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:42:45,146 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:42:45,554 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:42:45,557 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:42:45,707 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:42:45,709 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:43:33,756 "GET /staff/list/ HTTP/1.1" 200 17394
+WARNING 2024-07-12 21:43:34,023 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:43:34,028 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:43:34,260 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 21:43:34,262 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:43:34,392 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:43:34,393 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:43:34,520 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 21:43:34,523 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:43:34,971 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:43:34,972 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:43:35,148 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:43:35,155 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 21:43:46,020 "GET /student/students/ HTTP/1.1" 200 18005
+WARNING 2024-07-12 21:43:46,233 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:43:46,234 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:43:46,421 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:43:46,428 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:43:46,634 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:43:46,636 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:43:46,820 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:43:46,826 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:43:47,309 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:43:47,310 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:43:47,468 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:43:47,474 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:48:16,412 "GET /staff/list/ HTTP/1.1" 200 17578
+INFO 2024-07-12 21:48:16,440 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,460 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,460 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,461 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,475 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,486 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,486 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,515 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,516 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,536 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:48:16,536 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+WARNING 2024-07-12 21:48:16,773 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 21:48:16,800 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:48:16,929 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:48:16,939 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:48:17,115 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 21:48:17,124 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:48:17,243 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:48:17,248 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:48:17,679 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:48:17,680 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:48:17,911 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:48:17,914 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 21:48:28,146 - Broken pipe from ('127.0.0.1', 58128)
+INFO 2024-07-12 21:48:28,338 "GET /staff/1/ HTTP/1.1" 200 17904
+INFO 2024-07-12 21:48:28,378 "GET /static/css/home_page.css HTTP/1.1" 304 0
+WARNING 2024-07-12 21:48:28,616 Not Found: /staff/1/dist/apexcharts.js
+WARNING 2024-07-12 21:48:28,617 "GET /staff/1/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 21:48:28,825 Not Found: /staff/1/assets/styles.css
+WARNING 2024-07-12 21:48:28,841 "GET /staff/1/assets/styles.css HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:48:29,036 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:48:29,038 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:48:29,302 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:48:29,306 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:48:29,851 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:48:29,853 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:48:30,020 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:48:30,021 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 21:51:08,171 "GET /staff/1/ HTTP/1.1" 200 17967
+INFO 2024-07-12 21:51:08,212 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:51:08,237 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 21:51:08,448 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:51:08,451 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:51:08,682 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:51:08,683 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:51:08,996 Not Found: /staff/1/assets/styles.css
+WARNING 2024-07-12 21:51:09,001 "GET /staff/1/assets/styles.css HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:51:09,290 Not Found: /staff/1/dist/apexcharts.js
+WARNING 2024-07-12 21:51:09,300 "GET /staff/1/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 21:51:09,754 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 21:51:09,755 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:51:09,948 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 21:51:09,950 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 21:51:21,603 "GET /staff/list/ HTTP/1.1" 200 17578
+WARNING 2024-07-12 21:51:21,841 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 21:51:21,847 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:51:21,977 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 21:51:21,978 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:51:22,105 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:51:22,106 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:51:22,240 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:51:22,243 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:51:22,662 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:51:22,666 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:51:22,804 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:51:22,805 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 21:51:25,106 "GET /staff/create/ HTTP/1.1" 200 20763
+WARNING 2024-07-12 21:51:25,407 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:51:25,418 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:51:25,563 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:51:25,588 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:51:25,723 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:51:25,724 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:51:25,862 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:51:25,866 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:51:26,151 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:51:26,154 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:51:26,326 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:51:26,327 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:52:08,583 "POST /staff/create/ HTTP/1.1" 200 21026
+WARNING 2024-07-12 21:52:08,850 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:52:08,857 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:52:09,000 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:52:09,005 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:52:09,127 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:52:09,128 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:52:09,262 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:52:09,266 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:52:09,608 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:52:09,609 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:52:09,798 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:52:09,800 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:52:23,853 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:52:24,011 "GET /staff/2/ HTTP/1.1" 200 18150
+WARNING 2024-07-12 21:52:24,316 Not Found: /staff/2/assets/styles.css
+WARNING 2024-07-12 21:52:24,318 "GET /staff/2/assets/styles.css HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:52:24,474 Not Found: /staff/2/dist/apexcharts.js
+WARNING 2024-07-12 21:52:24,497 "GET /staff/2/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 21:52:24,638 Not Found: /staff/2/assets/data.js
+WARNING 2024-07-12 21:52:24,639 "GET /staff/2/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:52:24,782 Not Found: /staff/2/assets/scripts.js
+WARNING 2024-07-12 21:52:24,783 "GET /staff/2/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:52:25,208 Not Found: /staff/2/assets/data.js
+WARNING 2024-07-12 21:52:25,211 "GET /staff/2/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 21:52:25,342 Not Found: /staff/2/assets/scripts.js
+WARNING 2024-07-12 21:52:25,343 "GET /staff/2/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 21:52:30,296 "GET /staff/2/delete/ HTTP/1.1" 200 16697
+WARNING 2024-07-12 21:52:30,521 Not Found: /staff/2/delete/dist/apexcharts.js
+WARNING 2024-07-12 21:52:30,535 "GET /staff/2/delete/dist/apexcharts.js HTTP/1.1" 404 8933
+WARNING 2024-07-12 21:52:30,673 Not Found: /staff/2/delete/assets/styles.css
+WARNING 2024-07-12 21:52:30,674 "GET /staff/2/delete/assets/styles.css HTTP/1.1" 404 8930
+WARNING 2024-07-12 21:52:30,826 Not Found: /staff/2/delete/assets/scripts.js
+WARNING 2024-07-12 21:52:30,829 "GET /staff/2/delete/assets/scripts.js HTTP/1.1" 404 8930
+WARNING 2024-07-12 21:52:31,018 Not Found: /staff/2/delete/assets/data.js
+WARNING 2024-07-12 21:52:31,021 "GET /staff/2/delete/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:52:31,317 Not Found: /staff/2/delete/assets/data.js
+WARNING 2024-07-12 21:52:31,320 "GET /staff/2/delete/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:52:31,463 Not Found: /staff/2/delete/assets/scripts.js
+WARNING 2024-07-12 21:52:31,465 "GET /staff/2/delete/assets/scripts.js HTTP/1.1" 404 8930
+INFO 2024-07-12 21:52:35,773 "GET /staff/list/ HTTP/1.1" 200 17979
+WARNING 2024-07-12 21:52:35,971 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:52:35,973 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:52:36,134 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 21:52:36,137 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 21:52:36,297 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 21:52:36,302 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 21:52:36,431 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:52:36,439 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:52:36,808 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 21:52:36,814 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 21:52:37,001 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 21:52:37,008 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 21:52:57,251 "GET /staff/create/ HTTP/1.1" 200 20763
+WARNING 2024-07-12 21:52:57,440 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:52:57,441 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:52:57,586 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:52:57,591 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:52:57,741 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:52:57,749 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:52:57,876 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:52:57,879 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:52:58,216 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:52:58,218 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:52:58,352 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:52:58,355 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:54:05,213 "GET /staff/create/ HTTP/1.1" 200 20798
+WARNING 2024-07-12 21:54:05,454 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 21:54:05,458 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 21:54:05,586 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 21:54:05,591 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:54:05,741 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:54:05,744 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 21:54:05,873 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:54:05,874 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:54:06,233 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 21:54:06,235 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 21:54:06,374 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 21:54:06,375 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 21:56:38,076 "GET /class/list/ HTTP/1.1" 200 17951
+WARNING 2024-07-12 21:56:38,310 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 21:56:38,314 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:56:38,456 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:56:38,461 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:56:38,562 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:56:38,564 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:56:38,698 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 21:56:38,699 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:56:39,060 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:56:39,064 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:56:39,209 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:56:39,210 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 21:58:56,857 "GET /class/list/ HTTP/1.1" 200 18007
+WARNING 2024-07-12 21:58:57,067 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 21:58:57,071 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:58:57,213 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 21:58:57,215 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:58:57,345 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:58:57,346 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:58:57,565 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:58:57,567 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:58:58,002 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:58:58,008 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:58:58,149 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:58:58,153 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 21:59:45,859 "POST /class/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:59:46,051 "GET /class/list/ HTTP/1.1" 200 18474
+WARNING 2024-07-12 21:59:46,257 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:59:46,258 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:59:46,420 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 21:59:46,425 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:59:46,558 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:59:46,563 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 21:59:46,691 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 21:59:46,698 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 21:59:47,101 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 21:59:47,102 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 21:59:47,269 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 21:59:47,272 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 22:01:27,660 "GET /class/list/ HTTP/1.1" 200 18374
+WARNING 2024-07-12 22:01:27,910 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 22:01:27,924 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:01:28,076 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 22:01:28,080 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 22:01:28,226 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 22:01:28,229 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 22:01:28,408 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 22:01:28,410 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 22:01:28,760 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 22:01:28,772 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 22:01:28,938 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 22:01:28,939 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 22:02:44,677 "GET /class/1/update/ HTTP/1.1" 200 16968
+WARNING 2024-07-12 22:02:44,850 Not Found: /class/1/update/assets/styles.css
+WARNING 2024-07-12 22:02:44,855 "GET /class/1/update/assets/styles.css HTTP/1.1" 404 8097
+WARNING 2024-07-12 22:02:45,031 Not Found: /class/1/update/assets/data.js
+WARNING 2024-07-12 22:02:45,057 "GET /class/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:02:45,172 Not Found: /class/1/update/dist/apexcharts.js
+WARNING 2024-07-12 22:02:45,173 "GET /class/1/update/dist/apexcharts.js HTTP/1.1" 404 8100
+WARNING 2024-07-12 22:02:45,296 Not Found: /class/1/update/assets/scripts.js
+WARNING 2024-07-12 22:02:45,302 "GET /class/1/update/assets/scripts.js HTTP/1.1" 404 8097
+WARNING 2024-07-12 22:02:45,616 Not Found: /class/1/update/assets/data.js
+WARNING 2024-07-12 22:02:45,618 "GET /class/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:02:45,783 Not Found: /class/1/update/assets/scripts.js
+WARNING 2024-07-12 22:02:45,786 "GET /class/1/update/assets/scripts.js HTTP/1.1" 404 8097
+INFO 2024-07-12 22:06:28,835 "GET /student/students/ HTTP/1.1" 200 18004
+INFO 2024-07-12 22:06:28,881 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,885 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,899 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,909 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,912 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,918 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,924 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,948 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,949 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,977 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,978 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:28,998 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+WARNING 2024-07-12 22:06:29,148 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 22:06:29,162 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+INFO 2024-07-12 22:06:29,241 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 22:06:29,241 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 22:06:29,330 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:06:29,331 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:06:29,499 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:06:29,510 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:06:29,625 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 22:06:29,628 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 22:06:30,074 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:06:30,075 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:06:30,221 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:06:30,228 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 22:06:31,998 "GET /student/students/2/ HTTP/1.1" 200 18816
+INFO 2024-07-12 22:06:32,211 "GET /media/students/profile/image.webp HTTP/1.1" 304 0
+WARNING 2024-07-12 22:06:32,337 Not Found: /student/students/2/assets/styles.css
+WARNING 2024-07-12 22:06:32,343 "GET /student/students/2/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:06:32,505 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:06:32,511 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:06:32,672 Not Found: /student/students/2/dist/apexcharts.js
+WARNING 2024-07-12 22:06:32,678 "GET /student/students/2/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 22:06:32,801 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:06:32,807 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:06:33,202 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:06:33,208 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:06:33,467 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:06:33,468 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 22:06:37,652 "GET /student/students/2/update/ HTTP/1.1" 200 20716
+WARNING 2024-07-12 22:06:37,881 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 22:06:37,885 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:06:38,107 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:06:38,111 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:06:38,230 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:06:38,234 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:06:38,352 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:06:38,357 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 22:06:38,740 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:06:38,743 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:06:38,928 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:06:38,930 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 22:07:09,234 "POST /student/students/2/update/ HTTP/1.1" 302 0
+INFO 2024-07-12 22:07:09,398 "GET /student/students/2/ HTTP/1.1" 200 18959
+WARNING 2024-07-12 22:07:09,653 Not Found: /student/students/2/dist/apexcharts.js
+WARNING 2024-07-12 22:07:09,654 "GET /student/students/2/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 22:07:09,819 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:07:09,820 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:07:09,942 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:07:09,943 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:07:10,087 Not Found: /student/students/2/assets/styles.css
+WARNING 2024-07-12 22:07:10,090 "GET /student/students/2/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:07:10,591 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:07:10,593 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:07:10,758 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:07:10,764 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 22:25:18,858 "GET /student/students/2/update/ HTTP/1.1" 200 20716
+INFO 2024-07-12 22:25:18,915 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:25:18,952 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 22:25:19,114 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 22:25:19,115 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:25:19,257 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:25:19,259 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 22:25:19,390 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:25:19,391 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:25:19,557 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:25:19,558 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:25:19,890 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:25:19,891 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:25:20,037 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:25:20,042 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 22:39:22,138 "GET /student/students/2/update/ HTTP/1.1" 200 20721
+INFO 2024-07-12 22:39:22,188 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,188 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,203 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,214 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,219 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,241 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,253 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,272 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,285 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,294 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,314 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,315 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+WARNING 2024-07-12 22:39:22,437 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 22:39:22,446 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+INFO 2024-07-12 22:39:22,494 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 22:39:22,494 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 22:39:22,606 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:39:22,612 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:39:22,759 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:39:22,760 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 22:39:22,948 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:39:22,949 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:39:23,417 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:39:23,420 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:39:23,575 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:39:23,579 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 22:40:08,719 "GET /student/students/2/update/ HTTP/1.1" 200 20763
+WARNING 2024-07-12 22:40:08,918 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:40:08,920 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:40:09,019 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:40:09,020 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:40:09,155 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 22:40:09,159 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:40:09,293 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:40:09,295 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 22:40:09,659 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:40:09,660 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:40:09,808 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:40:09,810 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 22:40:20,449 "GET /student/students/ HTTP/1.1" 200 18004
+WARNING 2024-07-12 22:40:20,675 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 22:40:20,682 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:40:20,815 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:40:20,817 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:40:20,960 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 22:40:20,963 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 22:40:21,064 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:40:21,077 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:40:21,482 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:40:21,487 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:40:21,647 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:40:21,650 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 22:40:22,140 "GET /student/students/create/ HTTP/1.1" 200 20396
+WARNING 2024-07-12 22:40:22,339 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 22:40:22,340 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 22:40:22,474 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:40:22,482 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:40:22,606 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:40:22,608 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:40:22,779 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 22:40:22,789 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:40:23,253 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:40:23,260 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:40:23,405 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:40:23,405 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 22:41:02,106 "GET /student/students/create/ HTTP/1.1" 200 20429
+WARNING 2024-07-12 22:41:02,331 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 22:41:02,349 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 22:41:02,502 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 22:41:02,505 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:41:02,684 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:41:02,687 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:41:02,839 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:41:02,844 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:41:03,149 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:41:03,151 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:41:03,316 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:41:03,317 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 22:44:10,408 "GET /student/students/create/ HTTP/1.1" 200 16664
+WARNING 2024-07-12 22:44:10,645 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 22:44:10,663 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:44:10,809 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 22:44:10,822 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 22:44:10,908 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:44:10,909 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:44:11,025 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:44:11,032 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:44:11,366 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:44:11,370 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:44:11,522 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:44:11,526 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 22:44:33,712 "GET /student/students/create/ HTTP/1.1" 200 20429
+WARNING 2024-07-12 22:44:33,941 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:44:33,942 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:44:34,074 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 22:44:34,075 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 22:44:34,176 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 22:44:34,178 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:44:34,279 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:44:34,281 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:44:34,776 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:44:34,779 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:44:34,967 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:44:34,968 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 22:44:51,800 "GET /class/list/ HTTP/1.1" 200 18391
+WARNING 2024-07-12 22:44:52,174 Not Found: /class/list/assets/styles.css
+WARNING 2024-07-12 22:44:52,176 "GET /class/list/assets/styles.css HTTP/1.1" 404 8085
+WARNING 2024-07-12 22:44:52,392 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 22:44:52,393 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 22:44:52,550 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 22:44:52,553 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+WARNING 2024-07-12 22:44:52,724 Not Found: /class/list/dist/apexcharts.js
+WARNING 2024-07-12 22:44:52,728 "GET /class/list/dist/apexcharts.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:44:53,201 Not Found: /class/list/assets/data.js
+WARNING 2024-07-12 22:44:53,202 "GET /class/list/assets/data.js HTTP/1.1" 404 8076
+WARNING 2024-07-12 22:44:53,356 Not Found: /class/list/assets/scripts.js
+WARNING 2024-07-12 22:44:53,362 "GET /class/list/assets/scripts.js HTTP/1.1" 404 8085
+INFO 2024-07-12 22:44:55,301 "GET /class/1/update/ HTTP/1.1" 200 16968
+WARNING 2024-07-12 22:44:55,533 Not Found: /class/1/update/assets/styles.css
+WARNING 2024-07-12 22:44:55,556 "GET /class/1/update/assets/styles.css HTTP/1.1" 404 8097
+WARNING 2024-07-12 22:44:55,719 Not Found: /class/1/update/dist/apexcharts.js
+WARNING 2024-07-12 22:44:55,720 "GET /class/1/update/dist/apexcharts.js HTTP/1.1" 404 8100
+WARNING 2024-07-12 22:44:55,853 Not Found: /class/1/update/assets/data.js
+WARNING 2024-07-12 22:44:55,854 "GET /class/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:44:55,985 Not Found: /class/1/update/assets/scripts.js
+WARNING 2024-07-12 22:44:55,989 "GET /class/1/update/assets/scripts.js HTTP/1.1" 404 8097
+WARNING 2024-07-12 22:44:56,289 Not Found: /class/1/update/assets/data.js
+WARNING 2024-07-12 22:44:56,292 "GET /class/1/update/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-12 22:44:56,485 Not Found: /class/1/update/assets/scripts.js
+WARNING 2024-07-12 22:44:56,493 "GET /class/1/update/assets/scripts.js HTTP/1.1" 404 8097
+INFO 2024-07-12 22:45:13,093 "GET / HTTP/1.1" 200 18915
+WARNING 2024-07-12 22:45:13,200 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 22:45:13,210 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 22:45:13,225 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 22:45:13,238 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 22:45:13,334 Not Found: /assets/styles.css
+WARNING 2024-07-12 22:45:13,338 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 22:45:13,489 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 22:45:13,492 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 22:45:13,633 Not Found: /assets/data.js
+WARNING 2024-07-12 22:45:13,635 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 22:45:13,742 Not Found: /assets/scripts.js
+WARNING 2024-07-12 22:45:13,743 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 22:45:14,087 Not Found: /assets/data.js
+WARNING 2024-07-12 22:45:14,089 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 22:45:14,242 Not Found: /assets/scripts.js
+WARNING 2024-07-12 22:45:14,248 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 22:45:15,833 "GET /student/students/ HTTP/1.1" 200 18004
+WARNING 2024-07-12 22:45:16,070 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:45:16,078 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:45:16,237 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 22:45:16,241 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 22:45:16,366 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:45:16,367 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:45:16,519 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 22:45:16,521 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:45:16,899 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:45:16,901 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:45:17,050 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:45:17,052 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 22:45:54,689 "GET /student/students/create/ HTTP/1.1" 200 20429
+WARNING 2024-07-12 22:45:54,966 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:45:54,970 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:45:55,167 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 22:45:55,172 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 22:45:55,300 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:45:55,303 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:45:55,420 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 22:45:55,421 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 22:45:55,756 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 22:45:55,761 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 22:45:55,915 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 22:45:55,918 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 22:46:06,048 "GET /staff/list/ HTTP/1.1" 200 17979
+WARNING 2024-07-12 22:46:06,255 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 22:46:06,259 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:46:06,455 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:46:06,458 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:46:06,588 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 22:46:06,589 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:46:06,689 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:46:06,691 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:46:07,040 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:46:07,044 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:46:07,188 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:46:07,189 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 22:46:08,167 - Broken pipe from ('127.0.0.1', 58268)
+INFO 2024-07-12 22:46:08,349 "GET /staff/2/ HTTP/1.1" 200 18007
+INFO 2024-07-12 22:46:08,395 "GET /static/dist/img/avatar.png HTTP/1.1" 304 0
+WARNING 2024-07-12 22:46:08,568 Not Found: /staff/2/dist/apexcharts.js
+WARNING 2024-07-12 22:46:08,623 "GET /staff/2/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 22:46:08,738 Not Found: /staff/2/assets/styles.css
+WARNING 2024-07-12 22:46:08,752 "GET /staff/2/assets/styles.css HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:46:08,854 Not Found: /staff/2/assets/data.js
+WARNING 2024-07-12 22:46:08,855 "GET /staff/2/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 22:46:08,975 Not Found: /staff/2/assets/scripts.js
+WARNING 2024-07-12 22:46:08,977 "GET /staff/2/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:46:09,269 Not Found: /staff/2/assets/data.js
+WARNING 2024-07-12 22:46:09,272 "GET /staff/2/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 22:46:09,422 Not Found: /staff/2/assets/scripts.js
+WARNING 2024-07-12 22:46:09,427 "GET /staff/2/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 22:46:16,611 "GET /staff/2/update/ HTTP/1.1" 200 20927
+WARNING 2024-07-12 22:46:16,875 Not Found: /staff/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:46:16,879 "GET /staff/2/update/dist/apexcharts.js HTTP/1.1" 404 8933
+WARNING 2024-07-12 22:46:16,992 Not Found: /staff/2/update/assets/styles.css
+WARNING 2024-07-12 22:46:16,998 "GET /staff/2/update/assets/styles.css HTTP/1.1" 404 8930
+WARNING 2024-07-12 22:46:17,110 Not Found: /staff/2/update/assets/scripts.js
+WARNING 2024-07-12 22:46:17,112 "GET /staff/2/update/assets/scripts.js HTTP/1.1" 404 8930
+WARNING 2024-07-12 22:46:17,232 Not Found: /staff/2/update/assets/data.js
+WARNING 2024-07-12 22:46:17,234 "GET /staff/2/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:46:17,627 Not Found: /staff/2/update/assets/data.js
+WARNING 2024-07-12 22:46:17,643 "GET /staff/2/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:46:17,789 Not Found: /staff/2/update/assets/scripts.js
+WARNING 2024-07-12 22:46:17,798 "GET /staff/2/update/assets/scripts.js HTTP/1.1" 404 8930
+INFO 2024-07-12 22:57:38,537 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 22:57:45,717 Watching for file changes with StatReloader
+INFO 2024-07-12 22:57:47,208 "GET /staff/2/update/ HTTP/1.1" 200 20927
+INFO 2024-07-12 22:57:47,287 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 22:57:47,346 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 22:57:48,663 Not Found: /staff/2/update/assets/scripts.js
+WARNING 2024-07-12 22:57:48,665 "GET /staff/2/update/assets/scripts.js HTTP/1.1" 404 8930
+WARNING 2024-07-12 22:57:48,845 Not Found: /staff/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:57:48,849 "GET /staff/2/update/dist/apexcharts.js HTTP/1.1" 404 8933
+WARNING 2024-07-12 22:57:49,059 Not Found: /staff/2/update/assets/styles.css
+WARNING 2024-07-12 22:57:49,064 "GET /staff/2/update/assets/styles.css HTTP/1.1" 404 8930
+WARNING 2024-07-12 22:57:49,254 Not Found: /staff/2/update/assets/data.js
+WARNING 2024-07-12 22:57:49,255 "GET /staff/2/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:57:50,000 Not Found: /staff/2/update/assets/data.js
+WARNING 2024-07-12 22:57:50,002 "GET /staff/2/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:57:50,165 Not Found: /staff/2/update/assets/scripts.js
+WARNING 2024-07-12 22:57:50,166 "GET /staff/2/update/assets/scripts.js HTTP/1.1" 404 8930
+INFO 2024-07-12 22:57:56,524 "GET /student/students/ HTTP/1.1" 200 18004
+WARNING 2024-07-12 22:57:56,809 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:57:56,812 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:57:56,960 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 22:57:56,963 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 22:57:57,072 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 22:57:57,075 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:57:57,221 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:57:57,222 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 22:57:57,642 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 22:57:57,643 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 22:57:57,872 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 22:57:57,875 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 22:57:59,585 "GET /student/students/2/ HTTP/1.1" 200 18816
+INFO 2024-07-12 22:57:59,824 "GET /media/students/profile/image.webp HTTP/1.1" 304 0
+WARNING 2024-07-12 22:58:00,032 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:58:00,033 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:58:00,325 Not Found: /student/students/2/assets/styles.css
+WARNING 2024-07-12 22:58:00,326 "GET /student/students/2/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:58:00,501 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:58:00,506 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 22:58:00,672 Not Found: /student/students/2/dist/apexcharts.js
+WARNING 2024-07-12 22:58:00,675 "GET /student/students/2/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 22:58:00,991 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 22:58:01,002 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 22:58:01,165 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 22:58:01,166 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 22:58:03,623 - Broken pipe from ('127.0.0.1', 58344)
+INFO 2024-07-12 22:58:03,806 "GET /student/students/2/update/ HTTP/1.1" 200 20763
+WARNING 2024-07-12 22:58:04,068 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 22:58:04,072 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:58:04,237 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:58:04,248 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 22:58:04,401 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 22:58:04,405 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 22:58:04,646 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:58:04,652 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:58:05,020 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 22:58:05,021 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 22:58:05,222 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 22:58:05,234 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 22:58:14,117 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 22:58:15,850 Watching for file changes with StatReloader
+INFO 2024-07-12 22:59:26,278 "GET /staff/list/ HTTP/1.1" 200 17979
+WARNING 2024-07-12 22:59:26,566 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 22:59:26,568 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:59:26,689 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:59:26,691 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:26,804 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:59:26,806 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:59:26,968 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 22:59:26,973 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:59:27,356 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:59:27,359 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:27,513 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:59:27,519 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 22:59:31,956 "GET /staff/create/ HTTP/1.1" 200 20798
+WARNING 2024-07-12 22:59:32,223 Not Found: /staff/create/dist/apexcharts.js
+WARNING 2024-07-12 22:59:32,240 "GET /staff/create/dist/apexcharts.js HTTP/1.1" 404 8927
+WARNING 2024-07-12 22:59:32,356 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 22:59:32,357 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+WARNING 2024-07-12 22:59:32,514 Not Found: /staff/create/assets/styles.css
+WARNING 2024-07-12 22:59:32,515 "GET /staff/create/assets/styles.css HTTP/1.1" 404 8924
+WARNING 2024-07-12 22:59:32,655 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 22:59:32,656 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 22:59:33,034 Not Found: /staff/create/assets/data.js
+WARNING 2024-07-12 22:59:33,036 "GET /staff/create/assets/data.js HTTP/1.1" 404 8915
+WARNING 2024-07-12 22:59:33,223 Not Found: /staff/create/assets/scripts.js
+WARNING 2024-07-12 22:59:33,224 "GET /staff/create/assets/scripts.js HTTP/1.1" 404 8924
+INFO 2024-07-12 22:59:52,188 "GET /staff/list/ HTTP/1.1" 200 17979
+WARNING 2024-07-12 22:59:52,413 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-12 22:59:52,415 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:59:52,578 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-12 22:59:52,579 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 22:59:52,703 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:59:52,704 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-12 22:59:52,846 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:59:52,847 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:53,312 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-12 22:59:53,315 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:53,468 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-12 22:59:53,469 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-12 22:59:54,587 - Broken pipe from ('127.0.0.1', 58353)
+INFO 2024-07-12 22:59:54,692 "GET /staff/1/ HTTP/1.1" 200 17967
+WARNING 2024-07-12 22:59:54,947 Not Found: /staff/1/assets/styles.css
+WARNING 2024-07-12 22:59:54,949 "GET /staff/1/assets/styles.css HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:55,101 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 22:59:55,103 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 22:59:55,286 Not Found: /staff/1/dist/apexcharts.js
+WARNING 2024-07-12 22:59:55,296 "GET /staff/1/dist/apexcharts.js HTTP/1.1" 404 8912
+WARNING 2024-07-12 22:59:55,435 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 22:59:55,436 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+WARNING 2024-07-12 22:59:55,813 Not Found: /staff/1/assets/data.js
+WARNING 2024-07-12 22:59:55,816 "GET /staff/1/assets/data.js HTTP/1.1" 404 8900
+WARNING 2024-07-12 22:59:55,966 Not Found: /staff/1/assets/scripts.js
+WARNING 2024-07-12 22:59:55,967 "GET /staff/1/assets/scripts.js HTTP/1.1" 404 8909
+INFO 2024-07-12 23:00:05,523 "GET /staff/1/update/ HTTP/1.1" 200 20883
+WARNING 2024-07-12 23:00:05,738 Not Found: /staff/1/update/dist/apexcharts.js
+WARNING 2024-07-12 23:00:05,748 "GET /staff/1/update/dist/apexcharts.js HTTP/1.1" 404 8933
+WARNING 2024-07-12 23:00:05,945 Not Found: /staff/1/update/assets/styles.css
+WARNING 2024-07-12 23:00:05,948 "GET /staff/1/update/assets/styles.css HTTP/1.1" 404 8930
+WARNING 2024-07-12 23:00:06,190 Not Found: /staff/1/update/assets/scripts.js
+WARNING 2024-07-12 23:00:06,193 "GET /staff/1/update/assets/scripts.js HTTP/1.1" 404 8930
+WARNING 2024-07-12 23:00:06,488 Not Found: /staff/1/update/assets/data.js
+WARNING 2024-07-12 23:00:06,491 "GET /staff/1/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 23:00:07,039 Not Found: /staff/1/update/assets/data.js
+WARNING 2024-07-12 23:00:07,048 "GET /staff/1/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 23:00:07,336 Not Found: /staff/1/update/assets/scripts.js
+WARNING 2024-07-12 23:00:07,340 "GET /staff/1/update/assets/scripts.js HTTP/1.1" 404 8930

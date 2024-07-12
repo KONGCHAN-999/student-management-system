@@ -1,27 +1,27 @@
 {% extends 'base.html' %}
 
-{% block title %}Staffs{% endblock title %}
+{% block title %}ຂໍ້ມູນພະນັກງານ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'staff-create' %}"><i class="fas fa-plus"></i> New Staff</a>
+<a class="btn btn-primary" href="{% url 'staff-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ພະນັກງານ</a>
 {% endblock breadcrumb %}
 
 {% block content %}
 <table id="stafftable" class="table table-bordered table-hover">
   <thead class="thead-light">
     <tr>
-      <th>S/N</th>
-      <th>Fullname</th>
-      <th>Gender</th>
-      <th>Age</th>
-      <th>Phone number</th>
-      <th>Village</th>
-      <th>District</th>
-      <th>Province</th>
-      <th>Ethnic</th>
-      <th>Email</th>
-      <th>Birthday</th>
-      <th>Status</th>
+      <th>ລຳດັບ</th>
+      <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+      <th>ເພດ</th>
+      <th>ອາຍຸ</th>
+      <th>ເບີໂທ</th>
+      <th>ບ້ານ</th>
+      <th>ເມືອງ</th>
+      <th>ແຂວງ</th>
+      <th>ຊົນເຜົ່າ</th>
+      <th>ອິເມວ</th>
+      <th>ວັນເດືອນປີເກີດ</th>
+      <th>ສະຖານະ</th>
     </tr>
   </thead>
   <tbody>

@@ -3,14 +3,14 @@
 
 
 {% block title %}
-Classes
+ຂໍ້ມູນຫ້ອງຮຽນ
 {% endblock title %}
 
 
 {% block breadcrumb %}
   <a class="btn btn-primary" href="#" data-toggle="modal" data-target="#modal1">
     <i class="fa fa-plus"></i>
-    Add new class
+    ເພີ່ມຂໍ້ມູນຫ້ອງຮຽນ
   </a>
 {% endblock breadcrumb %}
   
@@ -42,7 +42,7 @@ Classes
       <div class="modal-content">
         <form action="{% url 'class-create' %}" method="POST">
           <div class="modal-header">
-            <h5 class="modal-title" id="exampleModalLabel">Add new class</h5>
+            <h5 class="modal-title" id="exampleModalLabel"> ເພີ່ມ ຫ້ອງຮຽນ</h5>
             <button type="button" class="close" data-dismiss="modal" aria-label="Close">
               <span aria-hidden="true">&times;</span>
             </button>
@@ -61,8 +61,8 @@ Classes
           </div>
 
           <div class="modal-footer">
-            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-            <button type="submit" class="btn btn-primary">Save</button>
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">ປິດ</button>
+            <button type="submit" class="btn btn-primary">ບັນທຶກ</button>
           </div>
         </form>
       </div>

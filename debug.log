@@ -5579,3 +5579,7 @@ WARNING 2024-07-12 19:01:46,685 Not Found: /assets/data.js
 WARNING 2024-07-12 19:01:46,687 "GET /assets/data.js HTTP/1.1" 404 8043
 WARNING 2024-07-12 19:01:46,903 Not Found: /assets/scripts.js
 WARNING 2024-07-12 19:01:46,904 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 19:07:52,052 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 19:07:54,232 Watching for file changes with StatReloader
+INFO 2024-07-12 19:08:35,580 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 19:08:37,188 Watching for file changes with StatReloader

@@ -6242,3 +6242,1156 @@ WARNING 2024-07-12 18:54:14,228 "GET /assets/data.js HTTP/1.1" 404 8043
 WARNING 2024-07-12 18:54:14,250 Not Found: /assets/scripts.js
 WARNING 2024-07-12 18:54:14,251 "GET /assets/scripts.js HTTP/1.1" 404 8052
 >>>>>>> 3d39c4e4e9610478efca0cb30e0a520d9f3f3ef3
+INFO 2024-07-12 19:22:17,357 Watching for file changes with StatReloader
+ERROR 2024-07-12 19:22:25,097 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such table: corecode_academicsession
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\Documents\GitHub\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1046, in first
+    for obj in (self if self.ordered else self.order_by("pk"))[:1]:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 394, in __iter__
+    self._fetch_all()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1866, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 87, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1395, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such table: corecode_academicsession
+ERROR 2024-07-12 19:22:25,423 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\deprecation.py", line 138, in __call__
+    response = self.process_response(request, response)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\middleware.py", line 48, in process_response
+    if request.session.get_expire_at_browser_close():
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 285, in get_expire_at_browser_close
+    if (expiry := self.get("_session_expiry")) is None:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 68, in get
+    return self._session.get(key, default)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 85, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 646, in get
+    num = len(clone)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 376, in __len__
+    self._fetch_all()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1866, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 87, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1395, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-12 19:22:25,428 "GET / HTTP/1.1" 500 160556
+INFO 2024-07-12 19:22:59,367 Watching for file changes with StatReloader
+ERROR 2024-07-12 19:23:00,563 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such table: corecode_academicsession
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\Documents\GitHub\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1046, in first
+    for obj in (self if self.ordered else self.order_by("pk"))[:1]:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 394, in __iter__
+    self._fetch_all()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1866, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 87, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1395, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such table: corecode_academicsession
+ERROR 2024-07-12 19:23:00,667 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\deprecation.py", line 138, in __call__
+    response = self.process_response(request, response)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\middleware.py", line 48, in process_response
+    if request.session.get_expire_at_browser_close():
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 285, in get_expire_at_browser_close
+    if (expiry := self.get("_session_expiry")) is None:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 68, in get
+    return self._session.get(key, default)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 85, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 646, in get
+    num = len(clone)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 376, in __len__
+    self._fetch_all()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1866, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 87, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1395, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-12 19:23:00,676 "GET / HTTP/1.1" 500 160554
+INFO 2024-07-12 19:24:22,718 Watching for file changes with StatReloader
+INFO 2024-07-12 19:24:35,524 "GET / HTTP/1.1" 302 0
+INFO 2024-07-12 19:24:35,623 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-12 19:24:35,674 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,680 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,704 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,705 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,716 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,734 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,736 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,775 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,789 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,790 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,853 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,853 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:35,941 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:36,239 "GET /static/css/login.css HTTP/1.1" 200 556
+INFO 2024-07-12 19:24:36,383 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 19:24:44,086 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-12 19:24:56,337 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-12 19:25:12,208 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-12 19:25:31,803 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-12 19:25:31,823 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:15,493 Watching for file changes with StatReloader
+INFO 2024-07-12 19:30:23,180 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-12 19:30:23,490 "GET / HTTP/1.1" 200 16821
+INFO 2024-07-12 19:30:23,554 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,557 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,566 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,571 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,571 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,571 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-12 19:30:23,661 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 19:30:23,674 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 19:30:23,692 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:30:23,693 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+INFO 2024-07-12 19:30:23,717 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,719 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,724 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,728 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,729 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,738 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,738 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:23,755 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 19:30:23,827 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 19:30:23,828 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 19:30:23,983 Not Found: /assets/styles.css
+WARNING 2024-07-12 19:30:23,984 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:30:24,150 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:30:24,153 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:30:24,378 Not Found: /assets/data.js
+WARNING 2024-07-12 19:30:24,379 "GET /assets/data.js HTTP/1.1" 404 8043
+INFO 2024-07-12 19:30:24,448 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 19:30:24,986 Not Found: /assets/data.js
+WARNING 2024-07-12 19:30:24,989 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:30:25,246 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:30:25,252 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 19:30:31,751 "GET /accounts/login/ HTTP/1.1" 200 3102
+INFO 2024-07-12 19:30:31,795 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:31,797 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:31,798 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:31,954 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 19:30:42,539 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-12 19:30:42,707 "GET / HTTP/1.1" 200 16821
+WARNING 2024-07-12 19:30:42,806 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:30:42,816 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 19:30:42,831 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 19:30:42,831 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:30:43,041 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 19:30:43,044 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 19:30:43,297 Not Found: /assets/styles.css
+WARNING 2024-07-12 19:30:43,306 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:30:43,555 Not Found: /assets/data.js
+WARNING 2024-07-12 19:30:43,559 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:30:43,842 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:30:43,851 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:30:44,422 Not Found: /assets/data.js
+WARNING 2024-07-12 19:30:44,423 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:30:44,692 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:30:44,697 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 19:50:40,605 "GET /student/students/ HTTP/1.1" 200 15015
+INFO 2024-07-12 19:50:40,698 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,736 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,750 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,750 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,772 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,779 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,808 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,814 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,833 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:40,834 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:41,010 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:41,018 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:41,018 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:41,029 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 19:50:41,105 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 19:50:41,107 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+INFO 2024-07-12 19:50:41,208 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 19:50:41,209 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 19:50:41,331 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 19:50:41,336 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 19:50:41,519 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 19:50:41,523 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 19:50:41,726 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 19:50:41,736 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 19:50:42,755 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 19:50:42,756 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 19:50:42,976 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 19:50:42,979 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 19:58:12,489 "GET /student/students/ HTTP/1.1" 200 15015
+INFO 2024-07-12 19:58:12,557 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,584 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,617 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,617 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,629 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,651 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,663 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,664 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,699 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,700 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,710 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,716 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,731 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:58:12,731 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 19:58:12,783 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 19:58:12,786 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 19:58:12,957 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 19:58:12,974 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 19:58:13,101 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 19:58:13,102 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 19:58:13,233 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 19:58:13,235 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 19:58:13,755 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 19:58:13,758 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 19:58:13,934 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 19:58:13,937 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 19:58:28,471 "GET /student/students/create/ HTTP/1.1" 200 18194
+WARNING 2024-07-12 19:58:28,811 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 19:58:28,815 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 19:58:29,002 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 19:58:29,002 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 19:58:29,133 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 19:58:29,137 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 19:58:29,279 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 19:58:29,280 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 19:58:29,681 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 19:58:29,683 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 19:58:29,833 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 19:58:29,837 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:02:23,083 "GET /student/students/ HTTP/1.1" 200 15027
+WARNING 2024-07-12 20:02:23,364 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:02:23,367 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:02:23,537 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:02:23,542 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:02:23,738 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:02:23,739 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:02:23,941 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:02:23,946 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:02:24,636 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:02:24,641 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:02:24,784 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:02:24,795 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:10:32,660 "GET /student/students/ HTTP/1.1" 200 15156
+INFO 2024-07-12 20:10:32,735 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,770 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,780 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,796 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,802 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,839 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,842 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,870 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,878 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,892 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,907 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,909 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,912 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:32,920 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:10:32,981 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:10:33,011 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+INFO 2024-07-12 20:10:33,074 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 20:10:33,074 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 20:10:33,156 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:10:33,157 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:10:33,268 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:10:33,269 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:10:33,438 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:10:33,442 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:10:34,012 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:10:34,019 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:10:34,239 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:10:34,240 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:13:51,527 "GET /student/students/ HTTP/1.1" 200 15209
+WARNING 2024-07-12 20:13:51,804 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:13:51,807 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:13:51,960 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:13:51,960 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:13:52,083 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:13:52,085 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:13:52,192 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:13:52,194 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:13:52,728 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:13:52,732 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:13:52,937 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:13:52,938 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:15:08,016 "GET /student/students/create/ HTTP/1.1" 200 18194
+WARNING 2024-07-12 20:15:08,272 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:15:08,277 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:15:08,465 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:15:08,468 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:15:08,582 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:15:08,584 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:15:08,795 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:15:08,799 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:15:09,231 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:15:09,234 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:15:09,415 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:15:09,417 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:17:24,841 "GET /student/students/create/ HTTP/1.1" 200 18221
+WARNING 2024-07-12 20:17:25,106 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:17:25,109 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:17:25,228 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:17:25,229 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:17:25,372 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:17:25,374 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:17:25,495 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:17:25,505 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:17:25,924 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:17:25,932 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:17:26,170 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:17:26,176 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:17:39,164 "GET /student/students/ HTTP/1.1" 200 15209
+WARNING 2024-07-12 20:17:39,541 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:17:39,543 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:17:39,826 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:17:39,842 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:17:39,963 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:17:39,964 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:17:40,135 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:17:40,139 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:17:40,577 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:17:40,579 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:17:40,731 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:17:40,736 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:17:47,920 "GET /student/students/create/ HTTP/1.1" 200 18221
+WARNING 2024-07-12 20:17:48,234 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:17:48,240 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:17:48,366 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:17:48,372 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:17:48,519 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:17:48,521 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:17:48,685 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:17:48,686 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:17:49,032 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:17:49,035 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:17:49,196 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:17:49,200 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:18:50,232 "POST /student/students/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 20:18:50,465 "GET /student/students/1/ HTTP/1.1" 200 16683
+INFO 2024-07-12 20:18:50,536 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,537 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,542 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,549 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,550 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,550 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,612 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,650 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,718 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+ERROR 2024-07-12 20:18:50,810 Internal Server Error: /student/students/create/
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.IntegrityError: UNIQUE constraint failed: students_student.studentname
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 103, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 142, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 184, in post
+    return super().post(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 153, in post
+    return self.form_valid(form)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\messages\views.py", line 12, in form_valid
+    response = super().form_valid(form)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 135, in form_valid
+    self.object = form.save()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\forms\models.py", line 548, in save
+    self.instance.save()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 831, in save
+    self.save_base(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 882, in save_base
+    updated = self._save_table(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1025, in _save_table
+    results = self._do_insert(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1066, in _do_insert
+    return manager._insert(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 85, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1790, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1657, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.IntegrityError: UNIQUE constraint failed: students_student.studentname
+INFO 2024-07-12 20:18:50,810 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,839 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,841 - Broken pipe from ('127.0.0.1', 57699)
+INFO 2024-07-12 20:18:50,865 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:18:50,867 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:18:50,871 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+INFO 2024-07-12 20:18:50,877 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:18:50,897 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:18:51,156 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:18:51,172 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:18:51,342 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:18:51,344 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:18:51,619 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:18:51,621 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+INFO 2024-07-12 20:18:52,076 "GET /media/students/profile/iater.jpg HTTP/1.1" 200 5366
+WARNING 2024-07-12 20:18:52,722 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:18:52,736 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:18:53,160 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:18:53,169 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:22:33,218 "GET /student/students/1/ HTTP/1.1" 200 16630
+INFO 2024-07-12 20:22:33,551 "GET /media/students/profile/iater.jpg HTTP/1.1" 304 0
+WARNING 2024-07-12 20:22:33,692 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:22:33,697 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+INFO 2024-07-12 20:22:33,772 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 20:22:33,772 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 20:22:33,836 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:22:33,840 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:22:34,007 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:22:34,037 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:22:34,139 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:22:34,148 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:22:34,556 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:22:34,558 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:22:34,745 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:22:34,746 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:24:01,048 "GET /student/students/1/ HTTP/1.1" 200 16691
+INFO 2024-07-12 20:24:01,281 "GET /media/students/profile/iater.jpg HTTP/1.1" 304 0
+WARNING 2024-07-12 20:24:01,449 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:24:01,482 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:24:01,591 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:24:01,593 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:24:01,757 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:24:01,759 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:24:01,882 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:24:01,889 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:24:02,356 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:24:02,358 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:24:02,536 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:24:02,538 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:24:48,134 "GET /student/students/1/ HTTP/1.1" 200 16743
+INFO 2024-07-12 20:24:48,465 "GET /media/students/profile/iater.jpg HTTP/1.1" 304 0
+WARNING 2024-07-12 20:24:48,632 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:24:48,655 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:24:48,764 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:24:48,771 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:24:48,915 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:24:48,923 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:24:49,071 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:24:49,074 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:24:49,539 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:24:49,542 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:24:49,703 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:24:49,704 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:25:37,752 "GET /student/students/ HTTP/1.1" 200 15565
+WARNING 2024-07-12 20:25:38,082 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:25:38,087 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:25:38,215 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:25:38,216 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:25:38,380 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:25:38,382 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:25:38,563 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:25:38,568 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:25:39,151 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:25:39,159 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:25:39,348 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:25:39,349 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:27:42,765 "GET /student/students/1/ HTTP/1.1" 200 16743
+WARNING 2024-07-12 20:27:43,406 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:27:43,408 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:27:43,730 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:27:43,731 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:27:44,300 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:27:44,309 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:27:44,644 "GET /media/students/profile/iater.jpg HTTP/1.1" 304 0
+WARNING 2024-07-12 20:27:44,774 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:27:44,779 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:27:45,271 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:27:45,273 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:27:45,416 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:27:45,417 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:27:59,829 "GET /student/students/1/delete/ HTTP/1.1" 200 14601
+INFO 2024-07-12 20:27:59,879 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,896 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,922 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,924 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,929 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,944 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,964 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:27:59,964 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,029 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,032 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,062 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,067 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,072 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:28:00,074 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:28:00,185 Not Found: /student/students/1/delete/assets/scripts.js
+WARNING 2024-07-12 20:28:00,191 "GET /student/students/1/delete/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 20:28:00,346 Not Found: /student/students/1/delete/dist/apexcharts.js
+WARNING 2024-07-12 20:28:00,347 "GET /student/students/1/delete/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 20:28:00,450 Not Found: /student/students/1/delete/assets/data.js
+WARNING 2024-07-12 20:28:00,451 "GET /student/students/1/delete/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 20:28:00,583 Not Found: /student/students/1/delete/assets/styles.css
+WARNING 2024-07-12 20:28:00,584 "GET /student/students/1/delete/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 20:28:01,033 Not Found: /student/students/1/delete/assets/data.js
+WARNING 2024-07-12 20:28:01,039 "GET /student/students/1/delete/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 20:28:01,223 Not Found: /student/students/1/delete/assets/scripts.js
+WARNING 2024-07-12 20:28:01,228 "GET /student/students/1/delete/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 20:28:04,395 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:28:04,398 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:28:04,585 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:28:04,592 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:28:10,155 "GET /student/students/ HTTP/1.1" 200 15565
+WARNING 2024-07-12 20:28:10,441 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:28:10,471 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:28:10,619 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:28:10,621 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:28:10,774 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:28:10,775 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:28:10,951 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:28:10,954 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:28:11,490 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:28:11,498 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:28:11,673 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:28:11,679 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:28:22,811 "GET /student/students/create/ HTTP/1.1" 200 18221
+WARNING 2024-07-12 20:28:23,131 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:28:23,138 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:28:23,285 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:28:23,286 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:28:23,419 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:28:23,421 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:28:23,563 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:28:23,565 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:28:23,995 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:28:24,009 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:28:24,188 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:28:24,190 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:31:23,064 "GET / HTTP/1.1" 200 16821
+WARNING 2024-07-12 20:31:23,178 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 20:31:23,180 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:31:23,203 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 20:31:23,282 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:31:23,375 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:31:23,377 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:31:23,520 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:31:23,524 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:31:23,668 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:31:23,671 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:31:23,790 Not Found: /assets/data.js
+WARNING 2024-07-12 20:31:23,797 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:31:24,174 Not Found: /assets/data.js
+WARNING 2024-07-12 20:31:24,176 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:31:24,343 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:31:24,351 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:34:20,581 "GET / HTTP/1.1" 200 16984
+WARNING 2024-07-12 20:34:20,713 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:34:20,721 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 20:34:20,721 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 20:34:20,725 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:34:20,880 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:34:20,887 "GET /assets/styles.css HTTP/1.1" 404 8052
+INFO 2024-07-12 20:34:20,964 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 20:34:21,014 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 20:34:21,123 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:34:21,126 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:34:21,225 Not Found: /assets/data.js
+WARNING 2024-07-12 20:34:21,228 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:34:21,371 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:34:21,375 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:34:21,840 Not Found: /assets/data.js
+WARNING 2024-07-12 20:34:21,843 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:34:22,005 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:34:22,010 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:34:23,040 "GET / HTTP/1.1" 200 16984
+WARNING 2024-07-12 20:34:23,180 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 20:34:23,205 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 20:34:23,210 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:34:23,211 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:34:23,389 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:34:23,391 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:34:23,574 Not Found: /assets/data.js
+WARNING 2024-07-12 20:34:23,595 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:34:23,719 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:34:23,724 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:34:23,923 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:34:23,935 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:34:24,384 Not Found: /assets/data.js
+WARNING 2024-07-12 20:34:24,388 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:34:24,690 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:34:24,693 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:45:46,936 "GET / HTTP/1.1" 200 17425
+INFO 2024-07-12 20:45:47,001 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,007 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+WARNING 2024-07-12 20:45:47,010 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 20:45:47,010 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+INFO 2024-07-12 20:45:47,011 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,012 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,018 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,022 "GET /static/css/home_page.css HTTP/1.1" 304 0
+WARNING 2024-07-12 20:45:47,054 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:45:47,072 "GET /static/assets/data.js HTTP/1.1" 404 1801
+INFO 2024-07-12 20:45:47,111 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,119 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,146 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,149 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,150 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,154 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,154 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,161 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:45:47,313 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:45:47,320 "GET /assets/styles.css HTTP/1.1" 404 8052
+INFO 2024-07-12 20:45:47,382 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 20:45:47,383 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 20:45:47,488 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:45:47,489 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:45:47,670 Not Found: /assets/data.js
+WARNING 2024-07-12 20:45:47,676 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:45:47,837 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:45:47,842 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:45:48,436 Not Found: /assets/data.js
+WARNING 2024-07-12 20:45:48,442 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:45:48,615 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:45:48,619 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:46:33,978 "GET /site-config HTTP/1.1" 200 15424
+WARNING 2024-07-12 20:46:34,190 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:46:34,197 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:46:34,312 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:46:34,314 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:46:34,433 Not Found: /assets/data.js
+WARNING 2024-07-12 20:46:34,434 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:46:34,566 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:46:34,568 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:46:34,934 Not Found: /assets/data.js
+WARNING 2024-07-12 20:46:34,936 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:46:35,108 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:46:35,112 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:46:37,712 "GET / HTTP/1.1" 200 17425
+WARNING 2024-07-12 20:46:37,787 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 20:46:37,787 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 20:46:37,792 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:46:37,793 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 20:46:37,937 Not Found: /assets/styles.css
+WARNING 2024-07-12 20:46:37,946 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:46:38,083 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 20:46:38,085 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 20:46:38,267 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:46:38,272 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 20:46:38,424 Not Found: /assets/data.js
+WARNING 2024-07-12 20:46:38,434 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:46:38,808 Not Found: /assets/data.js
+WARNING 2024-07-12 20:46:38,838 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 20:46:39,001 Not Found: /assets/scripts.js
+WARNING 2024-07-12 20:46:39,004 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 20:47:25,335 "GET /result/edit-results/ HTTP/1.1" 200 15735
+WARNING 2024-07-12 20:47:25,524 Not Found: /result/edit-results/assets/styles.css
+WARNING 2024-07-12 20:47:25,527 "GET /result/edit-results/assets/styles.css HTTP/1.1" 404 8559
+WARNING 2024-07-12 20:47:25,679 Not Found: /result/edit-results/assets/data.js
+WARNING 2024-07-12 20:47:25,689 "GET /result/edit-results/assets/data.js HTTP/1.1" 404 8550
+WARNING 2024-07-12 20:47:25,845 Not Found: /result/edit-results/dist/apexcharts.js
+WARNING 2024-07-12 20:47:25,846 "GET /result/edit-results/dist/apexcharts.js HTTP/1.1" 404 8562
+WARNING 2024-07-12 20:47:25,992 Not Found: /result/edit-results/assets/scripts.js
+WARNING 2024-07-12 20:47:25,996 "GET /result/edit-results/assets/scripts.js HTTP/1.1" 404 8559
+WARNING 2024-07-12 20:47:26,327 Not Found: /result/edit-results/assets/data.js
+WARNING 2024-07-12 20:47:26,334 "GET /result/edit-results/assets/data.js HTTP/1.1" 404 8550
+WARNING 2024-07-12 20:47:26,536 Not Found: /result/edit-results/assets/scripts.js
+WARNING 2024-07-12 20:47:26,540 "GET /result/edit-results/assets/scripts.js HTTP/1.1" 404 8559
+INFO 2024-07-12 20:47:31,626 "GET /result/view/all HTTP/1.1" 200 14465
+WARNING 2024-07-12 20:47:31,825 Not Found: /result/view/assets/styles.css
+WARNING 2024-07-12 20:47:31,887 "GET /result/view/assets/styles.css HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:47:32,049 Not Found: /result/view/dist/apexcharts.js
+WARNING 2024-07-12 20:47:32,055 "GET /result/view/dist/apexcharts.js HTTP/1.1" 404 8538
+WARNING 2024-07-12 20:47:32,204 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:47:32,214 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:47:32,334 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:47:32,338 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:47:32,636 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:47:32,641 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:47:32,813 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:47:32,815 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+INFO 2024-07-12 20:51:22,773 "GET /result/view/all HTTP/1.1" 200 15933
+WARNING 2024-07-12 20:51:22,972 Not Found: /result/view/dist/apexcharts.js
+WARNING 2024-07-12 20:51:22,982 "GET /result/view/dist/apexcharts.js HTTP/1.1" 404 8538
+WARNING 2024-07-12 20:51:23,129 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:51:23,134 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:51:23,273 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:51:23,276 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:51:23,415 Not Found: /result/view/assets/styles.css
+WARNING 2024-07-12 20:51:23,416 "GET /result/view/assets/styles.css HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:51:23,773 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:51:23,777 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:51:23,964 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:51:23,966 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+INFO 2024-07-12 20:53:29,073 "GET /result/view/all HTTP/1.1" 200 15933
+WARNING 2024-07-12 20:53:29,296 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:53:29,301 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:53:29,451 Not Found: /result/view/dist/apexcharts.js
+WARNING 2024-07-12 20:53:29,452 "GET /result/view/dist/apexcharts.js HTTP/1.1" 404 8538
+WARNING 2024-07-12 20:53:29,574 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:53:29,574 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:53:29,751 Not Found: /result/view/assets/styles.css
+WARNING 2024-07-12 20:53:29,751 "GET /result/view/assets/styles.css HTTP/1.1" 404 8535
+WARNING 2024-07-12 20:53:30,118 Not Found: /result/view/assets/data.js
+WARNING 2024-07-12 20:53:30,119 "GET /result/view/assets/data.js HTTP/1.1" 404 8526
+WARNING 2024-07-12 20:53:30,273 Not Found: /result/view/assets/scripts.js
+WARNING 2024-07-12 20:53:30,281 "GET /result/view/assets/scripts.js HTTP/1.1" 404 8535
+INFO 2024-07-12 20:53:40,763 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 20:53:40,986 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:53:40,986 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:53:41,140 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:53:41,140 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:53:41,251 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:53:41,254 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:53:41,406 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:53:41,407 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:53:41,868 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:53:41,871 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:53:42,089 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:53:42,091 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:53:54,720 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 20:53:54,964 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:53:54,969 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:53:55,109 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:53:55,111 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:53:55,273 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:53:55,276 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:53:55,398 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:53:55,399 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:53:55,733 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:53:55,743 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:53:55,928 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:53:55,933 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 20:56:35,910 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 20:56:36,126 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:56:36,140 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:56:36,275 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:56:36,276 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:56:36,433 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:56:36,436 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:56:36,543 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:56:36,546 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:56:37,008 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:56:37,010 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:56:37,178 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:56:37,182 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:58:08,956 "GET /student/students/ HTTP/1.1" 200 17659
+INFO 2024-07-12 20:58:08,993 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,001 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,007 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,009 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,035 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,035 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,060 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,070 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,096 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,105 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,108 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,109 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,112 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 20:58:09,117 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 20:58:09,225 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:58:09,226 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:58:09,376 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:58:09,387 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:58:09,501 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:58:09,502 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:58:09,635 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:58:09,641 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:58:10,074 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:58:10,076 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:58:10,245 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:58:10,252 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:58:13,355 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 20:58:13,590 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:58:13,605 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:58:13,754 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:58:13,756 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:58:13,881 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:58:13,882 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:58:14,022 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:58:14,023 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:58:14,554 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:58:14,555 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:58:14,753 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:58:14,759 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:59:19,628 "GET /student/students/1/ HTTP/1.1" 200 18837
+WARNING 2024-07-12 20:59:19,891 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:59:19,901 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:59:20,045 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:59:20,046 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:59:20,193 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:59:20,202 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+INFO 2024-07-12 20:59:20,345 "GET /media/students/profile/iater.jpg HTTP/1.1" 304 0
+WARNING 2024-07-12 20:59:20,467 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:59:20,469 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:59:20,877 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:59:20,884 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:59:21,034 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:59:21,035 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:59:29,291 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 20:59:29,531 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:59:29,551 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:59:29,749 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:59:29,751 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:59:30,005 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:59:30,013 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:59:30,179 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:59:30,181 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:59:30,558 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:59:30,560 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:59:30,727 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:59:30,732 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:59:36,294 "GET /student/students/1/ HTTP/1.1" 200 18837
+WARNING 2024-07-12 20:59:36,512 Not Found: /student/students/1/assets/styles.css
+WARNING 2024-07-12 20:59:36,514 "GET /student/students/1/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:59:36,663 Not Found: /student/students/1/dist/apexcharts.js
+WARNING 2024-07-12 20:59:36,668 "GET /student/students/1/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 20:59:36,812 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:59:36,814 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:59:36,947 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:59:36,955 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 20:59:37,361 Not Found: /student/students/1/assets/data.js
+WARNING 2024-07-12 20:59:37,362 "GET /student/students/1/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 20:59:37,512 Not Found: /student/students/1/assets/scripts.js
+WARNING 2024-07-12 20:59:37,512 "GET /student/students/1/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 20:59:50,957 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 20:59:51,207 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:59:51,218 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:59:51,358 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:59:51,360 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:59:51,630 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 20:59:51,638 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 20:59:51,814 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 20:59:51,816 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 20:59:52,279 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 20:59:52,280 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 20:59:52,423 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 20:59:52,425 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 20:59:56,279 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 20:59:56,473 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:59:56,478 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:59:56,648 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 20:59:56,665 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:59:56,796 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:59:56,799 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 20:59:56,936 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 20:59:56,940 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 20:59:57,261 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 20:59:57,266 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 20:59:57,458 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 20:59:57,460 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:01:04,216 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 21:01:06,033 Watching for file changes with StatReloader
+INFO 2024-07-12 21:01:07,236 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:01:07,480 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:07,486 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:07,662 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:01:07,663 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:07,828 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:07,829 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:08,124 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:01:08,125 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:01:08,549 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:08,559 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:08,718 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:08,727 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:01:12,758 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:01:12,970 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:01:12,972 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:01:13,137 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:13,138 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:13,268 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:01:13,271 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:13,447 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:13,448 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:13,838 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:13,840 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:14,014 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:14,015 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:01:15,949 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:01:16,184 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:01:16,188 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:01:16,337 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:01:16,340 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:16,458 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:16,460 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:01:16,584 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:16,591 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:16,937 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:01:16,939 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:01:17,119 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:01:17,130 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:01:29,015 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 21:01:30,761 Watching for file changes with StatReloader
+INFO 2024-07-12 21:06:26,455 C:\Users\IATER\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-12 21:06:28,376 Watching for file changes with StatReloader
+INFO 2024-07-12 21:06:39,744 "GET / HTTP/1.1" 200 18915
+WARNING 2024-07-12 21:06:39,912 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:06:39,914 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 21:06:39,936 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 21:06:39,939 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 21:06:40,074 Not Found: /assets/styles.css
+WARNING 2024-07-12 21:06:40,075 "GET /assets/styles.css HTTP/1.1" 404 8052
+INFO 2024-07-12 21:06:40,111 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 21:06:40,111 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 21:06:40,257 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:06:40,261 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 21:06:40,431 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 21:06:40,433 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 21:06:40,675 Not Found: /assets/data.js
+WARNING 2024-07-12 21:06:40,676 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:06:41,173 Not Found: /assets/data.js
+WARNING 2024-07-12 21:06:41,174 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 21:06:41,496 Not Found: /assets/scripts.js
+WARNING 2024-07-12 21:06:41,508 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 21:06:45,019 "GET /student/students/ HTTP/1.1" 200 17659
+WARNING 2024-07-12 21:06:45,221 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 21:06:45,224 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:06:45,396 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:06:45,397 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:06:45,574 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:06:45,575 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:06:45,768 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 21:06:45,771 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:06:46,200 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 21:06:46,204 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:06:46,375 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 21:06:46,377 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-12 21:06:48,565 "GET /student/students/create/ HTTP/1.1" 200 20315
+WARNING 2024-07-12 21:06:48,797 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:06:48,801 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:06:49,032 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:06:49,051 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:06:49,152 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-12 21:06:49,153 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-12 21:06:49,341 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-12 21:06:49,342 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-12 21:06:49,723 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-12 21:06:49,729 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-12 21:06:49,919 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-12 21:06:49,922 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-12 21:07:54,653 "POST /student/students/create/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:07:54,808 "GET /student/students/2/ HTTP/1.1" 200 18962
+WARNING 2024-07-12 21:07:55,130 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 21:07:55,137 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 21:07:55,323 Not Found: /student/students/2/dist/apexcharts.js
+WARNING 2024-07-12 21:07:55,351 "GET /student/students/2/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 21:07:55,454 Not Found: /student/students/2/assets/styles.css
+WARNING 2024-07-12 21:07:55,456 "GET /student/students/2/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 21:07:55,603 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 21:07:55,615 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 21:07:55,820 "GET /media/students/profile/image.webp HTTP/1.1" 200 428060
+WARNING 2024-07-12 21:07:56,098 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 21:07:56,104 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 21:07:56,290 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 21:07:56,293 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 21:08:14,590 "GET /student/students/2/update/ HTTP/1.1" 200 20635
+WARNING 2024-07-12 21:08:14,823 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 21:08:14,829 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 21:08:15,010 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 21:08:15,012 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+WARNING 2024-07-12 21:08:15,167 Not Found: /student/students/2/update/dist/apexcharts.js
+WARNING 2024-07-12 21:08:15,169 "GET /student/students/2/update/dist/apexcharts.js HTTP/1.1" 404 9619
+WARNING 2024-07-12 21:08:15,322 Not Found: /student/students/2/update/assets/styles.css
+WARNING 2024-07-12 21:08:15,326 "GET /student/students/2/update/assets/styles.css HTTP/1.1" 404 9616
+WARNING 2024-07-12 21:08:15,742 Not Found: /student/students/2/update/assets/data.js
+WARNING 2024-07-12 21:08:15,744 "GET /student/students/2/update/assets/data.js HTTP/1.1" 404 9607
+WARNING 2024-07-12 21:08:15,945 Not Found: /student/students/2/update/assets/scripts.js
+WARNING 2024-07-12 21:08:15,953 "GET /student/students/2/update/assets/scripts.js HTTP/1.1" 404 9616
+INFO 2024-07-12 21:10:57,191 "POST /student/students/2/update/ HTTP/1.1" 302 0
+INFO 2024-07-12 21:10:57,328 "GET /student/students/2/ HTTP/1.1" 200 18959
+INFO 2024-07-12 21:10:57,567 "GET /media/students/profile/image.webp HTTP/1.1" 304 0
+WARNING 2024-07-12 21:10:57,735 Not Found: /student/students/2/assets/styles.css
+WARNING 2024-07-12 21:10:57,739 "GET /student/students/2/assets/styles.css HTTP/1.1" 404 9595
+WARNING 2024-07-12 21:10:57,867 Not Found: /student/students/2/dist/apexcharts.js
+WARNING 2024-07-12 21:10:57,869 "GET /student/students/2/dist/apexcharts.js HTTP/1.1" 404 9598
+WARNING 2024-07-12 21:10:58,018 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 21:10:58,025 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 21:10:58,198 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 21:10:58,204 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+WARNING 2024-07-12 21:10:58,636 Not Found: /student/students/2/assets/data.js
+WARNING 2024-07-12 21:10:58,640 "GET /student/students/2/assets/data.js HTTP/1.1" 404 9586
+WARNING 2024-07-12 21:10:58,856 Not Found: /student/students/2/assets/scripts.js
+WARNING 2024-07-12 21:10:58,857 "GET /student/students/2/assets/scripts.js HTTP/1.1" 404 9595
+INFO 2024-07-12 21:11:31,836 "GET /student/teachers/ HTTP/1.1" 200 17100
+INFO 2024-07-12 21:11:31,883 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,906 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,912 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,927 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,933 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,962 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,972 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,974 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,976 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,986 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,986 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,996 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:31,999 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 21:11:32,003 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 21:11:32,093 Not Found: /student/teachers/assets/styles.css
+WARNING 2024-07-12 21:11:32,096 "GET /student/teachers/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:11:32,292 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:11:32,300 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 21:11:32,491 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:11:32,495 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:11:32,791 Not Found: /student/teachers/dist/apexcharts.js
+WARNING 2024-07-12 21:11:32,794 "GET /student/teachers/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 21:11:33,257 Not Found: /student/teachers/assets/data.js
+WARNING 2024-07-12 21:11:33,261 "GET /student/teachers/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 21:11:33,413 Not Found: /student/teachers/assets/scripts.js
+WARNING 2024-07-12 21:11:33,416 "GET /student/teachers/assets/scripts.js HTTP/1.1" 404 9589

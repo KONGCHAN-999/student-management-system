@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Delete Cost School{% endblock title %}
+
+{% block content %}
+<div class="container">
+    <h2>Are you sure you want to delete this cost school?</h2>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Confirm</button>
+        <a href="{% url 'costschool-list' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock content %}

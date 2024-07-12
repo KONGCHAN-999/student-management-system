@@ -63,11 +63,19 @@ urlpatterns = [
     ),
     
     #Years link
-    path("years/", views.YearListView.as_view(), name="years-list"),
-    path("years/create/", views.YearsCreateView.as_view(), name="years-create"),
+    path('years/', views.YearListView.as_view(), name='year-list'),
+    path('years/create/', views.YearCreateView.as_view(), name='year-create'),
+    path('years/<int:pk>/update/', views.YearUpdateView.as_view(), name='year-update'),
+    path('years/<int:pk>/delete/', views.YearDeleteView.as_view(), name='year-delete'),
     
     #Cost
-    path('costschool/', views.CostSchoolListView.as_view(), name='costschool-list'),
+    # path('costschool/', views.CostSchoolListView.as_view(), name='costschool-list'),
+    # path('costschool/<int:pk>/', views.CostSchoolDetailView.as_view(), name='costschool-detail'),
+    # path('costschool/create/', views.CostSchoolCreateView.as_view(), name='costschool-create'),
+    # path('costschool/<int:pk>/update/', views.CostSchoolUpdateView.as_view(), name='costschool-update'),
+    # path('costschool/<int:pk>/delete/', views.CostSchoolDeleteView.as_view(), name='costschool-delete'),
+    
+    path('costschools/', views.CostSchoolListView.as_view(), name='costschool-list'),
     path('costschool/<int:pk>/', views.CostSchoolDetailView.as_view(), name='costschool-detail'),
     path('costschool/create/', views.CostSchoolCreateView.as_view(), name='costschool-create'),
     path('costschool/<int:pk>/update/', views.CostSchoolUpdateView.as_view(), name='costschool-update'),

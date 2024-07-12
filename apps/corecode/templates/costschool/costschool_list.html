@@ -7,35 +7,41 @@
 {% endblock breadcrumb %}
 
 {% block content %}
-<table id="costschooltable" class="table table-bordered table-hover">
-    <thead class="thead-light">
-        <tr>
-            <th>S/N</th>
-            <th>Cost</th>
-            <th>Session ID</th>
-            <th>Year Level ID</th>
-        </tr>
-    </thead>
-    <tbody>
-        {% for costschool in costschool %}
-        <tr class='clickable-row' data-href="{% url 'costschool-detail' costschool.id %}">
-            <td>{{ forloop.counter }}</td>
-            <td>{{ costschool.cost }}</td>
-            <td>{{ costschool.session_id }}</td>
-            <td>{{ costschool.year_level_id }}</td>
-        </tr>
-        {% endfor %}
-    </tbody>
-</table>
+<div class="table-responsive">
+    <table id="costschooltable" class="table table-bordered table-hover">
+        <thead class="thead-light">
+            <tr>
+                <th>S/N</th>
+                <th>Cost</th>
+                <th>Academic Session</th>
+                <th>Year Level</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for costschool in costschools %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ costschool.cost }}</td>
+                <td>{{ costschool.academicSession }}</td>
+                <td>{{ costschool.year_level }}</td>
+                <td>
+                    {% if costschool.id %}
+                    <a href="{% url 'costschool-update' costschool.id %}" class="btn btn-sm btn-info">Edit</a>
+                    <a href="{% url 'costschool-delete' costschool.id %}" class="btn btn-sm btn-danger">Delete</a>
+                    {% else %}
+                    <span class="text-danger">Invalid ID</span>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
 {% endblock content %}
 
 {% block morejs %}
 <script>
-    $('#costschooltable').DataTable({
-        select: false
-    });
-    $('.clickable-row').on('click', function () {
-        window.location = $(this).data('href');
-    });
+    $('#costschooltable').DataTable();
 </script>
 {% endblock morejs %}

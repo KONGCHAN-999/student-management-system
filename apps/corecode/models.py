@@ -1,4 +1,5 @@
 from django.db import models
+from django.urls import reverse
 
 # Create your models here.
 
@@ -77,11 +78,15 @@ class Year(models.Model):
 class CostSchool(models.Model):
     cost_school_id = models.AutoField(primary_key=True)
     cost = models.CharField(max_length=255)
-    session_id = models.IntegerField()
-    year_level_id = models.IntegerField()
+    academicSession = models.ForeignKey(
+        AcademicSession, on_delete=models.CASCADE, verbose_name="AcademicSession"
+    )
+    year_level = models.ForeignKey(
+        Year, on_delete=models.CASCADE, verbose_name="Year"
+    )
 
     def __str__(self):
-        return f"{self.cost} (Session: {self.session_id}, Year Level: {self.year_level_id})"
+        return f"{self.cost} (Session: {self.academicSession}, Year Level: {self.year_level})"
 
     def get_absolute_url(self):
         return reverse('costschool-detail', kwargs={'pk': self.pk})

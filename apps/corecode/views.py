@@ -275,23 +275,37 @@ class CurrentSessionAndTermView(LoginRequiredMixin, View):
 
 
 #Years
-class YearListView(LoginRequiredMixin, ListView):
+class YearListView(ListView):
     model = Year
-    template_name = "years/year_list.html"
-    
- 
+    template_name = 'years/year_list.html'
+    context_object_name = 'years'
+
+class YearCreateView(CreateView):
+    model = Year
+    fields = ['name']
+    template_name = 'years/year_form.html'
+    success_url = reverse_lazy('year-list')
+
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context["form"] = YearForm()
+        context['title'] = 'Create Year'
         return context
-    
-class YearsCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+
+class YearUpdateView(UpdateView):
     model = Year
-    form_class = YearForm
-    template_name = "corecode/mgt_form.html"
-    success_url = reverse_lazy("years")
-    success_message = "New year successfully added"
- 
+    fields = ['name']
+    template_name = 'years/year_form.html'
+    success_url = reverse_lazy('year-list')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['title'] = 'Update Year'
+        return context
+
+class YearDeleteView(DeleteView):
+    model = Year
+    template_name = 'years/year_confirm_delete.html'
+    success_url = reverse_lazy('year-list')
  
 #Cost
 

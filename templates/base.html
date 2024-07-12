@@ -23,6 +23,30 @@
 
   <!-- Google Font: Source Sans Pro -->
   <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+
+  <!-- Dashboard Link -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" />
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/styles.css" />
 </head>
 
 <body class="hold-transition sidebar-mini layout-fixed layout-navbar-fixed layout-footer-fixed">
@@ -85,6 +109,16 @@
 
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
+              <a href="/" class="nav-link">
+                <i class='nav-icon bx bxs-dashboard'></i>
+                <p>
+                  Dashboard
+                </p>
+              </a>
+            </li>
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
                 <i class="nav-icon fas fa-bars"></i>
                 <p>
@@ -139,7 +173,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'years-list' %}" class="nav-link">
+                  <a href="{% url 'year-list' %}" class="nav-link">
                     <i class='nav-icon bx bx-receipt'></i>
 
                     <p>
@@ -169,7 +203,7 @@
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'costschool-list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-wallet' ></i>
+                    <i class='nav-icon bx bx-wallet'></i>
                     <p>
                       Cost
                     </p>
@@ -189,7 +223,7 @@
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-copy"></i>
+                <i class="nav-icon fas fa-money-bill-alt"></i>
                 <p>
                   Registration
                   <i class="fas fa-angle-left right"></i>
@@ -198,17 +232,17 @@
               <ul class="nav nav-treeview box_link_native_menu">
                 <li class="nav-item">
                   <a href="{% url 'invoice-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <i class='nav-icon bx bx-wallet'></i>
                     <p>
-                      ລົງທະບຽນຮຽນ
+                      Register classes
                     </p>
                   </a>
                 </li>
                 <li class="nav-item">
                   <a href="{% url 'create-result' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <i class='nav-icon bx bx-wallet'></i>
                     <p>
-                      ຊຳລະຄ່າຮຽນ
+                      Pay tuition 
                     </p>
                   </a>
                 </li>
@@ -217,7 +251,7 @@
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-copy"></i>
+                <i class='nav-icon bx bx-notepad'></i>
                 <p>
                   Assessment
                   <i class="fas fa-angle-left right"></i>
@@ -246,7 +280,7 @@
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-copy"></i>
+                <i class='nav-icon bx bxs-report'></i>
                 <p>
                   Report
                   <i class="fas fa-angle-left right"></i>
@@ -349,6 +383,14 @@
 
 
   </div>
+
+  <!-- ./wrapper -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js"></script>
+  <script src="dist/apexcharts.js"></script>
+  <script src="./assets/data.js"></script>
+  <script src="./assets/scripts.js"></script>
+
   <!-- ./wrapper -->
 
   <!-- REQUIRED SCRIPTS -->
@@ -391,6 +433,11 @@
   {% block morejs %}
 
   {% endblock morejs %}
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/scripts.js"></script>
 
 
 

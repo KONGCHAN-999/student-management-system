@@ -6,8 +6,8 @@ def site_defaults(request):
     current_term = AcademicTerm.objects.filter(current=True).first()
     vals = SiteConfig.objects.all()
     contexts = {
-        "current_session": current_session.name,
-        "current_term": current_term.name,
+        "current_session": current_session,
+        "current_term": current_term,
     }
     for val in vals:
         contexts[val.key] = val.value

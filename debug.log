@@ -5507,3 +5507,75 @@ Traceback (most recent call last):
 django.db.utils.OperationalError: no such table: corecode_costschool
 ERROR 2024-07-07 19:02:53,427 "POST /costschool/create/ HTTP/1.1" 500 174689
 INFO 2024-07-07 19:03:08,216 "GET /costschool/ HTTP/1.1" 200 13232
+INFO 2024-07-12 18:55:26,511 Watching for file changes with StatReloader
+INFO 2024-07-12 18:59:19,193 Watching for file changes with StatReloader
+INFO 2024-07-12 18:59:37,850 "GET / HTTP/1.1" 302 0
+INFO 2024-07-12 18:59:38,229 "GET /accounts/login/?next=/ HTTP/1.1" 200 3253
+INFO 2024-07-12 18:59:38,850 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-12 18:59:38,921 "GET /static/css/login.css HTTP/1.1" 200 531
+INFO 2024-07-12 18:59:38,975 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-12 18:59:38,983 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-12 18:59:38,990 "GET /static/dist/img/images.jfif HTTP/1.1" 200 10646
+INFO 2024-07-12 18:59:39,005 "GET /static/dist/css/login-page.css HTTP/1.1" 200 9064
+INFO 2024-07-12 18:59:39,035 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-12 18:59:39,083 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-12 18:59:39,131 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-12 18:59:39,153 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-12 18:59:39,168 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-12 18:59:39,223 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-12 18:59:39,223 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-12 18:59:39,237 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-12 18:59:39,736 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-12 18:59:42,201 Not Found: /favicon.ico
+WARNING 2024-07-12 18:59:42,202 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-12 18:59:57,079 "POST /accounts/login/ HTTP/1.1" 200 3362
+INFO 2024-07-12 19:00:38,161 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-12 19:00:38,372 "GET / HTTP/1.1" 200 16829
+INFO 2024-07-12 19:00:38,396 "GET /static/css/home_page.css HTTP/1.1" 200 302
+INFO 2024-07-12 19:00:38,437 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+WARNING 2024-07-12 19:00:38,517 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 19:00:38,521 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 19:00:38,523 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:00:38,554 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:00:38,598 Not Found: /assets/styles.css
+WARNING 2024-07-12 19:00:38,601 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:00:38,821 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 19:00:38,823 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 19:00:39,021 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:00:39,022 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:00:39,239 Not Found: /assets/data.js
+WARNING 2024-07-12 19:00:39,240 "GET /assets/data.js HTTP/1.1" 404 8043
+INFO 2024-07-12 19:00:39,452 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-12 19:00:39,592 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+WARNING 2024-07-12 19:00:40,011 Not Found: /assets/data.js
+WARNING 2024-07-12 19:00:40,014 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:00:40,248 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:00:40,253 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 19:01:45,401 "GET / HTTP/1.1" 200 16829
+INFO 2024-07-12 19:01:45,466 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,466 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,476 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,480 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+WARNING 2024-07-12 19:01:45,520 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 19:01:45,531 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 19:01:45,534 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 19:01:45,546 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+INFO 2024-07-12 19:01:45,640 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,640 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,650 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,651 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,657 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,657 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 19:01:45,666 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+WARNING 2024-07-12 19:01:45,702 Not Found: /assets/data.js
+WARNING 2024-07-12 19:01:45,705 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:01:45,896 Not Found: /assets/styles.css
+WARNING 2024-07-12 19:01:45,897 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:01:46,057 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 19:01:46,060 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 19:01:46,211 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:01:46,213 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 19:01:46,685 Not Found: /assets/data.js
+WARNING 2024-07-12 19:01:46,687 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 19:01:46,903 Not Found: /assets/scripts.js
+WARNING 2024-07-12 19:01:46,904 "GET /assets/scripts.js HTTP/1.1" 404 8052

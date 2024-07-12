@@ -8568,3 +8568,69 @@ WARNING 2024-07-12 23:00:07,039 Not Found: /staff/1/update/assets/data.js
 WARNING 2024-07-12 23:00:07,048 "GET /staff/1/update/assets/data.js HTTP/1.1" 404 8921
 WARNING 2024-07-12 23:00:07,336 Not Found: /staff/1/update/assets/scripts.js
 WARNING 2024-07-12 23:00:07,340 "GET /staff/1/update/assets/scripts.js HTTP/1.1" 404 8930
+INFO 2024-07-12 23:23:56,035 "GET /staff/1/update/ HTTP/1.1" 200 20907
+INFO 2024-07-12 23:23:56,106 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,113 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,114 "GET /static/css/home_page.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,116 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,122 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,142 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,167 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,178 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,210 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,211 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,233 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,235 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,244 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,247 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-12 23:23:56,295 Not Found: /staff/1/update/assets/styles.css
+WARNING 2024-07-12 23:23:56,313 "GET /staff/1/update/assets/styles.css HTTP/1.1" 404 8930
+INFO 2024-07-12 23:23:56,368 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-12 23:23:56,369 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-12 23:23:56,515 Not Found: /staff/1/update/assets/data.js
+WARNING 2024-07-12 23:23:56,516 "GET /staff/1/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 23:23:56,644 Not Found: /staff/1/update/dist/apexcharts.js
+WARNING 2024-07-12 23:23:56,645 "GET /staff/1/update/dist/apexcharts.js HTTP/1.1" 404 8933
+WARNING 2024-07-12 23:23:56,777 Not Found: /staff/1/update/assets/scripts.js
+WARNING 2024-07-12 23:23:56,778 "GET /staff/1/update/assets/scripts.js HTTP/1.1" 404 8930
+WARNING 2024-07-12 23:23:57,233 Not Found: /staff/1/update/assets/data.js
+WARNING 2024-07-12 23:23:57,234 "GET /staff/1/update/assets/data.js HTTP/1.1" 404 8921
+WARNING 2024-07-12 23:23:57,378 Not Found: /staff/1/update/assets/scripts.js
+WARNING 2024-07-12 23:23:57,378 "GET /staff/1/update/assets/scripts.js HTTP/1.1" 404 8930
+INFO 2024-07-12 23:27:11,197 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2024-07-12 23:27:11,206 "GET / HTTP/1.1" 302 0
+INFO 2024-07-12 23:27:11,250 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-12 23:27:11,309 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:27:11,309 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-12 23:27:11,309 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-12 23:27:31,605 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-12 23:27:31,748 "GET / HTTP/1.1" 200 18915
+WARNING 2024-07-12 23:27:31,820 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-12 23:27:31,833 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-12 23:27:31,847 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-12 23:27:31,862 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-12 23:27:32,071 Not Found: /dist/apexcharts.js
+WARNING 2024-07-12 23:27:32,073 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-12 23:27:32,263 Not Found: /assets/styles.css
+WARNING 2024-07-12 23:27:32,268 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-12 23:27:32,592 Not Found: /assets/data.js
+WARNING 2024-07-12 23:27:32,594 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 23:27:32,897 Not Found: /assets/scripts.js
+WARNING 2024-07-12 23:27:32,904 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-12 23:27:33,449 Not Found: /assets/data.js
+WARNING 2024-07-12 23:27:33,462 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-12 23:27:33,692 Not Found: /assets/scripts.js
+WARNING 2024-07-12 23:27:33,693 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-12 23:27:53,217 "GET /student/students/ HTTP/1.1" 200 18004
+WARNING 2024-07-12 23:27:53,464 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-12 23:27:53,469 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-12 23:27:53,595 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-12 23:27:53,607 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-12 23:27:53,752 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 23:27:53,755 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-12 23:27:53,919 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 23:27:53,926 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 23:27:54,349 Not Found: /student/students/assets/data.js
+WARNING 2024-07-12 23:27:54,351 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-12 23:27:54,511 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-12 23:27:54,514 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589

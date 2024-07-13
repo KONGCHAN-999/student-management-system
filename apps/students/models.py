@@ -9,6 +9,7 @@ class Student(models.Model):
    
     GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
     
+    studentcode = models.IntegerField()
     gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
     studentname = models.CharField(max_length=200, unique=True)
     studentsurname = models.CharField(max_length=200)

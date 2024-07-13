@@ -1,23 +1,23 @@
 {% extends 'base.html' %}
 
-{% block title %}Delete Year{% endblock title %}
+{% block title %}ລຶບປີ {% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-secondary" href="{% url 'year-list' %}">Back to list</a>
+<a class="btn btn-secondary" href="{% url 'year-list' %}">ກັບໄປທີ່ລາຍຊື່ </a>
 {% endblock breadcrumb %}
 
 {% block content %}
 <div class="card">
   <div class="card-header">
-    <h3 class="card-title">Delete Year</h3>
+    <h3 class="card-title">ລຶບປີ</h3>
   </div>
   <div class="card-body">
     <form method="post">
       {% csrf_token %}
-      <p>Are you sure you want to delete "{{ object.name }}"?</p>
+      <p>ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບ "{{ object.name }}"?</p>
       <div class="form-group">
-        <button type="submit" class="btn btn-danger">Yes, delete</button>
-        <a href="{% url 'year-list' %}" class="btn btn-secondary">Cancel</a>
+        <button type="submit" class="btn btn-danger">ແມ່ນແລ້ວ, ລຶບ</button>
+        <a href="{% url 'year-list' %}" class="btn btn-secondary">ຍົກເລີກ</a>
       </div>
     </form>
   </div>

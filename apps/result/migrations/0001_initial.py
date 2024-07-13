@@ -9,7 +9,6 @@ class Migration(migrations.Migration):
     initial = True
 
     dependencies = [
-        ('students', '__first__'),
         ('corecode', '0001_initial'),
     ]
 

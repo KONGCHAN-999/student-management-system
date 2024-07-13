@@ -9031,3 +9031,225 @@ WARNING 2024-07-13 10:33:54,371 Not Found: /subject/list/assets/data.js
 WARNING 2024-07-13 10:33:54,376 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
 WARNING 2024-07-13 10:33:54,610 Not Found: /subject/list/assets/scripts.js
 WARNING 2024-07-13 10:33:54,611 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:35:04,545 "GET /subject/1/update/ HTTP/1.1" 200 16957
+WARNING 2024-07-13 10:35:04,848 Not Found: /subject/1/update/assets/styles.css
+WARNING 2024-07-13 10:35:04,854 "GET /subject/1/update/assets/styles.css HTTP/1.1" 404 8103
+WARNING 2024-07-13 10:35:05,038 Not Found: /subject/1/update/dist/apexcharts.js
+WARNING 2024-07-13 10:35:05,039 "GET /subject/1/update/dist/apexcharts.js HTTP/1.1" 404 8106
+WARNING 2024-07-13 10:35:05,238 Not Found: /subject/1/update/assets/scripts.js
+WARNING 2024-07-13 10:35:05,247 "GET /subject/1/update/assets/scripts.js HTTP/1.1" 404 8103
+WARNING 2024-07-13 10:35:05,470 Not Found: /subject/1/update/assets/data.js
+WARNING 2024-07-13 10:35:05,473 "GET /subject/1/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:35:05,848 Not Found: /subject/1/update/assets/data.js
+WARNING 2024-07-13 10:35:05,856 "GET /subject/1/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:35:06,105 Not Found: /subject/1/update/assets/scripts.js
+WARNING 2024-07-13 10:35:06,106 "GET /subject/1/update/assets/scripts.js HTTP/1.1" 404 8103
+INFO 2024-07-13 10:38:30,165 "GET /session/list/ HTTP/1.1" 200 18319
+WARNING 2024-07-13 10:38:30,604 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:38:30,607 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:38:30,965 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:38:30,972 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:38:31,439 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:38:31,447 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:38:31,985 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:38:31,986 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:38:32,518 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:38:32,522 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:38:33,198 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:38:33,200 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:38:56,651 "GET /session/list/ HTTP/1.1" 200 18338
+WARNING 2024-07-13 10:38:57,445 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:38:57,458 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:38:58,293 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:38:58,305 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:38:58,916 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:38:58,921 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:39:00,021 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:39:00,023 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:39:01,517 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:39:01,525 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:39:02,486 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:39:02,488 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:39:42,571 "GET /session/list/ HTTP/1.1" 200 18366
+WARNING 2024-07-13 10:39:43,183 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:39:43,185 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:39:43,959 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:39:43,960 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:39:44,924 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:39:44,926 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:39:45,617 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:39:45,620 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:39:46,970 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:39:46,973 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:39:48,009 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:39:48,012 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:40:50,575 "GET /session/list/ HTTP/1.1" 200 18383
+WARNING 2024-07-13 10:40:51,420 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:40:51,423 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:40:51,995 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:40:51,996 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:40:52,455 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:40:52,457 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:40:53,258 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:40:53,267 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:40:53,990 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:40:53,992 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:40:54,251 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:40:54,252 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:41:09,588 "GET /session/list/ HTTP/1.1" 200 18383
+WARNING 2024-07-13 10:41:10,652 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:41:10,670 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:41:11,831 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:41:11,838 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:41:12,156 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:41:12,157 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:41:12,359 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:41:12,365 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:41:13,336 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:41:13,339 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:41:14,226 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:41:14,230 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:41:43,480 - Broken pipe from ('127.0.0.1', 53273)
+ERROR 2024-07-13 10:41:46,620 Internal Server Error: /session/create/
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.IntegrityError: UNIQUE constraint failed: corecode_academicsession.name
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 103, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\base.py", line 142, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 184, in post
+    return super().post(request, *args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 153, in post
+    return self.form_valid(form)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\contrib\messages\views.py", line 12, in form_valid
+    response = super().form_valid(form)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\generic\edit.py", line 135, in form_valid
+    self.object = form.save()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\forms\models.py", line 548, in save
+    self.instance.save()
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 831, in save
+    self.save_base(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 882, in save_base
+    updated = self._save_table(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1025, in _save_table
+    results = self._do_insert(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1066, in _do_insert
+    return manager._insert(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 85, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1790, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1657, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 103, in execute
+    return super().execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\IATER\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 357, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.IntegrityError: UNIQUE constraint failed: corecode_academicsession.name
+ERROR 2024-07-13 10:41:46,631 "POST /session/create/ HTTP/1.1" 500 176889
+INFO 2024-07-13 10:42:00,578 "POST /session/create/ HTTP/1.1" 200 17394
+WARNING 2024-07-13 10:42:01,674 Not Found: /session/create/assets/styles.css
+WARNING 2024-07-13 10:42:01,683 "GET /session/create/assets/styles.css HTTP/1.1" 404 8097
+WARNING 2024-07-13 10:42:03,879 Not Found: /session/create/assets/scripts.js
+WARNING 2024-07-13 10:42:03,882 "GET /session/create/assets/scripts.js HTTP/1.1" 404 8097
+WARNING 2024-07-13 10:42:05,353 Not Found: /session/create/assets/data.js
+WARNING 2024-07-13 10:42:05,354 "GET /session/create/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-13 10:42:06,456 Not Found: /session/create/dist/apexcharts.js
+WARNING 2024-07-13 10:42:06,457 "GET /session/create/dist/apexcharts.js HTTP/1.1" 404 8100
+WARNING 2024-07-13 10:42:07,182 Not Found: /session/create/assets/data.js
+WARNING 2024-07-13 10:42:07,186 "GET /session/create/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-13 10:42:07,497 Not Found: /session/create/assets/scripts.js
+WARNING 2024-07-13 10:42:07,499 "GET /session/create/assets/scripts.js HTTP/1.1" 404 8097
+INFO 2024-07-13 10:42:12,844 "POST /session/create/ HTTP/1.1" 302 0
+INFO 2024-07-13 10:42:13,060 "GET /session/list/ HTTP/1.1" 200 19294
+WARNING 2024-07-13 10:42:13,595 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:42:13,614 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:42:13,765 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:42:13,771 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:42:13,981 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:42:13,994 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:42:14,141 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:42:14,149 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:42:14,831 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:42:14,839 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:42:15,087 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:42:15,089 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:48:10,251 "POST /session/create/ HTTP/1.1" 200 17387
+WARNING 2024-07-13 10:48:10,524 Not Found: /session/create/assets/data.js
+WARNING 2024-07-13 10:48:10,525 "GET /session/create/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-13 10:48:10,722 Not Found: /session/create/assets/styles.css
+WARNING 2024-07-13 10:48:10,724 "GET /session/create/assets/styles.css HTTP/1.1" 404 8097
+WARNING 2024-07-13 10:48:10,923 Not Found: /session/create/dist/apexcharts.js
+WARNING 2024-07-13 10:48:10,926 "GET /session/create/dist/apexcharts.js HTTP/1.1" 404 8100
+WARNING 2024-07-13 10:48:11,083 Not Found: /session/create/assets/scripts.js
+WARNING 2024-07-13 10:48:11,086 "GET /session/create/assets/scripts.js HTTP/1.1" 404 8097
+WARNING 2024-07-13 10:48:11,447 Not Found: /session/create/assets/data.js
+WARNING 2024-07-13 10:48:11,448 "GET /session/create/assets/data.js HTTP/1.1" 404 8088
+WARNING 2024-07-13 10:48:11,680 Not Found: /session/create/assets/scripts.js
+WARNING 2024-07-13 10:48:11,680 "GET /session/create/assets/scripts.js HTTP/1.1" 404 8097
+INFO 2024-07-13 10:48:18,204 - Broken pipe from ('127.0.0.1', 53690)
+INFO 2024-07-13 10:48:18,425 "GET /session/list/ HTTP/1.1" 200 19149
+WARNING 2024-07-13 10:48:18,692 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:48:18,694 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:48:18,857 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:48:18,872 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:48:19,037 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:48:19,040 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:48:19,236 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:48:19,238 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:48:19,736 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:48:19,738 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:48:19,900 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:48:19,901 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:48:33,389 "POST /session/create/ HTTP/1.1" 302 0
+INFO 2024-07-13 10:48:33,644 "GET /session/list/ HTTP/1.1" 200 19646
+WARNING 2024-07-13 10:48:33,937 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:48:33,941 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:48:34,104 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:48:34,106 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:48:34,261 Not Found: /session/list/assets/styles.css
+WARNING 2024-07-13 10:48:34,271 "GET /session/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 10:48:34,425 Not Found: /session/list/dist/apexcharts.js
+WARNING 2024-07-13 10:48:34,434 "GET /session/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:48:34,892 Not Found: /session/list/assets/data.js
+WARNING 2024-07-13 10:48:34,893 "GET /session/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 10:48:35,072 Not Found: /session/list/assets/scripts.js
+WARNING 2024-07-13 10:48:35,075 "GET /session/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 10:48:43,726 - Broken pipe from ('127.0.0.1', 53685)
+INFO 2024-07-13 10:48:44,005 "GET /session/2/update/ HTTP/1.1" 200 17270
+WARNING 2024-07-13 10:48:44,280 Not Found: /session/2/update/assets/styles.css
+WARNING 2024-07-13 10:48:44,284 "GET /session/2/update/assets/styles.css HTTP/1.1" 404 8103
+WARNING 2024-07-13 10:48:44,459 Not Found: /session/2/update/assets/scripts.js
+WARNING 2024-07-13 10:48:44,462 "GET /session/2/update/assets/scripts.js HTTP/1.1" 404 8103
+WARNING 2024-07-13 10:48:44,708 Not Found: /session/2/update/dist/apexcharts.js
+WARNING 2024-07-13 10:48:44,715 "GET /session/2/update/dist/apexcharts.js HTTP/1.1" 404 8106
+WARNING 2024-07-13 10:48:44,885 Not Found: /session/2/update/assets/data.js
+WARNING 2024-07-13 10:48:44,897 "GET /session/2/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:48:45,351 Not Found: /session/2/update/assets/data.js
+WARNING 2024-07-13 10:48:45,359 "GET /session/2/update/assets/data.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 10:48:45,548 Not Found: /session/2/update/assets/scripts.js
+WARNING 2024-07-13 10:48:45,549 "GET /session/2/update/assets/scripts.js HTTP/1.1" 404 8103

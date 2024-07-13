@@ -1,11 +1,19 @@
 {% extends 'base.html' %}
 {% load widget_tweaks %}
 
-{% block title %}Edit Student{% endblock title %}
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+        href="{% url 'student-list' %}">
+        <i class='bx bx-chevron-left'></i>
+        ຍ້ອນກັບ</a>
+    <div>Edit Student Information</div>
+    <div></div>
+</div>
+{% endblock title %}
 
 {% block content %}
 <div class="container mt-4">
-    <h2 class="mb-4">Edit Student Information</h2>
     <form method="post" enctype="multipart/form-data">
         {% csrf_token %}
         <div class="form-group">
@@ -71,7 +79,7 @@
             <input type="text" class="form-control" id="id_country" name="country" value="{{ form.country.value }}">
         </div>
 
-        <button type="submit" class="btn btn-primary">Update</button>
+        <button type="submit" class="btn btn-primary w-100 p-2">Update</button>
     </form>
 </div>
 {% endblock content %}

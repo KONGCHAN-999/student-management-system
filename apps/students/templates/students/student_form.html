@@ -1,69 +1,76 @@
 {% extends 'base.html' %}
 {% load widget_tweaks %}
 
-{% block title %}New Student{% endblock title %}
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+  <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;" href="{% url 'student-list' %}">
+    <i class='bx bx-chevron-left'></i>
+    ຍ້ອນກັບ</a>
+  <div>ເພີ່ມຂໍ້ມູນນັກຮຽນ</div>
+  <div></div>
+</div>
+{% endblock title %}
 
 {% block content %}
 <div class="container mt-4">
-  <h2 class="mb-4">Add New Student</h2>
   <form method="post" enctype="multipart/form-data">
     {% csrf_token %}
     <div class="form-group">
-      <label for="id_studentcode">Student Code:</label>
+      <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
       <input type="text" class="form-control" id="id_studentcode" name="studentcode" required>
     </div>
     <div class="form-group">
-      <label for="id_gender">Gender:</label>
+      <label for="id_gender">ເພດ:</label>
       <select class="form-control" id="id_gender" name="gender">
-        <option value="male">Male</option>
-        <option value="female">Female</option>
+        <option value="male">ຊາຍ</option>
+        <option value="female">ຍີງ</option>
       </select>
     </div>
     <div class="form-group">
-      <label for="id_studentname">Student Name:</label>
+      <label for="id_studentname">ຊື່ນັກສືກສາ:</label>
       <input type="text" class="form-control" id="id_studentname" name="studentname" required>
     </div>
     <div class="form-group">
-      <label for="id_studentsurname">Student Surname:</label>
+      <label for="id_studentsurname">ນາມສະກຸນ ນັກສືກສາ:</label>
       <input type="text" class="form-control" id="id_studentsurname" name="studentsurname" required>
     </div>
     <div class="form-group">
-      <label for="id_profileimage">Profile Image:</label>
+      <label for="id_profileimage">ຮູບນັກສືກສາ:</label>
       <input type="file" class="form-control-file" id="id_profileimage" name="profileimage">
     </div>
     <div class="form-group">
-      <label for="id_date_of_birth">Date of Birth:</label>
+      <label for="id_date_of_birth">ວັນເດືອນປີເກີດ</label>
       <input type="date" class="form-control" id="id_date_of_birth" name="date_of_birth" required>
     </div>
     <div class="form-group">
-      <label for="id_age">Age:</label>
+      <label for="id_age">ອາຍຸ:</label>
       <input type="text" class="form-control" id="id_age" name="age">
     </div>
     <div class="form-group">
-      <label for="id_tel">Telephone:</label>
+      <label for="id_tel">ເບີໂທ:</label>
       <input type="text" class="form-control" id="id_tel" name="tel" required>
     </div>
     <div class="form-group">
-      <label for="id_email">Email:</label>
+      <label for="id_email">ອີເມວ:</label>
       <input type="email" class="form-control" id="id_email" name="email" required>
     </div>
     <div class="form-group">
-      <label for="id_ethnic">Ethnicity:</label>
+      <label for="id_ethnic">ຊົນເຜົ່າ:</label>
       <input type="text" class="form-control" id="id_ethnic" name="ethnic">
     </div>
     <div class="form-group">
-      <label for="id_village">Village:</label>
+      <label for="id_village">ບ້ານ:</label>
       <input type="text" class="form-control" id="id_village" name="village">
     </div>
     <div class="form-group">
-      <label for="id_district">District:</label>
+      <label for="id_district">ເມືອງ:</label>
       <input type="text" class="form-control" id="id_district" name="district">
     </div>
     <div class="form-group">
-      <label for="id_country">Country:</label>
+      <label for="id_country">ແຂວງ:</label>
       <input type="text" class="form-control" id="id_country" name="country">
     </div>
-    <button type="submit" class="btn btn-primary">Submit</button>
+    <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
   </form>
 </div>
 {% endblock content %}

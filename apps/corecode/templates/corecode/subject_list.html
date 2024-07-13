@@ -53,7 +53,6 @@
               {% for field in form %}
                   <div class="form-group">
                     {{field.label_tag}}
-                    {{ field|:"form-control" }}
                     {{ field|add_class:"form-control" }}
                   </div>
               {% endfor %}

@@ -423,3 +423,515 @@ Traceback (most recent call last):
     return Database.Cursor.execute(self, query, params)
 django.db.utils.OperationalError: no such table: django_session
 ERROR 2024-07-13 12:39:14,379 "POST /accounts/login/ HTTP/1.1" 500 193306
+INFO 2024-07-13 12:40:33,783 Watching for file changes with StatReloader
+ERROR 2024-07-13 12:40:40,461 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    if not request.user.is_authenticated:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 251, in inner
+    self._setup()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 404, in _setup
+    self._wrapped = self._setupfunc()
+                    ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\middleware.py", line 33, in <lambda>
+    request.user = SimpleLazyObject(lambda: get_user(request))
+                                            ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\middleware.py", line 13, in get_user
+    request._cached_user = auth.get_user(request)
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\__init__.py", line 209, in get_user
+    user_id = _get_user_session_key(request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\__init__.py", line 62, in _get_user_session_key
+    return get_user_model()._meta.pk.to_python(request.session[SESSION_KEY])
+                                               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 53, in __getitem__
+    return self._session[key]
+           ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+                          ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-13 12:40:40,518 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\middleware.py", line 48, in process_response
+    if request.session.get_expire_at_browser_close():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 285, in get_expire_at_browser_close
+    if (expiry := self.get("_session_expiry")) is None:
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 68, in get
+    return self._session.get(key, default)
+           ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+                          ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-13 12:40:40,521 "GET / HTTP/1.1" 500 165674
+INFO 2024-07-13 14:05:37,452 Watching for file changes with StatReloader
+ERROR 2024-07-13 14:18:48,075 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    if not request.user.is_authenticated:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 251, in inner
+    self._setup()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 404, in _setup
+    self._wrapped = self._setupfunc()
+                    ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\middleware.py", line 33, in <lambda>
+    request.user = SimpleLazyObject(lambda: get_user(request))
+                                            ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\middleware.py", line 13, in get_user
+    request._cached_user = auth.get_user(request)
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\__init__.py", line 209, in get_user
+    user_id = _get_user_session_key(request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\__init__.py", line 62, in _get_user_session_key
+    return get_user_model()._meta.pk.to_python(request.session[SESSION_KEY])
+                                               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 53, in __getitem__
+    return self._session[key]
+           ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+                          ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-13 14:18:48,136 Internal Server Error: /
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 187, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\middleware.py", line 48, in process_response
+    if request.session.get_expire_at_browser_close():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 285, in get_expire_at_browser_close
+    if (expiry := self.get("_session_expiry")) is None:
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 68, in get
+    return self._session.get(key, default)
+           ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\base.py", line 192, in _get_session
+    self._session_cache = self.load()
+                          ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 42, in load
+    s = self._get_session_from_db()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\sessions\backends\db.py", line 32, in _get_session_from_db
+    return self.model.objects.get(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 645, in get
+    num = len(clone)
+          ^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 382, in __len__
+    self._fetch_all()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1928, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2024-07-13 14:18:48,139 "GET / HTTP/1.1" 500 165672
+INFO 2024-07-13 14:22:25,265 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-13 14:22:26,242 Watching for file changes with StatReloader
+INFO 2024-07-13 14:22:29,974 C:\Users\K\Documents\GitHub\student-management-system\apps\result\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-13 14:22:30,978 Watching for file changes with StatReloader
+INFO 2024-07-13 14:22:47,413 C:\Users\K\Documents\GitHub\student-management-system\users\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-13 14:22:48,388 Watching for file changes with StatReloader
+INFO 2024-07-13 14:23:28,761 "GET / HTTP/1.1" 302 0
+INFO 2024-07-13 14:23:28,782 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-13 14:23:29,197 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-13 14:23:29,201 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-13 14:23:29,203 "GET /static/css/login.css HTTP/1.1" 200 556
+INFO 2024-07-13 14:23:29,204 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-13 14:23:29,207 "GET /static/dist/img/images.jfif HTTP/1.1" 200 10646
+INFO 2024-07-13 14:23:29,220 "GET /static/dist/css/login-page.css HTTP/1.1" 200 9064
+INFO 2024-07-13 14:23:29,228 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-13 14:23:29,239 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-13 14:23:29,246 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-13 14:23:29,267 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-13 14:23:29,270 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-13 14:23:29,278 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-13 14:23:29,284 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-13 14:23:29,286 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-13 14:23:29,328 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-13 14:23:29,386 Not Found: /favicon.ico
+WARNING 2024-07-13 14:23:29,387 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-13 14:25:02,101 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-13 14:25:02,125 "GET / HTTP/1.1" 200 18915
+INFO 2024-07-13 14:25:02,178 "GET /static/css/home_page.css HTTP/1.1" 200 302
+WARNING 2024-07-13 14:25:02,194 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-13 14:25:02,194 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-13 14:25:02,201 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-13 14:25:02,202 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-13 14:25:02,228 Not Found: /assets/styles.css
+WARNING 2024-07-13 14:25:02,231 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-13 14:25:02,242 Not Found: /dist/apexcharts.js
+WARNING 2024-07-13 14:25:02,243 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-13 14:25:02,267 Not Found: /assets/data.js
+WARNING 2024-07-13 14:25:02,268 "GET /assets/data.js HTTP/1.1" 404 8043
+INFO 2024-07-13 14:25:02,272 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-13 14:25:02,282 Not Found: /assets/scripts.js
+WARNING 2024-07-13 14:25:02,283 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-13 14:25:02,453 Not Found: /assets/data.js
+WARNING 2024-07-13 14:25:02,453 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-13 14:25:02,478 Not Found: /assets/scripts.js
+WARNING 2024-07-13 14:25:02,479 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-13 14:25:17,204 "GET /years/ HTTP/1.1" 200 16826
+WARNING 2024-07-13 14:25:17,263 Not Found: /years/assets/styles.css
+WARNING 2024-07-13 14:25:17,267 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+INFO 2024-07-13 14:25:17,273 - Broken pipe from ('127.0.0.1', 54538)
+WARNING 2024-07-13 14:25:17,292 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-13 14:25:17,292 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-13 14:25:17,308 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:25:17,309 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:25:17,327 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:25:17,328 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-13 14:25:17,481 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:25:17,481 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:25:17,505 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:25:17,506 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-13 14:25:21,717 "GET /staff/list/ HTTP/1.1" 200 17216
+WARNING 2024-07-13 14:25:21,790 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-13 14:25:21,791 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-13 14:25:21,822 Not Found: /staff/list/dist/apexcharts.js
+WARNING 2024-07-13 14:25:21,822 "GET /staff/list/dist/apexcharts.js HTTP/1.1" 404 8921
+WARNING 2024-07-13 14:25:21,840 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-13 14:25:21,841 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+WARNING 2024-07-13 14:25:21,857 Not Found: /staff/list/assets/styles.css
+WARNING 2024-07-13 14:25:21,857 "GET /staff/list/assets/styles.css HTTP/1.1" 404 8918
+WARNING 2024-07-13 14:25:22,020 Not Found: /staff/list/assets/data.js
+WARNING 2024-07-13 14:25:22,020 "GET /staff/list/assets/data.js HTTP/1.1" 404 8909
+WARNING 2024-07-13 14:25:22,044 Not Found: /staff/list/assets/scripts.js
+WARNING 2024-07-13 14:25:22,044 "GET /staff/list/assets/scripts.js HTTP/1.1" 404 8918
+INFO 2024-07-13 14:25:23,267 "GET /student/students/ HTTP/1.1" 200 17302
+WARNING 2024-07-13 14:25:23,349 Not Found: /student/students/assets/data.js
+WARNING 2024-07-13 14:25:23,349 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-13 14:25:23,365 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-13 14:25:23,366 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+WARNING 2024-07-13 14:25:23,380 Not Found: /student/students/dist/apexcharts.js
+WARNING 2024-07-13 14:25:23,380 "GET /student/students/dist/apexcharts.js HTTP/1.1" 404 9592
+WARNING 2024-07-13 14:25:23,396 Not Found: /student/students/assets/styles.css
+WARNING 2024-07-13 14:25:23,396 "GET /student/students/assets/styles.css HTTP/1.1" 404 9589
+WARNING 2024-07-13 14:25:23,544 Not Found: /student/students/assets/data.js
+WARNING 2024-07-13 14:25:23,545 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
+WARNING 2024-07-13 14:25:23,569 Not Found: /student/students/assets/scripts.js
+WARNING 2024-07-13 14:25:23,569 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-13 14:25:25,213 "GET /student/students/create/ HTTP/1.1" 200 20614
+WARNING 2024-07-13 14:25:25,272 Not Found: /student/students/create/assets/styles.css
+WARNING 2024-07-13 14:25:25,278 "GET /student/students/create/assets/styles.css HTTP/1.1" 404 9610
+WARNING 2024-07-13 14:25:25,312 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-13 14:25:25,313 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+WARNING 2024-07-13 14:25:25,328 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-13 14:25:25,329 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-13 14:25:25,343 Not Found: /student/students/create/dist/apexcharts.js
+WARNING 2024-07-13 14:25:25,344 "GET /student/students/create/dist/apexcharts.js HTTP/1.1" 404 9613
+WARNING 2024-07-13 14:25:25,455 Not Found: /student/students/create/assets/data.js
+WARNING 2024-07-13 14:25:25,455 "GET /student/students/create/assets/data.js HTTP/1.1" 404 9601
+WARNING 2024-07-13 14:25:25,479 Not Found: /student/students/create/assets/scripts.js
+WARNING 2024-07-13 14:25:25,480 "GET /student/students/create/assets/scripts.js HTTP/1.1" 404 9610
+INFO 2024-07-13 14:25:42,821 "GET /subject/list/ HTTP/1.1" 200 18040
+WARNING 2024-07-13 14:25:42,898 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-13 14:25:42,900 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:25:42,905 Not Found: /subject/list/assets/styles.css
+WARNING 2024-07-13 14:25:42,906 "GET /subject/list/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:25:42,924 Not Found: /subject/list/dist/apexcharts.js
+WARNING 2024-07-13 14:25:42,925 "GET /subject/list/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:25:42,938 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-13 14:25:42,939 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:25:43,075 Not Found: /subject/list/assets/data.js
+WARNING 2024-07-13 14:25:43,076 "GET /subject/list/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:25:43,101 Not Found: /subject/list/assets/scripts.js
+WARNING 2024-07-13 14:25:43,102 "GET /subject/list/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:25:48,717 "GET /years/ HTTP/1.1" 200 16826
+WARNING 2024-07-13 14:25:48,784 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:25:48,785 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:25:48,815 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-13 14:25:48,816 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-13 14:25:48,834 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:25:48,835 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-13 14:25:48,849 Not Found: /years/assets/styles.css
+WARNING 2024-07-13 14:25:48,849 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+WARNING 2024-07-13 14:25:49,023 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:25:49,023 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:25:49,047 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:25:49,048 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-13 14:25:50,053 "GET /years/create/ HTTP/1.1" 200 19241
+WARNING 2024-07-13 14:25:50,115 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:25:50,119 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:25:50,141 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:25:50,142 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:25:50,157 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:25:50,158 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:25:50,173 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:25:50,173 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:25:50,293 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:25:50,293 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:25:50,317 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:25:50,317 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:26:21,978 "GET /years/create/ HTTP/1.1" 200 18530
+WARNING 2024-07-13 14:26:22,058 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:26:22,059 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:26:22,075 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:26:22,076 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:26:22,104 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:26:22,105 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:26:22,123 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:26:22,124 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:26:22,294 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:26:22,295 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:26:22,315 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:26:22,316 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091

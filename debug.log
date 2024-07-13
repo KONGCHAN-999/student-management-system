@@ -935,3 +935,89 @@ WARNING 2024-07-13 14:26:22,294 Not Found: /years/create/assets/data.js
 WARNING 2024-07-13 14:26:22,295 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
 WARNING 2024-07-13 14:26:22,315 Not Found: /years/create/assets/scripts.js
 WARNING 2024-07-13 14:26:22,316 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:27:44,924 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-13 14:27:45,921 Watching for file changes with StatReloader
+INFO 2024-07-13 14:27:49,776 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-13 14:27:50,585 Watching for file changes with StatReloader
+INFO 2024-07-13 14:28:06,824 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-13 14:28:07,692 Watching for file changes with StatReloader
+INFO 2024-07-13 14:28:17,651 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-13 14:28:18,553 Watching for file changes with StatReloader
+INFO 2024-07-13 14:28:44,950 "GET /years/create/ HTTP/1.1" 200 18530
+WARNING 2024-07-13 14:28:45,039 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:28:45,039 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:28:45,057 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:28:45,058 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:28:45,073 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:28:45,073 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:28:45,090 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:28:45,091 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:28:45,240 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:28:45,240 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:28:45,264 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:28:45,265 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:28:48,534 "GET /years/create/ HTTP/1.1" 200 18530
+WARNING 2024-07-13 14:28:48,590 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:28:48,590 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:28:48,623 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:28:48,624 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:28:48,639 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:28:48,640 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:28:48,656 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:28:48,657 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:28:48,792 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:28:48,792 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:28:48,819 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:28:48,819 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:29:13,977 "GET /years/create/ HTTP/1.1" 200 17023
+WARNING 2024-07-13 14:29:14,053 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:14,053 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:14,069 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:29:14,070 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:14,083 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:14,083 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:14,100 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:29:14,101 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:29:14,223 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:14,223 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:14,247 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:14,247 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:29:20,170 "GET /years/ HTTP/1.1" 200 16826
+WARNING 2024-07-13 14:29:20,246 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:29:20,246 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:29:20,262 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:29:20,263 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+WARNING 2024-07-13 14:29:20,283 Not Found: /years/dist/apexcharts.js
+WARNING 2024-07-13 14:29:20,284 "GET /years/dist/apexcharts.js HTTP/1.1" 404 8073
+WARNING 2024-07-13 14:29:20,294 Not Found: /years/assets/styles.css
+WARNING 2024-07-13 14:29:20,295 "GET /years/assets/styles.css HTTP/1.1" 404 8070
+WARNING 2024-07-13 14:29:20,474 Not Found: /years/assets/data.js
+WARNING 2024-07-13 14:29:20,475 "GET /years/assets/data.js HTTP/1.1" 404 8061
+WARNING 2024-07-13 14:29:20,498 Not Found: /years/assets/scripts.js
+WARNING 2024-07-13 14:29:20,499 "GET /years/assets/scripts.js HTTP/1.1" 404 8070
+INFO 2024-07-13 14:29:21,303 "GET /years/create/ HTTP/1.1" 200 17023
+WARNING 2024-07-13 14:29:21,367 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:21,367 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:21,378 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:29:21,379 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:29:21,386 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:21,387 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:21,404 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:29:21,404 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:21,547 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:21,548 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:21,571 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:21,572 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+INFO 2024-07-13 14:29:35,399 "GET /years/create/ HTTP/1.1" 200 16865
+WARNING 2024-07-13 14:29:35,454 Not Found: /years/create/dist/apexcharts.js
+WARNING 2024-07-13 14:29:35,457 "GET /years/create/dist/apexcharts.js HTTP/1.1" 404 8094
+WARNING 2024-07-13 14:29:35,464 Not Found: /years/create/assets/styles.css
+WARNING 2024-07-13 14:29:35,464 "GET /years/create/assets/styles.css HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:35,486 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:35,487 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:35,503 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:35,504 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091
+WARNING 2024-07-13 14:29:35,629 Not Found: /years/create/assets/data.js
+WARNING 2024-07-13 14:29:35,630 "GET /years/create/assets/data.js HTTP/1.1" 404 8082
+WARNING 2024-07-13 14:29:35,652 Not Found: /years/create/assets/scripts.js
+WARNING 2024-07-13 14:29:35,653 "GET /years/create/assets/scripts.js HTTP/1.1" 404 8091

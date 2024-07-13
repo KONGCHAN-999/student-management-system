@@ -22,9 +22,6 @@ class Student(models.Model):
     village = models.CharField(max_length=200)
     district = models.CharField(max_length=200)
     country = models.CharField(max_length=200)
-    current_class = models.ForeignKey(
-        StudentClass, on_delete=models.SET_NULL, blank=True, null=True
-    )
 
     class Meta:
         ordering = ["studentsurname", "studentname"]

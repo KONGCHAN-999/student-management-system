@@ -40,17 +40,28 @@ class StudentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
         return form
 
 
+# class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
+#     model = Student
+#     fields = "__all__"
+#     success_message = "Record successfully updated."
+
+#     def get_form(self):
+#         """add date picker in forms"""
+#         form = super(StudentUpdateView, self).get_form()
+#         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
+#         return form
+
 class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Student
     fields = "__all__"
     success_message = "Record successfully updated."
+    template_name = 'students/student_form_update.html'
 
     def get_form(self):
-        """add date picker in forms"""
+        """Add custom widgets to form fields"""
         form = super(StudentUpdateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
         return form
-
 
 class StudentDeleteView(LoginRequiredMixin, DeleteView):
     model = Student

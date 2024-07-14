@@ -1,17 +1,31 @@
 {% extends 'base.html' %}
 
-{% block title %}Confirm Delete{% endblock title %}
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
+        href="{% url 'register_student_detail' register_student.pk %}">
+        <i class='bx bx-chevron-left'></i>
+        ຍ້ອນກັບ</a>
+    <div style="font-size: 30px;">ຢືນຍັນການລົບ</div>
+    <div></div>
+</div>
+
+
+{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'register_student_list' %}">Back to List</a>
+
 {% endblock breadcrumb %}
 
 {% block content %}
-  <h2>Confirm Delete</h2>
-  <p>Are you sure you want to delete {{ register_student }}?</p>
-  <form method="post">
-      {% csrf_token %}
-      <button type="submit">Confirm</button>
-  </form>
-  <a href="{% url 'register_student_detail' register_student.pk %}">Cancel</a>
+<p>ຕ້ອງການລົບແທ້ບໍ່? ຂໍ້ມູນ: {{ register_student }}</p>
+<form method="post" style="display: flex; gap: 2rem;">
+    {% csrf_token %}
+    <button class="btn btn-danger"
+        style="color: #FFF; font-size: 18px; border: none;   padding: 5px 60px; border-radius: 7px"
+        type="submit">ລົບ</button>
+    <a class="btn btn-warning" style="color: #FFF; padding: 5px 60px;"
+        href="{% url 'register_student_detail' register_student.pk %}">
+        ຍົກເລີກ</a>
+</form>
 {% endblock content %}

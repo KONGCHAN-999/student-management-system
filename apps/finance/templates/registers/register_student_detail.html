@@ -1,23 +1,36 @@
 {% extends 'base.html' %}
 
-{% block title %}Student Details{% endblock title %}
-
-{% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'register_student_list' %}">Back to List</a>
-<a class="btn btn-warning" href="{% url 'register_student_update' register_student.pk %}">Edit</a>
-<a class="btn btn-danger" href="{% url 'register_student_delete' register_student.pk %}">Delete</a>
-{% endblock breadcrumb %}
+{% block content-header %}
+<div class="card-header">
+    <div style="display: flex; justify-content: space-between;">
+        <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
+            href="{% url 'register_student_list' %}">
+            <i class='bx bx-chevron-left'></i>
+            ຍ້ອນກັບ</a>
+        <div style="font-size: 20px;">ລາຍລະອຽດຂໍ້ມູນລົງທະບຽນນັກສືກສາ</div>
+        <div></div>
+    </div>
+    <div class="card-tools">
+        <a class="btn btn-warning" style="color: #FFF;" href="{% url 'register_student_update' register_student.pk %}">
+            <i class="fas fa-edit"></i>
+            ແກ້ໄຂ</a>
+        <a class="btn btn-danger" href="{% url 'register_student_delete' register_student.pk %}">
+            <i class='bx bx-trash '></i>
+            ລົບ</a>
+    </div>
+</div>
+{% endblock content-header %}
 
 {% block content %}
-  <h2>Student Details</h2>
-  <p>Register Code: {{ register_student.registercode }}</p>
-  <p>Student Code: {{ register_student.studentcode }}</p>
-  <p>Student: {{ register_student.student }}</p>
-  <p>Term: {{ register_student.term }}</p>
-  <p>Session: {{ register_student.session }}</p>
-  <p>Class: {{ register_student.class_for }}</p>
-  <p>Date Paid: {{ register_student.date_paid }}</p>
-  <p>Year: {{ register_student.year }}</p>
-  <p>Cost: {{ register_student.cost }}</p>
-  <p>Status: {{ register_student.get_status_display }}</p>
+<p>ເລກທີລົງທະບຽນ: {{ register_student.registercode }}</p>
+<p>ລະຫັດນັກສືກສາ: {{ register_student.studentcode }}</p>
+<p>ນັກສຶກສາ: {{ register_student.student }}</p>
+<p>ພາກຮຽນ: {{ register_student.term }}</p>
+<p>ສົກຮຽນ: {{ register_student.session }}</p>
+<p>ຫ້ອງຮຽນ: {{ register_student.class_for }}</p>
+<p>ວັນທີລົງທະບຽນ: {{ register_student.date_paid }}</p>
+<p>ປີ: {{ register_student.year }}</p>
+<p>ຄ່າຮຽນ: {{ register_student.cost }}</p>
+<p>ສະຖານະຈ່າຍ: {{ register_student.get_status_display }}</p>
+
 {% endblock content %}

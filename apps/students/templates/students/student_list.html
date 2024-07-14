@@ -32,7 +32,7 @@
       <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
         <td>{{ forloop.counter }}</td>
         <td>{{ student.studentcode }}</td>
-        <td>{{ student.studentsurname }} {{ student.studentname }}</td>
+        <td>{{ student.studentname }} {{ student.studentsurname }} </td>
         <td>{{ student.get_gender_display }}</td>
         <td>{{ student.age }}</td>
         <td>{{ student.tel }}</td>

@@ -7,7 +7,7 @@
         href="{% url 'student-list' %}">
         <i class='bx bx-chevron-left'></i>
         ຍ້ອນກັບ</a>
-    <div>Edit Student Information</div>
+    <div>ອັບເດດຂໍ້ມູນນັກສືກສາ</div>
     <div></div>
 </div>
 {% endblock title %}
@@ -17,69 +17,69 @@
     <form method="post" enctype="multipart/form-data">
         {% csrf_token %}
         <div class="form-group">
-            <label for="id_studentcode">Student Code:</label>
+            <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
             <input type="text" class="form-control" id="id_studentcode" name="studentcode"
-                value="{{ form.studentcode.value }}">
+                value="{{ form.studentcode.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_gender">Gender:</label>
+            <label for="id_gender">ເພດ:</label>
             <select class="form-control" id="id_gender" name="gender">
-                <option value="male">Male</option>
-                <option value="female">Female</option>
+                <option value="male" {% if form.gender.value %}selected{% endif %}>ຊາຍ</option>
+                <option value="female" {% if form.gender.value %}selected{% endif %}>ຍີງ</option>
             </select>
         </div>
         <div class="form-group">
-            <label for="id_studentname">Student Name:</label>
+            <label for="id_studentname">ຊື່ນັກສືກສາ:</label>
             <input type="text" class="form-control" id="id_studentname" name="studentname"
-                value="{{ form.studentname.value }}">
+                value="{{ form.studentname.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_studentsurname">Student Surname:</label>
+            <label for="id_studentsurname">ນາມສະກຸນ ນັກສືກສາ:</label>
             <input type="text" class="form-control" id="id_studentsurname" name="studentsurname"
-                value="{{ form.studentsurname.value }}">
+                value="{{ form.studentsurname.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_profileimage">Profile Image:</label>
+            <label for="id_profileimage">ຮູບນັກສືກສາ:</label>
             <input type="file" class="form-control-file" id="id_profileimage" name="profileimage">
-            {% if object.profileimage %}
-            <img src="{{ object.profileimage.url }}" class="mt-2" style="width: 120px; height: 120px;">
+            {% if form.profileimage.value %}
+            <img src="{{ form.profileimage.value.url }}" alt="Current Profile Image"
+                style="width: 100px; height: auto;">
             {% endif %}
         </div>
         <div class="form-group">
-            <label for="id_date_of_birth">Date of Birth:</label>
-            <input type="date" class="form-control" id="id_date_of_birth" name="date_of_birth"
-                value="{{ form.date_of_birth.value }}">
+            <label for="id_date_of_birth">ວັນເດືອນປີເກີດ</label>
+            <input type="id_date_of_birth" class="form-control" id="id_date_of_birth" name="date_of_birth"
+                value="{{ form.date_of_birth.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_age">Age:</label>
+            <label for="id_age">ອາຍຸ:</label>
             <input type="text" class="form-control" id="id_age" name="age" value="{{ form.age.value }}">
         </div>
         <div class="form-group">
-            <label for="id_tel">Telephone:</label>
-            <input type="text" class="form-control" id="id_tel" name="tel" value="{{ form.tel.value }}">
+            <label for="id_tel">ເບີໂທ:</label>
+            <input type="text" class="form-control" id="id_tel" name="tel" value="{{ form.tel.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_email">Email:</label>
-            <input type="email" class="form-control" id="id_email" name="email" value="{{ form.email.value }}">
+            <label for="id_email">ອີເມວ:</label>
+            <input type="email" class="form-control" id="id_email" name="email" value="{{ form.email.value }}" required>
         </div>
         <div class="form-group">
-            <label for="id_ethnic">Ethnicity:</label>
+            <label for="id_ethnic">ຊົນເຜົ່າ:</label>
             <input type="text" class="form-control" id="id_ethnic" name="ethnic" value="{{ form.ethnic.value }}">
         </div>
         <div class="form-group">
-            <label for="id_village">Village:</label>
+            <label for="id_village">ບ້ານ:</label>
             <input type="text" class="form-control" id="id_village" name="village" value="{{ form.village.value }}">
         </div>
         <div class="form-group">
-            <label for="id_district">District:</label>
+            <label for="id_district">ເມືອງ:</label>
             <input type="text" class="form-control" id="id_district" name="district" value="{{ form.district.value }}">
         </div>
         <div class="form-group">
-            <label for="id_country">Country:</label>
+            <label for="id_country">ແຂວງ:</label>
             <input type="text" class="form-control" id="id_country" name="country" value="{{ form.country.value }}">
         </div>
-
-        <button type="submit" class="btn btn-primary w-100 p-2">Update</button>
+        <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
     </form>
 </div>
 {% endblock content %}

@@ -2,7 +2,7 @@ from django.db import models
 from django.urls import reverse
 from django.utils import timezone
 
-from apps.corecode.models import AcademicSession, AcademicTerm, StudentClass
+from apps.corecode.models import AcademicSession, AcademicTerm, StudentClass, Year, CostSchool
 from apps.students.models import Student
 
 
@@ -64,3 +64,28 @@ class Receipt(models.Model):
 
     def __str__(self):
         return f"Receipt on {self.date_paid}"
+
+
+
+class RegisterStudent(models.Model):
+    registercode = models.CharField(max_length=200, unique=True)
+    studentcode = models.CharField(max_length=200, unique=True)
+    student = models.ForeignKey(Student, on_delete=models.CASCADE)
+    term = models.ForeignKey(AcademicTerm, on_delete=models.CASCADE)
+    session = models.ForeignKey(AcademicSession, on_delete=models.CASCADE)
+    class_for = models.ForeignKey(StudentClass, on_delete=models.CASCADE)
+    date_paid = models.DateField(default=timezone.now)    
+    year = models.ForeignKey(Year, on_delete=models.CASCADE)
+    cost = models.ForeignKey(CostSchool, on_delete=models.CASCADE)
+    
+    status = models.CharField(
+        max_length=20,
+        choices=[("active", "ຈ່າຍແລ້ວ"), ("closed", "ຍັງບໍ່ຈ່າຍ")],
+        default="active",
+    )
+
+    class Meta:
+        ordering = ["student", "term"]
+
+    def __str__(self):
+        return f"{self.student}"

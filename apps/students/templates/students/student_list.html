@@ -13,16 +13,17 @@
     <thead class="thead-light">
       <tr>
         <th>ລຳດັບ</th>
+        <th>ລະຫັດນັກສືກສາ</th>
         <th>ຊື່ ແລະ ນາມສະກຸນ</th>
         <th>ເພດ</th>
         <th>ອາຍຸ</th>
         <th>ເບີໂທ</th>
+        <th>ອີເມວ</th>
+        <th>ວັນເດືອນປີເກີດ</th>
         <th>ບ້ານ</th>
         <th>ເມືອງ</th>
         <th>ແຂວງ</th>
         <th>ຊົນເຜົ່າ</th>
-        <th>ອີເມວ</th>
-        <th>ວັນເດືອນປີເກີດ</th>
       </tr>
     </thead>
     <tbody>
@@ -30,16 +31,17 @@
       {% for student in object_list %}
       <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
         <td>{{ forloop.counter }}</td>
+        <td>{{ student.studentcode }}</td>
         <td>{{ student.studentsurname }} {{ student.studentname }}</td>
         <td>{{ student.get_gender_display }}</td>
         <td>{{ student.age }}</td>
         <td>{{ student.tel }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.date_of_birth }}</td>
         <td>{{ student.village }}</td>
         <td>{{ student.district }}</td>
         <td>{{ student.country }}</td>
         <td>{{ student.ethnic }}</td>
-        <td>{{ student.email }}</td>
-        <td>{{ student.date_of_birth }}</td>
       </tr>
       {% endfor %}
 

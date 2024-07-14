@@ -7,11 +7,11 @@ from apps.corecode.models import StudentClass
 
 class Student(models.Model):
    
-    GENDER_CHOICES = [("male", "Male"), ("female", "Female")]
+    GENDER_CHOICES = [("male", "ຊາຍ"), ("female", "ຍິງ")]
     
-    studentcode = models.CharField(max_length=200)
+    studentcode = models.CharField(max_length=200, unique=True)
     gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
-    studentname = models.CharField(max_length=200, unique=True)
+    studentname = models.CharField(max_length=200)
     studentsurname = models.CharField(max_length=200)
     profileimage = models.ImageField(blank=True, upload_to="students/profile/")
     date_of_birth = models.DateField(default=timezone.now)

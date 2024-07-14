@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% load humanize %}
+
+{% block title %}Registered Students{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'register_student_create' %}"><i class="fas fa-plus"></i> Register New Student</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="registerstudenttable" class="table table-bordered table-hover">
+    <thead class="thead-light">
+      <tr>
+        <th>S/N</th>
+        <th>Register Code</th>
+        <th>Student Code</th>
+        <th>Student</th>
+        <th>Term</th>
+        <th>Session</th>
+        <th>Class</th>
+        <th>Date Paid</th>
+        <th>Year</th>
+        <th>Cost</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for register_student in object_list %}
+      <tr class='clickable-row' data-href="{% url 'register_student_detail' register_student.id %}">
+        <td>{{ forloop.counter }}</td>
+        <td>{{ register_student.registercode }}</td>
+        <td>{{ register_student.studentcode }}</td>
+        <td>{{ register_student.student }}</td>
+        <td>{{ register_student.term }}</td>
+        <td>{{ register_student.session }}</td>
+        <td>{{ register_student.class_for }}</td>
+        <td>{{ register_student.date_paid }}</td>
+        <td>{{ register_student.year }}</td>
+        <td>{{ register_student.cost }}</td>
+        <td>{{ register_student.get_status_display }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock content %}
+
+{% block morejs %}
+<script>
+  $('#registerstudenttable').DataTable({
+    select: false
+  });
+
+  $('.clickable-row').on('click', function() {
+    window.location = $(this).data('href');
+  });
+</script>
+{% endblock morejs %}

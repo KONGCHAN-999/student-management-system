@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Confirm Delete{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'register_student_list' %}">Back to List</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+  <h2>Confirm Delete</h2>
+  <p>Are you sure you want to delete {{ register_student }}?</p>
+  <form method="post">
+      {% csrf_token %}
+      <button type="submit">Confirm</button>
+  </form>
+  <a href="{% url 'register_student_detail' register_student.pk %}">Cancel</a>
+{% endblock content %}

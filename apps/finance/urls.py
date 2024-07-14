@@ -1,25 +1,10 @@
 from django.urls import path
-
-from .views import (
-    InvoiceCreateView,
-    InvoiceDeleteView,
-    InvoiceDetailView,
-    InvoiceListView,
-    InvoiceUpdateView,
-    ReceiptCreateView,
-    ReceiptUpdateView,
-    bulk_invoice,
-)
+from apps.finance import views
 
 urlpatterns = [
-    path("list/", InvoiceListView.as_view(), name="invoice-list"),
-    path("create/", InvoiceCreateView.as_view(), name="invoice-create"),
-    path("<int:pk>/detail/", InvoiceDetailView.as_view(), name="invoice-detail"),
-    path("<int:pk>/update/", InvoiceUpdateView.as_view(), name="invoice-update"),
-    path("<int:pk>/delete/", InvoiceDeleteView.as_view(), name="invoice-delete"),
-    path("receipt/create", ReceiptCreateView.as_view(), name="receipt-create"),
-    path(
-        "receipt/<int:pk>/update/", ReceiptUpdateView.as_view(), name="receipt-update"
-    ),
-    path("bulk-invoice/", bulk_invoice, name="bulk-invoice"),
+    path('register/', views.RegisterStudentListView.as_view(), name='register_student_list'),
+    path('register/new/', views.RegisterStudentCreateView.as_view(), name='register_student_create'),
+    path('register/<int:pk>/', views.RegisterStudentDetailView.as_view(), name='register_student_detail'),
+    path('register/<int:pk>/edit/', views.RegisterStudentUpdateView.as_view(), name='register_student_update'),
+    path('register/<int:pk>/delete/', views.RegisterStudentDeleteView.as_view(), name='register_student_delete'),
 ]

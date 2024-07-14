@@ -31,14 +31,21 @@ class StudentDetailView(LoginRequiredMixin, DetailView):
 class StudentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = Student
     fields = "__all__"
-    success_message = "New student successfully added."
+    success_message = "ບັນທືກຂໍ້ມູນນັກສືກສາສຳເລັດ"
 
     def get_form(self):
         """add date picker in forms"""
         form = super(StudentCreateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
         return form
-
+    
+    def form_valid(self, form):
+        studentcode = form.cleaned_data.get('studentcode')
+        if Student.objects.filter(studentcode=studentcode).exists() and self.object.studentcode != studentcode:
+            form.add_error('ລະຫັດນັກສືກສາຊ້ຳກັນ', 'ບໍ່ສາມາດເພີ່ມໄດ້')
+            return self.form_invalid(form)
+        return super().form_valid(form)
+    
 
 # class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
 #     model = Student
@@ -54,7 +61,7 @@ class StudentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
 class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Student
     fields = "__all__"
-    success_message = "Record successfully updated."
+    success_message = "ອັບເດດຂໍ້ມູນນັກສືກສາສຳເລັດ"
     template_name = 'students/student_form_update.html'
 
     def get_form(self):
@@ -62,6 +69,13 @@ class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
         form = super(StudentUpdateView, self).get_form()
         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
         return form
+
+    def form_valid(self, form):
+        studentcode = form.cleaned_data.get('studentcode')
+        if Student.objects.filter(studentcode=studentcode).exists() and self.object.studentcode != studentcode:
+            form.add_error('ລະຫັດນັກສືກສາຊ້ຳກັນ', 'ບໍ່ສາມາດອັບເດດໄດ້')
+            return self.form_invalid(form)
+        return super().form_valid(form)
 
 class StudentDeleteView(LoginRequiredMixin, DeleteView):
     model = Student

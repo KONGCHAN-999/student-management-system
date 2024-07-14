@@ -6,8 +6,6 @@
 {% block breadcrumb %}
 <a class="btn btn-primary" href="{% url 'invoice-create' %}"><i
     class="fas fa-plus"></i> New Invoice</a>
-<a class="btn btn-primary" href="{% url 'bulk-invoice' %}"><i
-    class="fas fa-upload"></i> Bulk Invoice</a>
 {% endblock breadcrumb %}
 
 {% block content %}
@@ -16,30 +14,34 @@
       <thead class="thead-light">
         <tr>
           <th>S/N</th>
-          <th>invoice</th>
-          <th>Session-term</th>
-          <th>Total Payable</th>
-          <th>Total Paid</th>
-          <th>Balance</th>
-          <th></th>
+          <th>registercode</th>
+          <th>studentcode</th>
+          <th>student</th>
+          <th>term</th>
+          <th>session</th>
+          <th>class_for</th>
+          <th>date_paid</th>
+          <th>year</th>
+          <th>cost</th>
+          <th>status</th>
         </tr>
       </thead>
       <tbody>
 
         {% for invoice in object_list %}
           <tr class='clickable-row' data-href="{% url 'invoice-detail' invoice.id %}">
-            <td>{{ forloop.counter}}</td>
-            <td>{{ invoice}}</td>
-            <td>{{ invoice.session}}-{{ invoice.term}}</td>
-            <td>{{ invoice.total_amount_payable | intcomma }}</td>
-            <td>{{ invoice.total_amount_paid | intcomma }}</td>
-            <td>{{ invoice.balance | intcomma }}</td>
-            <td><a class="btn btn-success btn-sm"
-                href="{% url 'receipt-create' %}?invoice={{ invoice.id }}">Add new
-                receipt</a></td>
-          </tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
         {% endfor %}
-
       </tbody>
     </table>
   </div>

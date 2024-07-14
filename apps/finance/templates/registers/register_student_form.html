@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% load widget_tweaks %}
+
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+        href="{% url 'register_student_list' %}">
+        <i class='bx bx-chevron-left'></i>
+        ຍ້ອນກັບ</a>
+    <div>ລົງທະບຽນນັກສືກສາ</div>
+    <div></div>
+</div>
+{% endblock title %}
+
+{% block content %}
+<div class="container mt-4">
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label for="id_registercode">Register Code:</label>
+            {% render_field form.registercode class="form-control" %}
+            {% for error in form.registercode.errors %}
+            <div class="invalid-feedback">This field is required.</div>
+            {% endfor %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_studentcode">Student Code:</label>
+            {% render_field form.studentcode class="form-control" %}
+            {% for error in form.studentcode.errors %}
+            <div class="invalid-feedback">This field is required.</div>
+            {% endfor %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_student">Student:</label>
+            {% render_field form.student class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_term">Term:</label>
+            {% render_field form.term class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_session">Session:</label>
+            {% render_field form.session class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_class_for">Class:</label>
+            {% render_field form.class_for class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_date_paid">Date Paid:</label>
+            {% render_field form.date_paid class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_year">Year:</label>
+            {% render_field form.year class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_cost">Cost:</label>
+            {% render_field form.cost class="form-control" %}
+        </div>
+
+        <div class="form-group">
+            <label for="id_status">Status:</label>
+            {% render_field form.status class="form-control" %}
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
+    </form>
+</div>
+{% endblock content %}

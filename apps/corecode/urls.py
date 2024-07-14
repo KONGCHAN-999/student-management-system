@@ -69,13 +69,8 @@ urlpatterns = [
     path('years/<int:pk>/delete/', views.YearDeleteView.as_view(), name='year-delete'),
     
     #Cost
-    # path('costschool/', views.CostSchoolListView.as_view(), name='costschool-list'),
-    # path('costschool/<int:pk>/', views.CostSchoolDetailView.as_view(), name='costschool-detail'),
-    # path('costschool/create/', views.CostSchoolCreateView.as_view(), name='costschool-create'),
-    # path('costschool/<int:pk>/update/', views.CostSchoolUpdateView.as_view(), name='costschool-update'),
-    # path('costschool/<int:pk>/delete/', views.CostSchoolDeleteView.as_view(), name='costschool-delete'),
-    
-    path('costschools/', views.CostSchoolListView.as_view(), name='costschool-list'),
+
+    path('costschool/', views.CostSchoolListView.as_view(), name='costschool-list'),
     path('costschool/<int:pk>/', views.CostSchoolDetailView.as_view(), name='costschool-detail'),
     path('costschool/create/', views.CostSchoolCreateView.as_view(), name='costschool-create'),
     path('costschool/<int:pk>/update/', views.CostSchoolUpdateView.as_view(), name='costschool-update'),

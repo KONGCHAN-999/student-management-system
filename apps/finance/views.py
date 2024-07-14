@@ -7,8 +7,7 @@ from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
 from apps.students.models import Student
 from .forms import RegisterStudentForm
-from .forms import InvoiceItemFormset, InvoiceReceiptFormSet, Invoices
-from .models import Invoice, InvoiceItem, Receipt, RegisterStudent
+from .models import RegisterStudent
 
 class RegisterStudentListView(LoginRequiredMixin, ListView):
     model = RegisterStudent

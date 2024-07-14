@@ -13386,3 +13386,137 @@ INFO 2024-07-14 18:22:57,376 "GET /finance/register/new/ HTTP/1.1" 200 19603
 INFO 2024-07-14 18:25:39,963 "GET /finance/register/ HTTP/1.1" 200 17546
 INFO 2024-07-14 18:25:39,988 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
 INFO 2024-07-14 18:25:41,631 "GET /finance/register/new/ HTTP/1.1" 200 19603
+INFO 2024-07-14 18:28:36,863 "GET /finance/register/ HTTP/1.1" 200 17546
+INFO 2024-07-14 18:28:36,889 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 18:28:46,164 - Broken pipe from ('127.0.0.1', 62698)
+INFO 2024-07-14 18:28:46,165 "GET /finance/register/3/ HTTP/1.1" 200 16972
+INFO 2024-07-14 19:07:18,654 Watching for file changes with StatReloader
+INFO 2024-07-14 19:07:21,110 "GET /finance/register/ HTTP/1.1" 302 0
+INFO 2024-07-14 19:07:21,176 "GET /accounts/login/?next=/finance/register/ HTTP/1.1" 200 3221
+INFO 2024-07-14 19:07:21,207 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:21,208 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:21,209 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:25,289 "POST /accounts/login/ HTTP/1.1" 200 3330
+INFO 2024-07-14 19:07:34,470 "POST /accounts/login/ HTTP/1.1" 200 3330
+INFO 2024-07-14 19:07:47,791 "GET /admin/ HTTP/1.1" 302 0
+INFO 2024-07-14 19:07:47,886 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4158
+INFO 2024-07-14 19:07:47,911 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:47,922 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:47,924 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:47,925 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:48,142 "GET /static/admin/css/login.css HTTP/1.1" 200 958
+INFO 2024-07-14 19:07:48,144 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2682
+INFO 2024-07-14 19:07:48,158 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2024-07-14 19:07:52,320 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2024-07-14 19:07:52,367 "GET /admin/ HTTP/1.1" 200 5534
+INFO 2024-07-14 19:07:52,383 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:52,393 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:52,393 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,466 "GET /admin/auth/user/ HTTP/1.1" 200 10750
+INFO 2024-07-14 19:07:54,484 "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,493 "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,494 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,495 "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,496 "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,496 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,504 "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,507 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,507 "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,507 "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,508 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,533 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-14 19:07:54,533 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2024-07-14 19:07:54,569 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,571 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 304 0
+INFO 2024-07-14 19:07:54,581 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2024-07-14 19:08:05,646 "GET / HTTP/1.1" 200 16946
+INFO 2024-07-14 19:08:05,675 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:08:05,675 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 19:08:09,716 "GET /finance/register/ HTTP/1.1" 200 17546
+INFO 2024-07-14 19:08:13,662 "GET /student/students/ HTTP/1.1" 200 19035
+INFO 2024-07-14 19:08:14,815 "GET /student/students/upload/ HTTP/1.1" 200 16449
+INFO 2024-07-14 19:08:19,636 "POST /student/students/upload/ HTTP/1.1" 302 0
+WARNING 2024-07-14 19:08:19,769 Not Found: /student/list
+WARNING 2024-07-14 19:08:19,770 "GET /student/list HTTP/1.1" 404 9522
+INFO 2024-07-14 19:08:22,434 "GET /student/students/upload/ HTTP/1.1" 200 16594
+INFO 2024-07-14 19:08:38,960 "GET /student/students/ HTTP/1.1" 200 19035
+INFO 2024-07-14 19:08:54,315 "GET /result/create/ HTTP/1.1" 200 17859
+INFO 2024-07-14 19:09:22,498 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-14 19:09:23,447 Watching for file changes with StatReloader
+INFO 2024-07-14 19:09:28,999 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\signals.py changed, reloading.
+INFO 2024-07-14 19:09:29,853 Watching for file changes with StatReloader
+INFO 2024-07-14 19:09:32,220 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\signals.py changed, reloading.
+INFO 2024-07-14 19:09:33,126 Watching for file changes with StatReloader
+INFO 2024-07-14 19:09:45,884 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\signals.py changed, reloading.
+INFO 2024-07-14 19:09:46,769 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:09,764 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\signals.py changed, reloading.
+INFO 2024-07-14 19:10:10,679 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:14,455 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-14 19:10:15,309 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:19,993 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-14 19:10:20,921 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:33,970 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-14 19:10:34,825 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:38,727 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-14 19:10:39,713 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:42,441 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-14 19:10:43,447 Watching for file changes with StatReloader
+INFO 2024-07-14 19:10:50,243 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-14 19:10:51,135 Watching for file changes with StatReloader
+INFO 2024-07-14 19:11:09,594 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-14 19:11:10,649 Watching for file changes with StatReloader
+INFO 2024-07-14 19:12:41,752 "GET /result/create/ HTTP/1.1" 200 17859
+INFO 2024-07-14 19:13:36,001 "GET /result/create/ HTTP/1.1" 200 17845
+INFO 2024-07-14 19:13:36,020 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:13:44,084 "GET /student/students/ HTTP/1.1" 200 19021
+INFO 2024-07-14 19:13:57,843 "GET /result/edit-results/ HTTP/1.1" 200 16559
+INFO 2024-07-14 19:15:35,088 "GET /result/edit-results/ HTTP/1.1" 200 16782
+INFO 2024-07-14 19:15:38,431 "GET /result/create/ HTTP/1.1" 200 18068
+INFO 2024-07-14 19:16:04,002 "GET /result/create/ HTTP/1.1" 200 18066
+INFO 2024-07-14 19:16:53,880 "GET /result/create/ HTTP/1.1" 200 18150
+INFO 2024-07-14 19:17:29,661 "GET /result/create/ HTTP/1.1" 200 18144
+INFO 2024-07-14 19:17:32,517 "GET /result/create/ HTTP/1.1" 200 18144
+INFO 2024-07-14 19:17:38,139 "POST /result/create/ HTTP/1.1" 200 17282
+INFO 2024-07-14 19:17:46,396 "GET /term/list/ HTTP/1.1" 200 18311
+INFO 2024-07-14 19:17:55,854 "GET /subject/list/ HTTP/1.1" 200 17695
+INFO 2024-07-14 19:18:00,747 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 19:18:00,770 "GET /subject/list/ HTTP/1.1" 200 18125
+INFO 2024-07-14 19:18:08,306 "GET /result/create/ HTTP/1.1" 200 18144
+INFO 2024-07-14 19:18:10,221 "POST /result/create/ HTTP/1.1" 200 17437
+ERROR 2024-07-14 19:18:14,532 Internal Server Error: /result/create/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 29, in create_result
+    if stu.current_class:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'Student' object has no attribute 'current_class'
+ERROR 2024-07-14 19:18:14,533 "POST /result/create/ HTTP/1.1" 500 77556
+ERROR 2024-07-14 19:20:28,292 Internal Server Error: /result/create/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 29, in create_result
+    if stu.current_class:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'Student' object has no attribute 'current_class'
+ERROR 2024-07-14 19:20:28,293 "POST /result/create/ HTTP/1.1" 500 77556
+INFO 2024-07-14 19:27:51,876 "GET /finance/register/ HTTP/1.1" 200 17831
+INFO 2024-07-14 19:27:51,896 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 19:28:00,183 "GET /staff/list/ HTTP/1.1" 200 16871
+INFO 2024-07-14 19:28:02,726 "GET /staff/create/ HTTP/1.1" 200 20453
+INFO 2024-07-14 19:28:14,187 "GET /student/students/ HTTP/1.1" 200 19320

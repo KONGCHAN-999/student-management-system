@@ -8,7 +8,6 @@ from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
-from apps.finance.models import Invoice
 
 from .models import Student, Teacher, StudentBulkUpload
 

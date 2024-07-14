@@ -7922,3 +7922,894 @@ WARNING 2024-07-13 18:42:30,334 Not Found: /student/students/assets/data.js
 WARNING 2024-07-13 18:42:30,335 "GET /student/students/assets/data.js HTTP/1.1" 404 9580
 WARNING 2024-07-13 18:42:30,375 Not Found: /student/students/assets/scripts.js
 WARNING 2024-07-13 18:42:30,376 "GET /student/students/assets/scripts.js HTTP/1.1" 404 9589
+INFO 2024-07-14 10:16:59,993 Watching for file changes with StatReloader
+INFO 2024-07-14 10:17:22,635 Watching for file changes with StatReloader
+INFO 2024-07-14 10:20:41,351 "GET / HTTP/1.1" 302 0
+INFO 2024-07-14 10:20:41,411 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-14 10:20:41,435 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,444 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,444 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,446 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,446 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,447 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,449 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,450 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,459 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,460 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,461 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,461 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,461 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,462 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:41,519 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-14 10:20:41,766 Not Found: /favicon.ico
+WARNING 2024-07-14 10:20:41,766 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 10:20:46,576 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-14 10:20:46,637 "GET / HTTP/1.1" 200 18862
+INFO 2024-07-14 10:20:46,674 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-14 10:20:46,679 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+WARNING 2024-07-14 10:20:46,707 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:20:46,713 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:20:46,717 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+INFO 2024-07-14 10:20:46,727 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+WARNING 2024-07-14 10:20:46,757 Not Found: /assets/data.js
+WARNING 2024-07-14 10:20:46,758 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:20:46,758 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:20:46,759 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:20:46,759 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:20:46,760 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:20:46,765 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:20:46,777 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:20:46,777 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+INFO 2024-07-14 10:20:46,833 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-14 10:20:47,028 Not Found: /assets/data.js
+WARNING 2024-07-14 10:20:47,028 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:20:47,046 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:20:47,047 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:22:12,117 "GET / HTTP/1.1" 200 18862
+WARNING 2024-07-14 10:22:12,170 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:22:12,173 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:22:12,174 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:22:12,179 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:22:12,200 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:22:12,201 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:22:12,207 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:22:12,208 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:22:12,221 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:22:12,222 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:22:12,222 Not Found: /assets/data.js
+WARNING 2024-07-14 10:22:12,223 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:22:12,374 Not Found: /assets/data.js
+WARNING 2024-07-14 10:22:12,374 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:22:12,395 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:22:12,396 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:27:40,349 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:27:40,372 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:27:40,372 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:27:40,694 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:27:43,444 "GET / HTTP/1.1" 200 18862
+WARNING 2024-07-14 10:27:43,499 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:27:43,510 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:27:43,537 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:27:43,575 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:27:43,596 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:27:43,599 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:27:43,600 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:27:43,601 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:27:43,602 Not Found: /assets/data.js
+WARNING 2024-07-14 10:27:43,602 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:27:43,603 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:27:43,604 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:27:44,388 Not Found: /assets/data.js
+WARNING 2024-07-14 10:27:44,388 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:27:44,390 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:27:44,414 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:27:44,415 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:33:03,016 "GET / HTTP/1.1" 200 18862
+WARNING 2024-07-14 10:33:03,093 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:33:03,093 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:33:03,101 "GET /static/assets/scripts.js HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:33:03,102 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:33:03,104 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:33:03,106 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:33:03,138 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:33:03,145 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:33:03,175 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:33:03,176 Not Found: /assets/data.js
+WARNING 2024-07-14 10:33:03,176 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:33:03,177 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:33:03,646 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:33:03,721 Not Found: /assets/data.js
+WARNING 2024-07-14 10:33:03,721 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:33:03,743 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:33:03,744 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:34:00,524 "GET / HTTP/1.1" 200 18869
+WARNING 2024-07-14 10:34:00,582 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:34:00,595 "GET /static/modern/assets/scripts.js HTTP/1.1" 404 1831
+WARNING 2024-07-14 10:34:00,599 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:34:00,612 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:34:00,624 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:34:00,626 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:00,658 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:34:00,661 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:34:00,669 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:00,670 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:00,675 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:00,675 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:01,167 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:34:01,275 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:01,275 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:01,308 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:01,309 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:34:15,189 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:34:15,244 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:34:15,258 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:34:15,264 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:34:15,282 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:34:15,283 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:34:15,283 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:15,287 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:34:15,305 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:34:15,306 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:34:15,321 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:15,322 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:15,322 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:15,323 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:15,760 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:34:15,832 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:15,832 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:15,853 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:15,853 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:34:20,906 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:34:20,973 "GET /static/assets/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:34:20,973 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:34:20,976 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:34:21,019 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:34:21,021 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:21,023 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:34:21,024 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:34:21,034 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:34:21,035 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:34:21,054 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:21,054 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:21,055 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:21,056 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:21,487 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:34:21,558 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:21,558 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:21,579 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:21,579 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:34:38,632 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:34:38,692 "GET /static/modern/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:34:38,704 "GET /static/assets/styles.css HTTP/1.1" 404 1810
+WARNING 2024-07-14 10:34:38,712 "GET /static/modern/data.js HTTP/1.1" 404 1801
+WARNING 2024-07-14 10:34:38,739 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:34:38,741 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:34:38,744 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:34:38,745 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:38,745 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:34:38,746 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:34:38,766 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:38,767 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:34:38,767 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:38,767 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:39,191 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:34:39,273 Not Found: /assets/data.js
+WARNING 2024-07-14 10:34:39,273 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:34:39,293 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:34:39,293 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:35:02,662 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:35:02,723 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:35:02,765 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:35:02,766 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:35:02,774 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:35:02,774 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:35:02,775 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:35:02,775 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:35:02,807 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:02,807 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:02,809 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:02,809 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:35:02,875 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-14 10:35:02,891 "GET /static/assets/data.js HTTP/1.1" 200 3360
+WARNING 2024-07-14 10:35:03,329 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:35:03,395 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:03,396 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:03,415 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:03,416 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:35:42,460 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:35:42,536 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:35:42,560 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:35:42,564 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:35:42,564 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:35:42,565 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:35:42,572 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:35:42,574 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:35:42,581 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:42,582 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:42,584 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:42,584 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:35:43,008 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:35:43,090 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:43,090 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:43,114 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:43,114 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:35:50,589 "GET / HTTP/1.1" 200 18863
+WARNING 2024-07-14 10:35:50,656 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+WARNING 2024-07-14 10:35:50,695 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:35:50,696 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:35:50,706 Not Found: /modern/assets/scripts.js
+WARNING 2024-07-14 10:35:50,706 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:35:50,707 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:35:50,708 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:50,711 "GET /modern/assets/scripts.js HTTP/1.1" 404 8073
+WARNING 2024-07-14 10:35:50,711 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:35:50,712 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:50,713 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:51,120 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:35:51,205 Not Found: /assets/data.js
+WARNING 2024-07-14 10:35:51,205 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:35:51,224 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:35:51,224 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:36:27,983 "GET / HTTP/1.1" 200 18862
+WARNING 2024-07-14 10:36:28,046 "GET /static/assets/apexcharts.js HTTP/1.1" 404 1819
+INFO 2024-07-14 10:36:28,047 "GET /static/assets/scripts.js HTTP/1.1" 200 10678
+WARNING 2024-07-14 10:36:28,098 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:36:28,098 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:36:28,265 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:36:28,266 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:36:28,308 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:36:28,309 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:36:28,309 Not Found: /assets/data.js
+WARNING 2024-07-14 10:36:28,310 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:36:28,600 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:36:28,685 Not Found: /assets/data.js
+WARNING 2024-07-14 10:36:28,686 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:36:28,707 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:36:28,707 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:36:56,989 "GET / HTTP/1.1" 200 16336
+WARNING 2024-07-14 10:36:57,072 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:36:57,075 Not Found: /assets/data.js
+WARNING 2024-07-14 10:36:57,076 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:36:57,077 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:36:57,078 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:36:57,079 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:36:57,079 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:36:57,080 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:36:57,516 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:36:57,597 Not Found: /assets/data.js
+WARNING 2024-07-14 10:36:57,597 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:36:57,633 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:36:57,633 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:37:01,109 "GET / HTTP/1.1" 200 16336
+INFO 2024-07-14 10:37:01,147 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 10:37:01,150 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 10:37:01,158 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 10:37:01,158 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 10:37:01,193 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+WARNING 2024-07-14 10:37:01,240 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:37:01,241 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:01,242 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:37:01,242 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:37:01,243 Not Found: /assets/data.js
+WARNING 2024-07-14 10:37:01,245 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:01,246 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:37:01,246 "GET /assets/data.js HTTP/1.1" 404 8043
+INFO 2024-07-14 10:37:01,255 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 10:37:01,264 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 10:37:01,267 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 10:37:01,289 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 10:37:01,301 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 10:37:01,322 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 10:37:01,329 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 10:37:01,330 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 10:37:01,332 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 10:37:01,347 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 10:37:01,772 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+WARNING 2024-07-14 10:37:01,950 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:37:01,999 Not Found: /assets/data.js
+WARNING 2024-07-14 10:37:01,999 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:37:02,018 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:37:02,019 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:02,108 Not Found: /favicon.ico
+WARNING 2024-07-14 10:37:02,108 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 10:37:16,054 "GET / HTTP/1.1" 200 16336
+WARNING 2024-07-14 10:37:16,124 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:37:16,127 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:37:16,128 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:16,128 Not Found: /assets/data.js
+WARNING 2024-07-14 10:37:16,129 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:37:16,130 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:37:16,130 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:37:16,131 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:16,441 Not Found: /assets/data.js
+WARNING 2024-07-14 10:37:16,441 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:37:16,461 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:37:16,462 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:19,315 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:37:19,316 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:37:19,641 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:38:05,368 "GET / HTTP/1.1" 200 16336
+WARNING 2024-07-14 10:38:05,467 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:38:05,468 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:38:05,469 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:38:05,469 Not Found: /assets/data.js
+WARNING 2024-07-14 10:38:05,469 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:38:05,469 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:38:05,471 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:38:05,471 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:38:05,984 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:38:06,046 Not Found: /assets/data.js
+WARNING 2024-07-14 10:38:06,046 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:38:06,065 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:38:06,066 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:38:36,767 "GET / HTTP/1.1" 200 16336
+WARNING 2024-07-14 10:38:36,853 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:38:36,854 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:38:36,856 Not Found: /assets/data.js
+WARNING 2024-07-14 10:38:36,857 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:38:36,862 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:38:36,863 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:38:36,863 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:38:36,866 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:38:37,340 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:38:37,422 Not Found: /assets/data.js
+WARNING 2024-07-14 10:38:37,422 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:38:37,451 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:38:37,452 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:39:32,511 "GET / HTTP/1.1" 200 15961
+WARNING 2024-07-14 10:39:32,597 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:39:32,599 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:39:32,604 Not Found: /assets/data.js
+WARNING 2024-07-14 10:39:32,606 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:39:32,606 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:39:32,607 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:39:32,608 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:39:32,608 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:39:32,998 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:39:33,081 Not Found: /assets/data.js
+WARNING 2024-07-14 10:39:33,081 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:39:33,104 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:39:33,105 "GET /assets/scripts.js HTTP/1.1" 404 8052
+INFO 2024-07-14 10:39:57,909 "GET / HTTP/1.1" 200 15967
+WARNING 2024-07-14 10:39:58,015 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:39:58,016 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:39:58,027 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:39:58,030 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:39:58,042 Not Found: /assets/data.js
+WARNING 2024-07-14 10:39:58,042 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:39:58,046 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:39:58,047 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:39:58,422 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 10:39:58,497 Not Found: /assets/data.js
+WARNING 2024-07-14 10:39:58,498 "GET /assets/data.js HTTP/1.1" 404 8043
+INFO 2024-07-14 10:40:19,201 "GET / HTTP/1.1" 200 15981
+WARNING 2024-07-14 10:40:19,245 "GET /static/dist/apexcharts.js HTTP/1.1" 404 1813
+WARNING 2024-07-14 10:40:19,274 Not Found: /assets/styles.css
+WARNING 2024-07-14 10:40:19,274 "GET /assets/styles.css HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:40:19,276 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:40:19,277 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:40:19,277 Not Found: /assets/data.js
+WARNING 2024-07-14 10:40:19,278 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:40:19,720 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:40:41,937 "GET / HTTP/1.1" 200 15352
+WARNING 2024-07-14 10:40:41,999 Not Found: /assets/data.js
+WARNING 2024-07-14 10:40:42,001 "GET /assets/data.js HTTP/1.1" 404 8043
+WARNING 2024-07-14 10:40:42,003 Not Found: /assets/scripts.js
+WARNING 2024-07-14 10:40:42,003 "GET /assets/scripts.js HTTP/1.1" 404 8052
+WARNING 2024-07-14 10:40:42,375 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:41:10,597 "GET / HTTP/1.1" 200 15102
+WARNING 2024-07-14 10:41:11,032 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:41:25,390 "GET / HTTP/1.1" 200 15268
+WARNING 2024-07-14 10:41:25,810 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:41:28,297 "GET / HTTP/1.1" 200 15268
+WARNING 2024-07-14 10:41:28,724 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:44:10,018 "GET / HTTP/1.1" 200 15425
+WARNING 2024-07-14 10:44:10,055 Not Found: /dist/apexcharts.js
+WARNING 2024-07-14 10:44:10,055 "GET /dist/apexcharts.js HTTP/1.1" 404 8055
+WARNING 2024-07-14 10:44:10,462 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:44:29,861 "GET / HTTP/1.1" 200 15368
+WARNING 2024-07-14 10:44:30,284 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:44:38,236 "GET / HTTP/1.1" 200 15268
+WARNING 2024-07-14 10:44:38,651 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:44:44,249 "GET / HTTP/1.1" 200 15316
+WARNING 2024-07-14 10:44:44,652 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 10:44:51,238 "GET / HTTP/1.1" 200 15368
+WARNING 2024-07-14 10:44:51,669 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:01:41,460 "GET / HTTP/1.1" 200 15366
+WARNING 2024-07-14 11:01:41,807 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:02:32,148 "GET / HTTP/1.1" 200 15367
+WARNING 2024-07-14 11:02:32,718 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:02:51,394 "GET / HTTP/1.1" 200 15366
+WARNING 2024-07-14 11:02:51,654 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:03:02,025 "GET / HTTP/1.1" 200 15371
+WARNING 2024-07-14 11:03:02,278 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:04:14,130 "GET / HTTP/1.1" 200 15371
+WARNING 2024-07-14 11:04:14,526 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:04:47,574 "GET / HTTP/1.1" 200 16858
+WARNING 2024-07-14 11:04:47,829 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:05:47,486 "GET / HTTP/1.1" 200 16726
+INFO 2024-07-14 11:06:27,238 "GET / HTTP/1.1" 200 17097
+WARNING 2024-07-14 11:06:27,279 Not Found: /assets/styles.css
+WARNING 2024-07-14 11:06:27,279 "GET /assets/styles.css HTTP/1.1" 404 8052
+INFO 2024-07-14 11:06:59,037 "GET / HTTP/1.1" 200 17105
+INFO 2024-07-14 11:07:22,297 "GET / HTTP/1.1" 200 17024
+INFO 2024-07-14 11:07:28,629 "GET / HTTP/1.1" 200 17047
+INFO 2024-07-14 11:07:41,056 "GET / HTTP/1.1" 200 17105
+WARNING 2024-07-14 11:08:02,638 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:08:21,988 "GET / HTTP/1.1" 200 17237
+WARNING 2024-07-14 11:08:22,399 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-14 11:09:23,142 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:09:48,469 "GET / HTTP/1.1" 200 17237
+WARNING 2024-07-14 11:09:48,945 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:10:28,108 "GET / HTTP/1.1" 200 15458
+WARNING 2024-07-14 11:10:28,456 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-14 11:10:46,869 "GET / HTTP/1.1" 200 17057
+INFO 2024-07-14 11:10:56,947 "GET /staff/list/ HTTP/1.1" 200 16397
+INFO 2024-07-14 11:11:05,537 "GET /staff/list/ HTTP/1.1" 200 16622
+INFO 2024-07-14 11:11:07,222 "GET / HTTP/1.1" 200 17282
+INFO 2024-07-14 11:11:13,880 "GET / HTTP/1.1" 200 17276
+INFO 2024-07-14 11:11:28,292 "GET / HTTP/1.1" 200 17255
+INFO 2024-07-14 11:11:33,042 "GET / HTTP/1.1" 200 17251
+INFO 2024-07-14 11:11:45,760 "GET / HTTP/1.1" 200 17236
+INFO 2024-07-14 11:11:49,983 "GET / HTTP/1.1" 200 17229
+INFO 2024-07-14 11:11:51,951 "GET /student/students/ HTTP/1.1" 200 17008
+INFO 2024-07-14 11:12:05,582 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:12:08,424 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-14 11:12:13,486 "GET / HTTP/1.1" 200 17233
+INFO 2024-07-14 11:12:15,572 "GET /student/students/ HTTP/1.1" 200 17012
+INFO 2024-07-14 11:12:32,424 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:12:36,638 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-14 11:12:50,861 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:13:18,838 "GET / HTTP/1.1" 200 16805
+INFO 2024-07-14 11:13:23,944 "GET / HTTP/1.1" 200 17079
+INFO 2024-07-14 11:13:32,654 "GET / HTTP/1.1" 200 17079
+INFO 2024-07-14 11:13:44,547 "GET / HTTP/1.1" 200 17079
+INFO 2024-07-14 11:13:58,136 "GET / HTTP/1.1" 200 17079
+INFO 2024-07-14 11:14:10,097 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:14:56,922 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:15:26,261 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:16:26,683 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:16:32,209 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:18:26,904 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:18:26,927 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:18:26,928 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:18:26,939 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:18:26,941 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:18:26,942 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:18:26,947 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:18:26,948 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:18:26,951 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:18:26,955 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:18:26,956 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:18:26,958 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:18:26,961 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:18:26,962 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:18:26,964 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:18:26,972 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:18:26,983 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:18:26,993 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:18:27,122 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 11:18:27,126 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-14 11:18:27,527 Not Found: /favicon.ico
+WARNING 2024-07-14 11:18:27,527 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:20:13,083 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:13,109 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:20:17,568 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:19,791 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:19,813 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:20:19,814 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:20:19,820 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:20:19,821 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:20:19,822 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:20:19,832 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:20:19,833 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:20:19,835 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:20:19,838 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:20:19,840 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:20:19,841 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:20:19,844 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:20:19,845 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:20:19,850 "GET /static/assets/data.js HTTP/1.1" 200 0
+INFO 2024-07-14 11:20:19,850 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:20:19,855 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:20:19,868 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:20:19,986 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 11:20:19,989 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-14 11:20:20,327 Not Found: /favicon.ico
+WARNING 2024-07-14 11:20:20,328 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:20:26,358 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:26,377 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:20:27,525 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:27,549 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:20:27,550 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:20:27,557 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:20:27,559 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:20:27,560 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:20:27,569 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:20:27,570 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:20:27,571 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:20:27,574 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:20:27,575 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:20:27,581 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:20:27,582 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:20:27,582 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:20:27,585 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:20:27,587 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:20:27,594 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:20:27,604 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:20:27,672 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:20:27,673 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:20:28,063 Not Found: /favicon.ico
+WARNING 2024-07-14 11:20:28,063 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:20:37,620 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:20:37,637 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:21:01,061 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:21:01,081 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:21:01,084 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:21:04,977 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:21:05,003 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:21:05,003 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:21:05,006 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:21:05,011 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:21:05,012 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:21:05,024 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:21:05,025 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:21:05,026 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:21:05,031 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:21:05,032 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:21:05,034 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:21:05,035 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:21:05,038 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:21:05,040 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:21:05,041 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:21:05,042 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:21:05,059 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:21:05,219 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:21:05,220 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:21:05,682 Not Found: /favicon.ico
+WARNING 2024-07-14 11:21:05,683 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:22:04,404 "GET / HTTP/1.1" 200 16918
+INFO 2024-07-14 11:22:04,423 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:22:04,424 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:22:06,770 "GET /student/students/ HTTP/1.1" 200 16997
+INFO 2024-07-14 11:22:18,667 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:22:18,683 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:22:20,239 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:22:53,983 "GET /staff/list/ HTTP/1.1" 200 16577
+INFO 2024-07-14 11:22:54,007 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:22:54,007 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:22:56,426 "GET /result/create/ HTTP/1.1" 200 17013
+INFO 2024-07-14 11:22:58,168 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:23:17,145 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:23:17,171 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:23:26,535 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:24:38,695 "GET /student/students/ HTTP/1.1" 200 17007
+INFO 2024-07-14 11:24:38,716 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:24:38,721 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:25:07,095 "GET /student/students/ HTTP/1.1" 200 17037
+INFO 2024-07-14 11:25:07,111 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:25:11,514 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:25:13,341 "GET /student/students/upload/ HTTP/1.1" 200 16440
+INFO 2024-07-14 11:25:49,881 "GET /student/students/ HTTP/1.1" 200 17016
+INFO 2024-07-14 11:25:49,897 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:25:49,898 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:26:03,444 "GET /student/students/ HTTP/1.1" 200 17006
+INFO 2024-07-14 11:26:12,725 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:26:15,442 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:26:15,465 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:26:15,468 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:26:15,474 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:26:15,475 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:26:15,480 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:26:15,484 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:26:15,485 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:26:15,489 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:26:15,492 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:26:15,493 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:26:15,493 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:26:15,494 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:26:15,501 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:26:15,503 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:26:15,504 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:26:15,511 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:26:15,523 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:26:15,640 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 11:26:15,642 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-14 11:26:15,936 Not Found: /favicon.ico
+WARNING 2024-07-14 11:26:15,936 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:26:23,084 "GET /student/students/ HTTP/1.1" 200 16030
+INFO 2024-07-14 11:26:24,699 "GET /student/students/ HTTP/1.1" 200 16030
+INFO 2024-07-14 11:26:24,722 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:26:24,723 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:26:24,730 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:26:24,731 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:26:24,731 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:26:24,740 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:26:24,741 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:26:24,741 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:26:24,743 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:26:24,743 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:26:24,752 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:26:24,753 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:26:24,754 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:26:24,754 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:26:24,758 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:26:24,763 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:26:24,777 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:26:24,838 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:26:24,839 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:26:25,029 Not Found: /favicon.ico
+WARNING 2024-07-14 11:26:25,030 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:26:31,810 "GET /student/students/ HTTP/1.1" 200 16558
+INFO 2024-07-14 11:26:35,870 "GET /student/students/ HTTP/1.1" 200 16558
+INFO 2024-07-14 11:26:35,896 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:26:35,897 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:26:35,904 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:26:35,905 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:26:35,905 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:26:35,916 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:26:35,917 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:26:35,918 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:26:35,920 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:26:35,922 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:26:35,927 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:26:35,928 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:26:35,931 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:26:35,932 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:26:35,933 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:26:35,936 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:26:35,952 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:26:35,997 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:26:35,997 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:26:36,261 Not Found: /favicon.ico
+WARNING 2024-07-14 11:26:36,262 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:26:44,459 "GET /student/students/ HTTP/1.1" 200 16662
+INFO 2024-07-14 11:26:48,996 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:26:53,660 "GET /student/students/ HTTP/1.1" 200 16901
+INFO 2024-07-14 11:26:57,792 "GET /student/students/ HTTP/1.1" 200 17005
+INFO 2024-07-14 11:27:02,092 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:27:06,380 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:27:11,304 "GET /student/students/ HTTP/1.1" 200 17005
+INFO 2024-07-14 11:27:16,232 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:27:16,250 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:27:22,275 "GET /student/students/ HTTP/1.1" 200 16983
+INFO 2024-07-14 11:27:24,040 "GET /student/students/ HTTP/1.1" 200 16983
+INFO 2024-07-14 11:27:27,970 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:28:42,233 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:28:42,253 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:28:42,253 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:28:42,356 C:\Users\K\Documents\GitHub\student-management-system\apps\students\signals.py changed, reloading.
+INFO 2024-07-14 11:28:43,352 Watching for file changes with StatReloader
+INFO 2024-07-14 11:28:43,698 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:28:44,107 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:28:44,110 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:28:44,114 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:28:44,117 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:28:44,121 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:28:44,123 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:28:44,126 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:28:44,127 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:28:44,132 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:28:44,132 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:28:44,138 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:28:44,142 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:28:44,144 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:28:44,149 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:28:44,168 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:28:44,244 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:28:44,257 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:28:44,329 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:28:44,329 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:28:44,691 Not Found: /favicon.ico
+WARNING 2024-07-14 11:28:44,692 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:28:46,487 C:\Users\K\Documents\GitHub\student-management-system\apps\students\signals.py changed, reloading.
+INFO 2024-07-14 11:28:47,744 Watching for file changes with StatReloader
+INFO 2024-07-14 11:28:48,926 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:28:49,334 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:28:49,338 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:28:49,344 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:28:49,347 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:28:49,351 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:28:49,354 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:28:49,361 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:28:49,361 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:28:49,365 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:28:49,368 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:28:49,369 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:28:49,374 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:28:49,375 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:28:49,391 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:28:49,407 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:28:49,423 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:28:49,430 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:28:49,520 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-14 11:28:49,521 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-14 11:28:49,800 Not Found: /favicon.ico
+WARNING 2024-07-14 11:28:49,800 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:33:07,591 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:33:07,616 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:33:07,616 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:33:11,396 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:33:11,417 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:33:11,418 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:33:11,424 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:33:11,425 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:33:11,426 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:33:11,439 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:33:11,439 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:33:11,440 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:33:11,441 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:33:11,442 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:33:11,446 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:33:11,453 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:33:11,453 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:33:11,454 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:33:11,456 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:33:11,457 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:33:11,473 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:33:11,639 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 11:33:11,642 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-14 11:33:11,943 Not Found: /favicon.ico
+WARNING 2024-07-14 11:33:11,944 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:33:20,629 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:33:22,370 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:33:22,391 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-14 11:33:22,392 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-14 11:33:22,399 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-14 11:33:22,401 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-14 11:33:22,401 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-14 11:33:22,414 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-14 11:33:22,414 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-14 11:33:22,414 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-14 11:33:22,419 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-14 11:33:22,421 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-14 11:33:22,426 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-14 11:33:22,429 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-14 11:33:22,429 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-14 11:33:22,430 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-14 11:33:22,434 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-14 11:33:22,435 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836197
+INFO 2024-07-14 11:33:22,454 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-14 11:33:22,545 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-14 11:33:22,546 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-14 11:33:22,814 Not Found: /favicon.ico
+WARNING 2024-07-14 11:33:22,814 "GET /favicon.ico HTTP/1.1" 404 8034
+INFO 2024-07-14 11:33:23,237 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:33:24,410 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:33:26,117 "GET /staff/list/ HTTP/1.1" 200 16577
+INFO 2024-07-14 11:33:27,971 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:35:04,404 "GET /student/students/create/ HTTP/1.1" 200 18892
+INFO 2024-07-14 11:35:04,617 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:35:04,617 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:35:14,897 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:35:16,944 "GET /student/students/upload/ HTTP/1.1" 200 16440
+ERROR 2024-07-14 11:35:39,251 Internal Server Error: /student/students/upload/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 182, in post
+    return super().post(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 151, in post
+    return self.form_valid(form)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\messages\views.py", line 12, in form_valid
+    response = super().form_valid(form)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 133, in form_valid
+    self.object = form.save()
+                  ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\forms\models.py", line 552, in save
+    self.instance.save()
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 924, in save_base
+    post_save.send(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\dispatch\dispatcher.py", line 189, in send
+    response = receiver(signal=self, sender=sender, **named)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\signals.py", line 16, in create_bulk_student
+    opened = StringIO(instance.csv_file.read().decode())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 15-16: invalid continuation byte
+ERROR 2024-07-14 11:35:39,255 "POST /student/students/upload/ HTTP/1.1" 500 126805
+INFO 2024-07-14 11:35:51,136 "GET / HTTP/1.1" 200 16937
+INFO 2024-07-14 11:35:53,316 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:36:00,094 "GET /student/students/create/ HTTP/1.1" 200 18892
+INFO 2024-07-14 11:36:01,447 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:36:04,854 "GET /student/students/create/ HTTP/1.1" 200 18892
+INFO 2024-07-14 11:36:18,944 "GET /student/students/ HTTP/1.1" 200 17038
+INFO 2024-07-14 11:36:24,158 "GET /student/students/2/ HTTP/1.1" 200 18767
+INFO 2024-07-14 11:36:24,185 "GET /media/students/profile/Logo1.png HTTP/1.1" 304 0
+INFO 2024-07-14 11:36:51,794 "GET /student/students/2/ HTTP/1.1" 200 18777
+INFO 2024-07-14 11:36:51,813 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:36:57,329 "GET /student/students/2/ HTTP/1.1" 200 18778
+INFO 2024-07-14 11:36:57,347 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:37:07,549 "GET /student/students/2/ HTTP/1.1" 200 18778
+INFO 2024-07-14 11:37:18,935 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:37:26,863 "GET /student/students/2/ HTTP/1.1" 200 18843
+INFO 2024-07-14 11:37:47,945 "GET /student/students/2/ HTTP/1.1" 200 18814
+INFO 2024-07-14 11:37:52,461 "GET /student/students/2/ HTTP/1.1" 200 18816
+INFO 2024-07-14 11:37:57,907 "GET /student/students/2/ HTTP/1.1" 200 18866
+INFO 2024-07-14 11:38:05,107 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:38:17,003 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:38:31,520 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:38:31,540 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:38:43,091 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:38:46,053 "GET /student/students/2/ HTTP/1.1" 200 18804
+INFO 2024-07-14 11:38:57,006 "GET /student/students/2/ HTTP/1.1" 200 18784
+INFO 2024-07-14 11:39:27,427 "GET /student/students/2/ HTTP/1.1" 200 18985
+INFO 2024-07-14 11:39:27,447 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:40:14,437 "GET /student/students/2/ HTTP/1.1" 200 18973
+INFO 2024-07-14 11:40:15,467 "GET /student/students/2/ HTTP/1.1" 200 18973
+INFO 2024-07-14 11:40:25,489 "GET /student/students/2/ HTTP/1.1" 200 18980
+INFO 2024-07-14 11:40:25,508 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:40:33,704 "GET /student/students/2/ HTTP/1.1" 200 18976
+INFO 2024-07-14 11:40:38,978 "GET /student/students/2/ HTTP/1.1" 200 18976
+INFO 2024-07-14 11:40:46,340 "GET /student/students/2/ HTTP/1.1" 200 18984
+INFO 2024-07-14 11:40:56,722 "GET /student/students/2/ HTTP/1.1" 200 18984
+INFO 2024-07-14 11:40:59,678 "GET /student/students/2/ HTTP/1.1" 200 18984
+INFO 2024-07-14 11:41:10,940 "GET /finance/list/ HTTP/1.1" 200 16385
+INFO 2024-07-14 11:41:12,556 "GET /finance/create/ HTTP/1.1" 200 19654
+INFO 2024-07-14 11:41:29,511 "GET /years/ HTTP/1.1" 200 16187
+INFO 2024-07-14 11:41:30,827 "GET /years/create/ HTTP/1.1" 200 16384
+INFO 2024-07-14 11:41:36,921 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 11:41:36,940 "GET /years/ HTTP/1.1" 200 16456
+INFO 2024-07-14 11:41:39,507 "GET /finance/list/ HTTP/1.1" 200 16385
+INFO 2024-07-14 11:41:40,730 "GET /finance/create/ HTTP/1.1" 200 19654
+INFO 2024-07-14 11:41:54,459 "GET /term/list/ HTTP/1.1" 200 17613
+INFO 2024-07-14 11:41:54,480 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:41:59,576 "POST /term/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 11:41:59,597 "GET /term/list/ HTTP/1.1" 200 18160
+INFO 2024-07-14 11:42:05,641 "GET /term/list/ HTTP/1.1" 200 18018
+INFO 2024-07-14 11:42:13,499 "GET /years/ HTTP/1.1" 200 16457
+INFO 2024-07-14 11:42:21,596 "GET /session/list/ HTTP/1.1" 200 17745
+INFO 2024-07-14 11:42:25,146 "POST /session/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 11:42:25,169 "GET /session/list/ HTTP/1.1" 200 18321
+INFO 2024-07-14 11:42:25,190 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-14 11:42:28,655 "GET /finance/list/ HTTP/1.1" 200 16391
+INFO 2024-07-14 11:42:29,504 "GET /finance/create/ HTTP/1.1" 200 19736
+INFO 2024-07-14 11:42:40,622 "GET /class/list/ HTTP/1.1" 200 17443
+INFO 2024-07-14 11:42:44,038 "POST /class/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 11:42:44,058 "GET /class/list/ HTTP/1.1" 200 17863
+INFO 2024-07-14 11:42:48,129 "GET /class/list/ HTTP/1.1" 200 17720
+INFO 2024-07-14 11:42:52,273 "GET /finance/list/ HTTP/1.1" 200 16391
+INFO 2024-07-14 11:42:53,221 "GET /finance/create/ HTTP/1.1" 200 19770
+INFO 2024-07-14 11:43:16,519 "POST /finance/create/ HTTP/1.1" 302 0
+INFO 2024-07-14 11:43:16,572 "GET /finance/list HTTP/1.1" 301 0
+INFO 2024-07-14 11:43:16,631 "GET /finance/list/ HTTP/1.1" 200 16799
+INFO 2024-07-14 11:43:21,242 "GET / HTTP/1.1" 200 16943
+INFO 2024-07-14 11:43:23,021 "GET /student/students/ HTTP/1.1" 200 17044
+INFO 2024-07-14 11:43:23,874 "GET /student/students/2/ HTTP/1.1" 200 19391
+INFO 2024-07-14 11:43:33,822 "GET /finance/list/ HTTP/1.1" 200 16799
+INFO 2024-07-14 11:43:36,805 - Broken pipe from ('127.0.0.1', 49685)
+INFO 2024-07-14 11:43:36,807 "GET /finance/receipt/create?invoice=1 HTTP/1.1" 200 17291
+INFO 2024-07-14 11:43:42,204 "POST /finance/receipt/create?invoice=1 HTTP/1.1" 302 0
+INFO 2024-07-14 11:43:42,232 "GET /finance/list/ HTTP/1.1" 200 16808
+INFO 2024-07-14 11:43:44,493 "GET /student/students/ HTTP/1.1" 200 17044
+INFO 2024-07-14 11:43:45,558 "GET /student/students/2/ HTTP/1.1" 200 19398
+INFO 2024-07-14 11:43:53,311 "GET /finance/list/ HTTP/1.1" 200 16808
+INFO 2024-07-14 11:43:56,089 "GET /finance/1/detail/ HTTP/1.1" 200 17401
+INFO 2024-07-14 11:44:06,867 "GET /result/create/ HTTP/1.1" 200 17019
+INFO 2024-07-14 11:44:10,640 "POST /result/create/ HTTP/1.1" 200 16982
+INFO 2024-07-14 11:44:12,131 "POST /result/create/ HTTP/1.1" 200 16982
+INFO 2024-07-14 11:44:15,953 "GET /result/create/ HTTP/1.1" 200 17019
+INFO 2024-07-14 11:44:18,335 "POST /result/create/ HTTP/1.1" 200 16982
+INFO 2024-07-14 11:44:20,353 "POST /result/create/ HTTP/1.1" 200 16982
+INFO 2024-07-14 11:44:22,458 "GET /student/students/ HTTP/1.1" 200 17044
+INFO 2024-07-14 11:44:23,285 "GET /student/students/2/ HTTP/1.1" 200 19398
+INFO 2024-07-14 11:44:27,391 "GET /finance/list/ HTTP/1.1" 200 16808
+INFO 2024-07-14 11:44:27,410 "GET /static/assets/scripts.js HTTP/1.1" 304 0

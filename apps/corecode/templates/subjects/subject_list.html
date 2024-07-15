@@ -1,0 +1,40 @@
+{% extends 'base.html' %} {% load widget_tweaks %} {% block title %}
+ເພີ່ມຂໍ້ມູນວິຊາ {% endblock title %} 
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'subject-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ວິຊາໃໝ່</a>
+{% endblock breadcrumb %}
+{% block content %}
+<div class="row">
+  <div class="col-sm-12">
+    <table class="table table-bordered">
+      <thead class="thead-light">
+        <tr>
+          <th>ລຳດັບ</th>
+          <th>ລະຫັດວິຊາ</th>
+          <th>ຊື່ວິຊາ</th>
+          <th>ປີ</th>
+          <th>ຈັດການ</th>
+      </thead>
+      <tbody>
+        {% for object in object_list %}
+        <tr>
+          <td>{{ forloop.counter }}</td>
+          <td>{{ object.subjectcode }}</td>
+          <td>{{ object }}</td>
+          <td>{{ object.year }}</td>
+          <td>
+            <a href="{% url 'subject-update' object.id %}" class="btn-primary" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"
+              ><i class="fa fa-edit"></i> ແກ້ໄຂ</a
+            >
+            <a href="{% url 'subject-delete' object.id %}" class="btn-danger" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
+              
+              <i class='bx bx-trash-alt'></i> ລົບວິຊາຮຽນ</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock content %}

@@ -14965,3 +14965,2143 @@ INFO 2024-07-15 14:38:44,889 "GET /student/students/create/ HTTP/1.1" 200 19381
 INFO 2024-07-15 14:39:37,395 "GET /student/students/ HTTP/1.1" 200 17835
 INFO 2024-07-15 14:39:39,264 "GET / HTTP/1.1" 200 17243
 INFO 2024-07-15 14:39:52,315 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 16:27:48,887 Watching for file changes with StatReloader
+INFO 2024-07-15 16:27:53,407 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 16:27:53,751 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 16:27:53,841 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-15 16:27:54,371 Not Found: /favicon.ico
+WARNING 2024-07-15 16:27:54,372 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 16:28:04,851 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 16:28:04,991 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 16:28:05,062 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 16:28:05,063 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 16:28:05,074 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 16:28:05,079 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 16:28:14,733 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 16:28:16,483 "GET /student/students/create/ HTTP/1.1" 200 19381
+INFO 2024-07-15 16:35:25,587 "POST /student/students/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 16:35:25,783 "GET /student/students/3/ HTTP/1.1" 200 20118
+INFO 2024-07-15 16:35:25,875 "GET /static/dist/img/userImage.png HTTP/1.1" 304 0
+INFO 2024-07-15 16:36:49,100 "GET /student/students/ HTTP/1.1" 200 18215
+INFO 2024-07-15 16:37:14,738 "GET /student/students/ HTTP/1.1" 200 18215
+INFO 2024-07-15 16:37:18,132 "GET /student/students/create/ HTTP/1.1" 200 19384
+INFO 2024-07-15 16:39:09,475 "GET /student/students/create/ HTTP/1.1" 200 19752
+INFO 2024-07-15 16:44:47,445 "GET /student/students/create/ HTTP/1.1" 200 20032
+INFO 2024-07-15 16:48:40,846 "GET /student/students/create/ HTTP/1.1" 200 20672
+INFO 2024-07-15 16:50:22,056 "GET /student/students/create/ HTTP/1.1" 200 20032
+INFO 2024-07-15 16:50:27,000 "GET /student/students/ HTTP/1.1" 200 18215
+INFO 2024-07-15 18:10:55,507 Watching for file changes with StatReloader
+INFO 2024-07-15 18:10:57,238 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 18:10:57,286 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 18:10:57,422 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-15 18:10:57,422 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-15 18:10:57,859 Not Found: /favicon.ico
+WARNING 2024-07-15 18:10:57,860 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:11:22,986 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:11:23,012 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 18:11:23,038 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 18:11:23,040 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 18:11:23,045 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 18:11:23,046 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 18:11:35,354 "GET /student/students/ HTTP/1.1" 200 18215
+INFO 2024-07-15 18:11:36,731 "GET /student/students/create/ HTTP/1.1" 200 20032
+INFO 2024-07-15 18:12:58,590 "GET /staff/list/ HTTP/1.1" 200 16883
+ERROR 2024-07-15 18:13:00,752 Internal Server Error: /staff/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 168, in get
+    return super().get(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 133, in get
+    return self.render_to_response(self.get_context_data())
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 66, in get_context_data
+    kwargs['form'] = self.get_form()
+  File "C:\Github deaktop11\student-management-system\apps\staffs\views.py", line 28, in get_form
+    form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
+KeyError: 'date_of_admission'
+ERROR 2024-07-15 18:13:00,755 "GET /staff/create/ HTTP/1.1" 500 91641
+INFO 2024-07-15 18:17:41,381 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:17:42,903 Watching for file changes with StatReloader
+INFO 2024-07-15 18:19:31,611 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:19:32,584 Watching for file changes with StatReloader
+INFO 2024-07-15 18:19:42,053 "GET /student/students/ HTTP/1.1" 200 18215
+INFO 2024-07-15 18:19:43,732 "GET /staff/list/ HTTP/1.1" 200 16883
+INFO 2024-07-15 18:19:46,716 C:\Github deaktop11\student-management-system\apps\staffs\urls.py changed, reloading.
+INFO 2024-07-15 18:19:47,635 Watching for file changes with StatReloader
+WARNING 2024-07-15 18:19:49,142 Not Found: /staff/list/
+WARNING 2024-07-15 18:19:49,142 "GET /staff/list/ HTTP/1.1" 404 8896
+INFO 2024-07-15 18:19:51,689 "GET / HTTP/1.1" 200 17245
+INFO 2024-07-15 18:19:53,812 "GET /staff/staffs/ HTTP/1.1" 200 16892
+INFO 2024-07-15 18:19:57,266 "GET /staff/staffs/ HTTP/1.1" 200 16892
+ERROR 2024-07-15 18:20:13,128 Internal Server Error: /staff/staffs/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 175, in translate_token
+    op = OPERATORS[token]
+KeyError: 'form.gender.value=="male"'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 216, in do_block
+    nodelist = parser.parse(('endblock',))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 967, in do_if
+    condition = TemplateIfParser(parser, bits).parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 900, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 166, in __init__
+    mapped_tokens.append(self.translate_token(token))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 177, in translate_token
+    return self.create_var(token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 903, in create_var
+    return TemplateLiteral(self.template_parser.compile_filter(value), value)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 563, in compile_filter
+    return FilterExpression(token, self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 662, in __init__
+    raise TemplateSyntaxError("Could not parse the remainder: '%s' "
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '=="male"' from 'form.gender.value=="male"'
+ERROR 2024-07-15 18:20:13,132 "GET /staff/staffs/create/ HTTP/1.1" 500 208165
+INFO 2024-07-15 18:20:35,149 C:\Github deaktop11\student-management-system\apps\staffs\urls.py changed, reloading.
+INFO 2024-07-15 18:20:35,951 Watching for file changes with StatReloader
+INFO 2024-07-15 18:20:38,022 "GET / HTTP/1.1" 200 17238
+INFO 2024-07-15 18:20:39,991 "GET /student/students/ HTTP/1.1" 200 18210
+INFO 2024-07-15 18:20:41,198 "GET /staff/ HTTP/1.1" 200 16878
+ERROR 2024-07-15 18:21:18,829 Internal Server Error: /staff/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 127, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 124, in get_parent
+    return self.find_template(parent, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 103, in find_template
+    template, origin = context.template.engine.find_template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 129, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 63, in render
+    reraise(exc, self.backend)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 84, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+ERROR 2024-07-15 18:21:18,831 "GET /staff/ HTTP/1.1" 500 128480
+WARNING 2024-07-15 18:21:18,931 Not Found: /favicon.ico
+WARNING 2024-07-15 18:21:18,932 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:21:21,388 "GET /student/students/ HTTP/1.1" 200 18210
+ERROR 2024-07-15 18:21:23,736 Internal Server Error: /staff/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 127, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 124, in get_parent
+    return self.find_template(parent, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 103, in find_template
+    template, origin = context.template.engine.find_template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 129, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 63, in render
+    reraise(exc, self.backend)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 84, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+ERROR 2024-07-15 18:21:23,738 "GET /staff/ HTTP/1.1" 500 128215
+INFO 2024-07-15 18:23:54,286 "GET / HTTP/1.1" 200 17238
+ERROR 2024-07-15 18:23:56,074 Internal Server Error: /staff/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 470, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 472, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 531, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 7: 'endblock'. Did you forget to register or load this tag?
+ERROR 2024-07-15 18:23:56,076 "GET /staff/ HTTP/1.1" 500 150767
+ERROR 2024-07-15 18:24:19,164 Internal Server Error: /staff/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 470, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 472, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 531, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 6: 'endblock'. Did you forget to register or load this tag?
+ERROR 2024-07-15 18:24:19,166 "GET /staff/ HTTP/1.1" 500 150569
+WARNING 2024-07-15 18:24:19,279 Not Found: /favicon.ico
+WARNING 2024-07-15 18:24:19,279 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 18:24:42,384 Internal Server Error: /staff/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 470, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 472, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 531, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 6: 'endblock'. Did you forget to register or load this tag?
+ERROR 2024-07-15 18:24:42,385 "GET /staff/ HTTP/1.1" 500 150471
+WARNING 2024-07-15 18:24:42,476 Not Found: /favicon.ico
+WARNING 2024-07-15 18:24:42,477 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:25:12,137 "GET /staff/ HTTP/1.1" 200 16883
+INFO 2024-07-15 18:25:12,951 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 18:25:12,956 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 18:25:12,962 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 18:25:12,969 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 18:25:12,975 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 18:25:12,992 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 18:25:13,011 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 18:25:13,095 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 18:25:13,102 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 18:25:13,116 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 18:25:13,119 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 18:25:13,143 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 18:25:13,158 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 18:25:13,160 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 18:25:13,165 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 18:25:13,165 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 18:25:13,482 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 18:25:13,753 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-15 18:25:13,759 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-15 18:25:16,497 Not Found: /favicon.ico
+WARNING 2024-07-15 18:25:16,498 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 18:25:19,204 Internal Server Error: /staff/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 175, in translate_token
+    op = OPERATORS[token]
+KeyError: 'form.gender.value=="male"'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 216, in do_block
+    nodelist = parser.parse(('endblock',))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 967, in do_if
+    condition = TemplateIfParser(parser, bits).parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 900, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 166, in __init__
+    mapped_tokens.append(self.translate_token(token))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\smartif.py", line 177, in translate_token
+    return self.create_var(token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 903, in create_var
+    return TemplateLiteral(self.template_parser.compile_filter(value), value)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 563, in compile_filter
+    return FilterExpression(token, self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 662, in __init__
+    raise TemplateSyntaxError("Could not parse the remainder: '%s' "
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '=="male"' from 'form.gender.value=="male"'
+ERROR 2024-07-15 18:25:19,206 "GET /staff/create/ HTTP/1.1" 500 208095
+INFO 2024-07-15 18:28:13,608 "GET /staff/ HTTP/1.1" 200 16883
+INFO 2024-07-15 18:28:13,657 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 18:28:13,657 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 18:28:13,666 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 18:28:13,666 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 18:28:13,674 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 18:28:13,676 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 18:28:13,678 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 18:28:13,680 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 18:28:13,680 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 18:28:13,683 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 18:28:13,691 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 18:28:13,691 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 18:28:13,692 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 18:28:13,701 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 18:28:13,707 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 18:28:13,713 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 18:28:13,716 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 18:28:13,950 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 18:28:13,950 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 18:28:14,352 Not Found: /favicon.ico
+WARNING 2024-07-15 18:28:14,352 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:28:15,637 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:29:41,130 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:29:41,179 "GET /staff/1/ HTTP/1.1" 200 18873
+INFO 2024-07-15 18:29:41,198 "GET /static/dist/img/userImage.png HTTP/1.1" 304 0
+INFO 2024-07-15 18:29:48,610 "GET /staff/ HTTP/1.1" 200 17237
+INFO 2024-07-15 18:30:10,438 "GET /staff/ HTTP/1.1" 200 17187
+INFO 2024-07-15 18:30:10,467 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 18:30:10,467 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 18:30:10,471 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 18:30:10,479 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 18:30:10,480 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 18:30:10,480 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 18:30:10,481 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 18:30:10,481 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 18:30:10,489 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 18:30:10,489 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 18:30:10,491 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 18:30:10,492 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 18:30:10,492 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 18:30:10,497 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 18:30:10,506 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 18:30:10,506 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 18:30:10,521 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 18:30:10,982 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 18:30:10,982 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 18:30:12,099 Not Found: /favicon.ico
+WARNING 2024-07-15 18:30:12,099 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:30:23,306 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:30:33,217 "GET / HTTP/1.1" 200 17238
+INFO 2024-07-15 18:31:09,403 "GET /staff/ HTTP/1.1" 200 17187
+INFO 2024-07-15 18:32:09,417 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:32:10,416 Watching for file changes with StatReloader
+INFO 2024-07-15 18:32:33,974 "GET /staff/ HTTP/1.1" 200 17187
+INFO 2024-07-15 18:32:35,078 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:33:12,186 "POST /staff/create/ HTTP/1.1" 200 20217
+INFO 2024-07-15 18:33:17,254 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:33:17,274 "GET /staff/2/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:33:58,884 "GET /staff/ HTTP/1.1" 200 17502
+INFO 2024-07-15 18:34:00,190 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:34:30,188 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:34:30,211 "GET /staff/3/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:34:33,515 "GET /student/students/ HTTP/1.1" 200 18210
+INFO 2024-07-15 18:34:34,505 "GET /student/students/create/ HTTP/1.1" 200 20027
+INFO 2024-07-15 18:35:05,498 "POST /student/students/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:35:05,523 "GET /student/students/4/ HTTP/1.1" 200 20113
+INFO 2024-07-15 18:37:28,057 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:37:28,967 Watching for file changes with StatReloader
+INFO 2024-07-15 18:37:38,710 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:37:39,492 Watching for file changes with StatReloader
+INFO 2024-07-15 18:37:48,971 C:\Github deaktop11\student-management-system\apps\staffs\views.py changed, reloading.
+INFO 2024-07-15 18:37:49,829 Watching for file changes with StatReloader
+INFO 2024-07-15 18:37:55,680 "GET /staff/ HTTP/1.1" 200 17817
+INFO 2024-07-15 18:38:41,929 - Broken pipe from ('127.0.0.1', 65155)
+
+INFO 2024-07-15 18:38:41,957 "GET /staff/3/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:38:43,636 "GET /staff/ HTTP/1.1" 200 17817
+INFO 2024-07-15 18:38:45,384 - Broken pipe from ('127.0.0.1', 65160)
+
+INFO 2024-07-15 18:38:45,406 "GET /staff/3/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:38:46,310 "GET /staff/3/delete/ HTTP/1.1" 200 16797
+INFO 2024-07-15 18:38:51,394 "POST /staff/3/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:38:51,412 "GET /staff/ HTTP/1.1" 200 17502
+INFO 2024-07-15 18:38:53,859 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:39:15,771 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:39:15,789 "GET /staff/4/ HTTP/1.1" 200 19050
+INFO 2024-07-15 18:40:10,643 "GET /staff/4/delete/ HTTP/1.1" 200 16797
+INFO 2024-07-15 18:40:11,477 "GET /staff/4/ HTTP/1.1" 200 18851
+INFO 2024-07-15 18:40:12,441 "GET /staff/4/update/ HTTP/1.1" 200 20053
+INFO 2024-07-15 18:40:24,020 "GET /staff/ HTTP/1.1" 200 17818
+INFO 2024-07-15 18:40:25,204 - Broken pipe from ('127.0.0.1', 65181)
+
+INFO 2024-07-15 18:40:25,226 "GET /staff/1/ HTTP/1.1" 200 18873
+INFO 2024-07-15 18:40:26,215 "GET /staff/1/update/ HTTP/1.1" 200 20075
+INFO 2024-07-15 18:40:40,828 "POST /staff/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:40:40,850 "GET /staff/1/ HTTP/1.1" 200 19067
+INFO 2024-07-15 18:40:42,816 "GET /staff/ HTTP/1.1" 200 17819
+INFO 2024-07-15 18:40:45,079 "GET /staff/1/ HTTP/1.1" 200 18874
+INFO 2024-07-15 18:40:45,090 - Broken pipe from ('127.0.0.1', 65189)
+
+INFO 2024-07-15 18:40:46,491 "GET /staff/1/update/ HTTP/1.1" 200 20076
+INFO 2024-07-15 18:40:52,385 "POST /staff/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:40:52,405 "GET /staff/1/ HTTP/1.1" 200 19066
+INFO 2024-07-15 18:40:57,629 "GET /staff/ HTTP/1.1" 200 17818
+INFO 2024-07-15 18:41:13,276 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:41:14,313 "GET /staff/ HTTP/1.1" 200 17818
+INFO 2024-07-15 18:42:33,810 "GET /staff/ HTTP/1.1" 200 17921
+INFO 2024-07-15 18:42:34,578 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 18:42:34,588 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 18:42:34,588 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 18:42:34,588 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 18:42:34,593 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 18:42:34,597 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 18:42:34,598 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 18:42:34,608 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 18:42:34,612 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 18:42:34,617 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 18:42:34,623 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 18:42:34,624 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 18:42:34,630 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 18:42:34,636 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 18:42:34,637 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 18:42:34,640 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 18:42:34,656 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 18:42:36,036 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 18:42:36,037 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 18:42:36,843 Not Found: /favicon.ico
+WARNING 2024-07-15 18:42:36,844 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:42:43,714 "GET /staff/create/ HTTP/1.1" 200 20012
+INFO 2024-07-15 18:43:05,476 "POST /staff/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:43:05,501 "GET /staff/5/ HTTP/1.1" 200 19049
+INFO 2024-07-15 18:43:07,906 "GET /staff/ HTTP/1.1" 200 18252
+INFO 2024-07-15 18:43:16,018 "GET /staff/ HTTP/1.1" 200 18272
+INFO 2024-07-15 18:43:16,040 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 18:43:16,042 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 18:43:16,048 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 18:43:16,053 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 18:43:16,054 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 18:43:16,053 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 18:43:16,058 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 18:43:16,064 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 18:43:16,065 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 18:43:16,066 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 18:43:16,069 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 18:43:16,071 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 18:43:16,072 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 18:43:16,074 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 18:43:16,083 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 18:43:16,091 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 18:43:16,099 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 18:43:17,917 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 18:43:17,917 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 18:43:21,237 Not Found: /favicon.ico
+WARNING 2024-07-15 18:43:21,239 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 18:44:16,345 - Broken pipe from ('127.0.0.1', 65252)
+
+INFO 2024-07-15 18:44:16,355 "GET /staff/5/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:44:17,820 "GET /staff/5/delete/ HTTP/1.1" 200 16797
+INFO 2024-07-15 18:44:23,855 "GET /staff/5/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:44:25,289 "GET /staff/5/delete/ HTTP/1.1" 200 16797
+INFO 2024-07-15 18:44:26,779 "GET /staff/5/ HTTP/1.1" 200 18850
+INFO 2024-07-15 18:44:27,670 "GET /staff/5/delete/ HTTP/1.1" 200 16797
+INFO 2024-07-15 18:44:28,493 "POST /staff/5/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:44:28,514 "GET /staff/ HTTP/1.1" 200 17936
+INFO 2024-07-15 18:44:31,224 "GET /staff/4/ HTTP/1.1" 200 18851
+INFO 2024-07-15 18:44:32,339 "GET /staff/4/update/ HTTP/1.1" 200 20053
+INFO 2024-07-15 18:44:42,207 "POST /staff/4/update/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:44:42,228 "GET /staff/4/ HTTP/1.1" 200 19043
+INFO 2024-07-15 18:44:43,575 "GET /staff/ HTTP/1.1" 200 17935
+INFO 2024-07-15 18:44:55,090 - Broken pipe from ('127.0.0.1', 65262)
+
+INFO 2024-07-15 18:44:55,117 "GET /staff/1/ HTTP/1.1" 200 18873
+INFO 2024-07-15 18:44:57,866 "GET /staff/1/update/ HTTP/1.1" 200 20075
+INFO 2024-07-15 18:45:07,258 "POST /staff/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-15 18:45:07,286 "GET /staff/1/ HTTP/1.1" 200 19066
+INFO 2024-07-15 18:45:08,902 "GET /staff/ HTTP/1.1" 200 17935
+INFO 2024-07-15 18:45:10,950 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 18:45:18,194 "GET /student/students/4/ HTTP/1.1" 200 19920
+INFO 2024-07-15 18:45:20,331 "GET /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:30,253 "POST /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:32,216 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 18:45:35,182 "GET /student/students/4/ HTTP/1.1" 200 19920
+INFO 2024-07-15 18:45:36,369 "GET /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:40,433 "POST /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:44,420 "POST /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:46,845 "POST /student/students/4/update/ HTTP/1.1" 200 19791
+INFO 2024-07-15 18:45:48,087 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 18:45:52,034 "GET /student/students/1/ HTTP/1.1" 200 19972
+INFO 2024-07-15 18:45:53,272 "GET /student/students/1/update/ HTTP/1.1" 200 19817
+INFO 2024-07-15 18:45:55,677 "POST /student/students/1/update/ HTTP/1.1" 200 19817
+INFO 2024-07-15 18:45:57,423 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 18:46:18,142 "GET /staff/ HTTP/1.1" 200 17935
+INFO 2024-07-15 18:46:20,481 "GET /student/teachers/ HTTP/1.1" 200 16875
+INFO 2024-07-15 18:46:23,046 "GET /subject/list/ HTTP/1.1" 200 17988
+INFO 2024-07-15 19:08:04,795 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:09:42,195 "GET /session/list/ HTTP/1.1" 200 18471
+INFO 2024-07-15 19:09:48,906 "GET /term/list/ HTTP/1.1" 200 18318
+INFO 2024-07-15 19:09:50,426 "GET /subject/list/ HTTP/1.1" 200 17988
+INFO 2024-07-15 19:11:04,004 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:11:42,552 "GET /years/1/update/ HTTP/1.1" 200 16666
+INFO 2024-07-15 19:16:06,700 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:16:08,040 Watching for file changes with StatReloader
+INFO 2024-07-15 19:17:59,067 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:17:59,942 Watching for file changes with StatReloader
+ERROR 2024-07-15 19:18:33,390 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:18:33,395 "GET /subject/list/ HTTP/1.1" 500 222467
+INFO 2024-07-15 19:18:45,851 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:18:46,827 Watching for file changes with StatReloader
+INFO 2024-07-15 19:18:47,902 "GET /subject/list/ HTTP/1.1" 200 17988
+INFO 2024-07-15 19:18:50,913 "GET /subject/1/update/ HTTP/1.1" 200 16588
+INFO 2024-07-15 19:18:56,978 "GET /subject/1/update/ HTTP/1.1" 200 16588
+INFO 2024-07-15 19:19:11,235 "GET /subject/list/ HTTP/1.1" 200 17988
+INFO 2024-07-15 19:20:33,484 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:23:13,412 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 19:23:14,251 Watching for file changes with StatReloader
+INFO 2024-07-15 19:24:26,706 "GET /subject/list/ HTTP/1.1" 200 17988
+ERROR 2024-07-15 19:24:59,931 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 214, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subject-delete' with arguments '('',)' not found. 1 pattern(s) tried: ['subject/(?P<pk>[0-9]+)/delete/\\Z']
+ERROR 2024-07-15 19:24:59,934 "GET /subject/list/ HTTP/1.1" 500 194884
+ERROR 2024-07-15 19:25:16,680 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 214, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subject-delete' with arguments '('',)' not found. 1 pattern(s) tried: ['subject/(?P<pk>[0-9]+)/delete/\\Z']
+ERROR 2024-07-15 19:25:16,682 "GET /subject/list/ HTTP/1.1" 500 194884
+ERROR 2024-07-15 19:25:20,031 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 214, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subject-delete' with arguments '('',)' not found. 1 pattern(s) tried: ['subject/(?P<pk>[0-9]+)/delete/\\Z']
+ERROR 2024-07-15 19:25:20,032 "GET /subject/list/ HTTP/1.1" 500 194747
+INFO 2024-07-15 19:25:31,803 "GET /subject/list/ HTTP/1.1" 200 17987
+INFO 2024-07-15 19:25:37,682 "GET /subject/list/ HTTP/1.1" 200 18092
+INFO 2024-07-15 19:25:58,767 "GET /subject/list/ HTTP/1.1" 200 18063
+INFO 2024-07-15 19:26:42,497 "GET /subject/list/ HTTP/1.1" 200 18078
+INFO 2024-07-15 19:26:56,266 "GET /subject/list/ HTTP/1.1" 200 18078
+INFO 2024-07-15 19:27:01,046 "GET /subject/list/ HTTP/1.1" 200 18079
+INFO 2024-07-15 19:27:11,742 "GET /subject/list/ HTTP/1.1" 200 18109
+INFO 2024-07-15 19:27:19,773 "GET /subject/list/ HTTP/1.1" 200 18021
+INFO 2024-07-15 19:27:20,700 "GET /subject/1/delete/ HTTP/1.1" 200 16712
+INFO 2024-07-15 19:27:22,598 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:28:27,042 "GET /subject/list/ HTTP/1.1" 200 18021
+INFO 2024-07-15 19:28:28,331 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:28:29,627 "GET /subject/list/ HTTP/1.1" 200 18021
+INFO 2024-07-15 19:28:30,694 "GET /subject/1/update/ HTTP/1.1" 200 16588
+INFO 2024-07-15 19:28:33,622 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:28:34,991 "GET /subject/list/ HTTP/1.1" 200 18021
+INFO 2024-07-15 19:33:08,047 "GET /subject/list/ HTTP/1.1" 200 18021
+INFO 2024-07-15 19:33:12,005 "GET /subject/list/ HTTP/1.1" 200 18022
+INFO 2024-07-15 19:33:52,848 "GET /subject/list/ HTTP/1.1" 200 18046
+INFO 2024-07-15 19:33:59,614 "GET /subject/list/ HTTP/1.1" 200 18043
+INFO 2024-07-15 19:34:28,299 "GET /subject/list/ HTTP/1.1" 200 18071
+INFO 2024-07-15 19:34:28,330 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 19:34:28,331 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 19:34:28,334 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 19:34:28,335 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 19:34:28,335 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 19:34:45,545 "GET /subject/list/ HTTP/1.1" 200 18090
+INFO 2024-07-15 19:35:10,963 "GET /subject/list/ HTTP/1.1" 200 18113
+INFO 2024-07-15 19:35:27,067 "GET /subject/list/ HTTP/1.1" 200 18125
+INFO 2024-07-15 19:35:35,728 "GET /subject/list/ HTTP/1.1" 200 18133
+INFO 2024-07-15 19:35:46,724 "GET /subject/list/ HTTP/1.1" 200 18203
+INFO 2024-07-15 19:35:50,163 "GET /subject/1/update/ HTTP/1.1" 200 16588
+INFO 2024-07-15 19:35:51,983 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:36:23,346 "GET /subject/list/ HTTP/1.1" 200 18203
+INFO 2024-07-15 19:36:24,853 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:36:43,686 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:36:44,757 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+INFO 2024-07-15 19:36:45,032 "GET /subject/1/delete/ HTTP/1.1" 200 16726
+ERROR 2024-07-15 19:36:57,915 Internal Server Error: /subject/1/delete/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 470, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 472, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 531, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 15: 'endblock'. Did you forget to register or load this tag?
+ERROR 2024-07-15 19:36:57,917 "GET /subject/1/delete/ HTTP/1.1" 500 145789
+INFO 2024-07-15 19:37:05,036 "GET /subject/1/delete/ HTTP/1.1" 200 16600
+INFO 2024-07-15 19:37:19,067 "GET /subject/1/delete/ HTTP/1.1" 200 16632
+INFO 2024-07-15 19:38:10,271 "GET /subject/1/delete/ HTTP/1.1" 200 16731
+INFO 2024-07-15 19:38:14,112 "GET /subject/1/delete/ HTTP/1.1" 200 16664
+INFO 2024-07-15 19:38:41,765 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:38:42,732 "GET /years/1/delete/ HTTP/1.1" 200 16701
+INFO 2024-07-15 19:38:44,225 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 19:38:47,855 "GET /finance/register/ HTTP/1.1" 200 17449
+INFO 2024-07-15 19:38:48,651 - Broken pipe from ('127.0.0.1', 61157)
+
+INFO 2024-07-15 19:38:48,654 "GET /finance/register/1/ HTTP/1.1" 200 17293
+INFO 2024-07-15 19:38:52,036 "GET /finance/register/ HTTP/1.1" 200 17449
+INFO 2024-07-15 19:38:53,260 "GET /finance/register/1/ HTTP/1.1" 200 17293
+INFO 2024-07-15 19:38:54,162 "GET /finance/register/1/delete/ HTTP/1.1" 200 16954
+INFO 2024-07-15 19:39:55,827 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 19:39:58,640 "GET /subject/list/ HTTP/1.1" 200 18203
+ERROR 2024-07-15 19:39:59,631 Internal Server Error: /subject/1/delete/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subjects' with arguments '('',)' not found. 1 pattern(s) tried: ['subject/list/\\Z']
+ERROR 2024-07-15 19:39:59,632 "GET /subject/1/delete/ HTTP/1.1" 500 160828
+INFO 2024-07-15 19:40:18,218 "GET /subject/list/ HTTP/1.1" 200 18203
+ERROR 2024-07-15 19:40:19,011 Internal Server Error: /subject/1/delete/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subjects' with arguments '(1,)' not found. 1 pattern(s) tried: ['subject/list/\\Z']
+ERROR 2024-07-15 19:40:19,012 "GET /subject/1/delete/ HTTP/1.1" 500 160707
+INFO 2024-07-15 19:40:28,459 "GET /subject/list/ HTTP/1.1" 200 18203
+ERROR 2024-07-15 19:40:29,380 Internal Server Error: /subject/1/delete/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'subjects' with arguments '(1,)' not found. 1 pattern(s) tried: ['subject/list/\\Z']
+ERROR 2024-07-15 19:40:29,382 "GET /subject/1/delete/ HTTP/1.1" 500 160707
+INFO 2024-07-15 19:40:39,120 "GET /subject/list/ HTTP/1.1" 200 18203
+INFO 2024-07-15 19:40:40,246 "GET /subject/1/delete/ HTTP/1.1" 200 16849
+INFO 2024-07-15 19:40:41,764 "GET /subject/list/ HTTP/1.1" 200 18203
+INFO 2024-07-15 19:40:43,076 "GET /subject/1/delete/ HTTP/1.1" 200 16849
+INFO 2024-07-15 19:40:43,752 "POST /subject/1/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 19:40:43,779 "GET /subject/list/ HTTP/1.1" 200 17857
+INFO 2024-07-15 19:41:09,926 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:41:11,112 Watching for file changes with StatReloader
+ERROR 2024-07-15 19:41:18,570 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:41:18,581 "GET /subject/list/ HTTP/1.1" 500 225513
+INFO 2024-07-15 19:42:48,220 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:42:49,033 Watching for file changes with StatReloader
+ERROR 2024-07-15 19:42:55,751 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:42:55,755 "GET /subject/list/ HTTP/1.1" 500 225513
+INFO 2024-07-15 19:42:59,865 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:43:00,759 Watching for file changes with StatReloader
+INFO 2024-07-15 19:43:04,287 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:43:05,083 Watching for file changes with StatReloader
+INFO 2024-07-15 19:43:05,425 "GET /subject/list/ HTTP/1.1" 200 17675
+INFO 2024-07-15 19:43:06,681 "GET / HTTP/1.1" 200 17238
+INFO 2024-07-15 19:43:08,816 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 19:43:10,650 "GET / HTTP/1.1" 200 17238
+INFO 2024-07-15 19:43:12,891 "GET /student/students/ HTTP/1.1" 200 18590
+INFO 2024-07-15 19:43:29,406 "GET /subject/list/ HTTP/1.1" 200 17675
+INFO 2024-07-15 19:43:44,040 C:\Github deaktop11\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-15 19:43:45,038 Watching for file changes with StatReloader
+ERROR 2024-07-15 19:45:56,201 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:45:56,206 "GET /subject/list/ HTTP/1.1" 500 225372
+INFO 2024-07-15 19:46:35,072 C:\Github deaktop11\student-management-system\apps\finance\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:46:35,867 Watching for file changes with StatReloader
+INFO 2024-07-15 19:46:45,613 C:\Github deaktop11\student-management-system\apps\result\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:46:46,367 Watching for file changes with StatReloader
+INFO 2024-07-15 19:48:18,227 Watching for file changes with StatReloader
+INFO 2024-07-15 19:48:20,380 "GET /student/students/ HTTP/1.1" 200 18590
+ERROR 2024-07-15 19:48:22,995 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:48:22,999 "GET /subject/list/ HTTP/1.1" 500 225376
+INFO 2024-07-15 19:49:26,334 C:\Github deaktop11\student-management-system\apps\finance\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:49:27,258 Watching for file changes with StatReloader
+INFO 2024-07-15 19:49:30,723 C:\Github deaktop11\student-management-system\apps\result\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:49:31,442 Watching for file changes with StatReloader
+INFO 2024-07-15 19:49:36,945 C:\Github deaktop11\student-management-system\apps\staffs\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:49:37,719 Watching for file changes with StatReloader
+INFO 2024-07-15 19:49:46,238 C:\Github deaktop11\student-management-system\apps\staffs\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-15 19:49:46,996 Watching for file changes with StatReloader
+INFO 2024-07-15 19:50:19,361 "GET /student/students/ HTTP/1.1" 200 18590
+ERROR 2024-07-15 19:50:21,964 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+sqlite3.OperationalError: no such column: corecode_subject.subjectcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+django.db.utils.OperationalError: no such column: corecode_subject.subjectcode
+ERROR 2024-07-15 19:50:21,967 "GET /subject/list/ HTTP/1.1" 500 225376
+INFO 2024-07-15 19:52:11,145 Watching for file changes with StatReloader
+INFO 2024-07-15 19:52:13,521 "GET /student/students/ HTTP/1.1" 302 0
+INFO 2024-07-15 19:52:13,556 "GET /accounts/login/?next=/student/students/ HTTP/1.1" 200 3221
+INFO 2024-07-15 19:53:13,154 "GET /accounts/login/?next=/student/students/ HTTP/1.1" 200 3221
+INFO 2024-07-15 19:53:15,801 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 19:53:15,824 "GET /student/students/ HTTP/1.1" 200 17037
+INFO 2024-07-15 19:53:19,591 "GET /subject/list/ HTTP/1.1" 200 17669
+INFO 2024-07-15 21:53:01,566 Watching for file changes with StatReloader
+INFO 2024-07-15 21:53:05,681 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 21:53:05,752 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 21:53:07,065 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 21:53:07,073 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 21:53:07,081 "GET /static/dist/img/images.jfif HTTP/1.1" 200 10646
+INFO 2024-07-15 21:53:07,087 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 21:53:07,096 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 21:53:07,103 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 21:53:07,108 "GET /static/css/login.css HTTP/1.1" 200 556
+INFO 2024-07-15 21:53:07,111 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 21:53:07,116 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 21:53:07,118 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 21:53:07,134 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 21:53:07,138 "GET /static/dist/css/login-page.css HTTP/1.1" 200 9064
+INFO 2024-07-15 21:53:07,149 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 21:53:07,153 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 21:53:07,424 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 21:53:07,561 Not Found: /favicon.ico
+WARNING 2024-07-15 21:53:07,562 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 21:53:14,019 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 21:53:14,089 "GET / HTTP/1.1" 200 17232
+INFO 2024-07-15 21:53:14,181 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 21:53:14,184 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 21:53:14,187 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 21:53:14,188 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 21:53:14,198 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 21:53:14,292 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 21:53:14,316 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 21:53:48,491 "GET / HTTP/1.1" 200 17232
+INFO 2024-07-15 21:53:48,544 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 21:53:48,547 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 21:53:48,555 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 21:53:48,564 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 21:53:48,565 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 21:53:48,566 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 21:53:48,574 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 21:53:48,574 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 21:53:48,587 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 21:53:48,589 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 21:53:48,591 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 21:53:48,594 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 21:53:48,599 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 21:53:48,604 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 21:53:48,638 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 21:53:48,663 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 21:53:48,667 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 21:53:48,688 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 21:53:48,690 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 21:53:48,859 Not Found: /favicon.ico
+WARNING 2024-07-15 21:53:48,859 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 21:54:01,593 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 21:54:01,617 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 21:54:01,842 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-15 21:54:02,064 Not Found: /favicon.ico
+WARNING 2024-07-15 21:54:02,065 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 21:54:06,188 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 21:54:06,236 "GET / HTTP/1.1" 200 17232
+INFO 2024-07-15 21:54:06,270 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 21:54:06,271 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 21:54:06,280 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 21:54:06,281 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 21:54:16,747 "GET /subject/list/ HTTP/1.1" 200 17669
+INFO 2024-07-15 21:56:40,101 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 21:56:41,990 Watching for file changes with StatReloader
+INFO 2024-07-15 21:58:35,952 "GET /term/list/ HTTP/1.1" 200 17908
+INFO 2024-07-15 21:58:37,723 "GET /subject/list/ HTTP/1.1" 200 17669
+INFO 2024-07-15 22:11:55,249 "GET /years/ HTTP/1.1" 200 16482
+INFO 2024-07-15 22:11:56,252 "GET /years/create/ HTTP/1.1" 200 16645
+INFO 2024-07-15 22:12:02,937 "GET /session/list/ HTTP/1.1" 200 18039
+INFO 2024-07-15 22:23:32,489 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:23:34,428 Watching for file changes with StatReloader
+INFO 2024-07-15 22:25:04,760 C:\Github deaktop11\student-management-system\apps\corecode\forms.py changed, reloading.
+INFO 2024-07-15 22:25:05,786 Watching for file changes with StatReloader
+INFO 2024-07-15 22:25:39,841 "GET /subject/list/ HTTP/1.1" 200 18107
+INFO 2024-07-15 22:25:41,335 "GET /subject/list/ HTTP/1.1" 200 18107
+INFO 2024-07-15 22:26:07,694 "GET /years/ HTTP/1.1" 200 16482
+INFO 2024-07-15 22:26:10,143 "GET /years/create/ HTTP/1.1" 200 16645
+INFO 2024-07-15 22:26:13,174 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 22:26:13,213 "GET /years/ HTTP/1.1" 200 16751
+INFO 2024-07-15 22:26:21,871 "GET /subject/list/ HTTP/1.1" 200 18144
+INFO 2024-07-15 22:26:48,617 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 22:26:48,672 "GET /subject/list/ HTTP/1.1" 200 18816
+INFO 2024-07-15 22:27:13,981 "POST /subject/create/ HTTP/1.1" 200 17455
+INFO 2024-07-15 22:27:28,605 "GET /subject/list/ HTTP/1.1" 200 18671
+ERROR 2024-07-15 22:27:33,741 Internal Server Error: /subject/1/update/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(', '.join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: subjects/mgt_form.html
+ERROR 2024-07-15 22:27:33,742 "GET /subject/1/update/ HTTP/1.1" 500 85021
+INFO 2024-07-15 22:27:35,934 "GET /subject/1/delete/ HTTP/1.1" 200 16842
+INFO 2024-07-15 22:27:36,716 "GET /subject/list/ HTTP/1.1" 200 18671
+INFO 2024-07-15 22:27:42,927 "POST /subject/create/ HTTP/1.1" 200 17448
+INFO 2024-07-15 22:29:18,501 "GET /subject/list/ HTTP/1.1" 200 18671
+INFO 2024-07-15 22:31:18,065 "GET /subject/list/ HTTP/1.1" 200 18676
+INFO 2024-07-15 22:31:30,086 "GET /subject/list/ HTTP/1.1" 200 18676
+INFO 2024-07-15 22:31:31,433 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:31:31,433 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:31:31,438 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:31:31,441 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:31:31,445 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:31:31,451 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:31:31,456 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:31:31,460 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:31:31,469 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:31:31,472 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:31:31,474 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:31:31,475 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:31:31,476 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:31:31,488 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:31:31,490 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:31:31,497 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:31:31,513 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:31:31,661 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:31:31,662 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:31:32,181 Not Found: /favicon.ico
+WARNING 2024-07-15 22:31:32,182 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:32:09,113 "GET /subject/list/ HTTP/1.1" 200 18657
+INFO 2024-07-15 22:32:09,165 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:32:09,166 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:32:09,178 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:32:09,178 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:32:09,178 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:32:09,182 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:32:09,184 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:32:09,185 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:32:09,189 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:32:09,191 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:32:09,198 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:32:09,199 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:32:09,208 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:32:09,211 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:32:09,212 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:32:09,212 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:32:09,244 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:32:09,506 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:32:09,508 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:32:10,119 Not Found: /favicon.ico
+WARNING 2024-07-15 22:32:10,119 "GET /favicon.ico HTTP/1.1" 404 8033
+WARNING 2024-07-15 22:32:12,085 Not Found: /subject/list/{ % url 'subject-create' %}
+WARNING 2024-07-15 22:32:12,086 "GET /subject/list/%7B%20%%20url%20'subject-create'%20%%7D HTTP/1.1" 404 8166
+INFO 2024-07-15 22:32:16,361 "GET / HTTP/1.1" 200 17232
+INFO 2024-07-15 22:32:19,899 "GET /subject/list/ HTTP/1.1" 200 18657
+WARNING 2024-07-15 22:32:21,694 Not Found: /subject/list/{ % url 'subject-create' %}
+WARNING 2024-07-15 22:32:21,696 "GET /subject/list/%7B%20%%20url%20'subject-create'%20%%7D HTTP/1.1" 404 8166
+INFO 2024-07-15 22:32:29,528 "GET /subject/list/ HTTP/1.1" 200 18658
+INFO 2024-07-15 22:32:29,576 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:32:29,580 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:32:29,586 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:32:29,602 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:32:29,605 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:32:29,606 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:32:29,610 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:32:29,613 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:32:29,614 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:32:29,616 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:32:29,621 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:32:29,624 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:32:29,625 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:32:29,631 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:32:29,637 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:32:29,662 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:32:29,664 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:32:29,850 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-15 22:32:29,855 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-15 22:32:30,226 Not Found: /favicon.ico
+WARNING 2024-07-15 22:32:30,227 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:33:14,865 C:\Github deaktop11\student-management-system\apps\corecode\urls.py changed, reloading.
+INFO 2024-07-15 22:33:16,054 Watching for file changes with StatReloader
+INFO 2024-07-15 22:33:42,379 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:33:43,155 Watching for file changes with StatReloader
+INFO 2024-07-15 22:33:47,126 "GET /subject/list/ HTTP/1.1" 200 18658
+INFO 2024-07-15 22:33:47,997 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:33:47,997 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:33:47,998 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:33:48,004 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:33:48,008 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:33:48,008 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:33:48,009 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:33:48,011 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:33:48,020 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:33:48,022 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:33:48,023 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:33:48,024 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:33:48,024 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:33:48,031 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:33:48,032 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:33:48,061 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:33:48,061 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:33:48,270 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:33:48,273 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:33:49,194 Not Found: /favicon.ico
+WARNING 2024-07-15 22:33:49,195 "GET /favicon.ico HTTP/1.1" 404 8033
+WARNING 2024-07-15 22:33:52,708 Not Found: /subject/list/{ % url 'subject-create' %}
+WARNING 2024-07-15 22:33:52,709 "GET /subject/list/%7B%20%%20url%20'subject-create'%20%%7D HTTP/1.1" 404 8166
+ERROR 2024-07-15 22:34:27,315 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 216, in do_block
+    nodelist = parser.parse(('endblock',))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 212, in do_block
+    raise TemplateSyntaxError("'%s' tag with name '%s' appears more than once" % (bits[0], block_name))
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'breadcrumb' appears more than once
+ERROR 2024-07-15 22:34:27,320 "GET /subject/list/ HTTP/1.1" 500 167433
+WARNING 2024-07-15 22:34:27,585 Not Found: /favicon.ico
+WARNING 2024-07-15 22:34:27,586 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 22:34:51,545 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 212, in do_block
+    raise TemplateSyntaxError("'%s' tag with name '%s' appears more than once" % (bits[0], block_name))
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'breadcrumb' appears more than once
+ERROR 2024-07-15 22:34:51,548 "GET /subject/list/ HTTP/1.1" 500 153794
+WARNING 2024-07-15 22:34:51,865 Not Found: /favicon.ico
+WARNING 2024-07-15 22:34:51,866 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:34:58,818 "GET /subject/list/ HTTP/1.1" 200 18639
+INFO 2024-07-15 22:34:58,867 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:34:58,872 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:34:58,874 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:34:58,875 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:34:58,882 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:34:58,887 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:34:58,889 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:34:58,890 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:34:58,892 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:34:58,895 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:34:58,901 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:34:58,904 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:34:58,905 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:34:58,908 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:34:58,912 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:34:58,915 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:34:58,927 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:34:59,266 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-15 22:34:59,269 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-15 22:34:59,926 Not Found: /favicon.ico
+WARNING 2024-07-15 22:34:59,926 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 22:35:29,967 Internal Server Error: /subject/list/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 34, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 143, in get_template
+    template, origin = self.find_template(template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\engine.py", line 125, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loaders\base.py", line 29, in get_template
+    return Template(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 155, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 193, in compile_nodelist
+    return parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 278, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 478, in parse
+    raise self.error(token, e)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 476, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 212, in do_block
+    raise TemplateSyntaxError("'%s' tag with name '%s' appears more than once" % (bits[0], block_name))
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'breadcrumb' appears more than once
+ERROR 2024-07-15 22:35:29,968 "GET /subject/list/ HTTP/1.1" 500 152250
+WARNING 2024-07-15 22:35:30,296 Not Found: /favicon.ico
+WARNING 2024-07-15 22:35:30,296 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:35:49,163 "GET /subject/list/ HTTP/1.1" 200 18639
+INFO 2024-07-15 22:35:49,207 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:35:49,217 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:35:49,218 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:35:49,218 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:35:49,219 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:35:49,220 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:35:49,228 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:35:49,229 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:35:49,231 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:35:49,232 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:35:49,236 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:35:49,244 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:35:49,244 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:35:49,245 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:35:49,250 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:35:49,257 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:35:49,268 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:35:49,543 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:35:49,545 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:35:50,098 Not Found: /favicon.ico
+WARNING 2024-07-15 22:35:50,099 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 22:35:52,178 Internal Server Error: /subject/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 168, in get
+    return super().get(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 133, in get
+    return self.render_to_response(self.get_context_data())
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 66, in get_context_data
+    kwargs['form'] = self.get_form()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 32, in get_form
+    form_class = self.get_form_class()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 96, in get_form_class
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Using ModelFormMixin (base class of SubjectCreateView) without the 'fields' attribute is prohibited.
+ERROR 2024-07-15 22:35:52,181 "GET /subject/create/ HTTP/1.1" 500 100176
+INFO 2024-07-15 22:37:26,064 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:37:26,954 Watching for file changes with StatReloader
+INFO 2024-07-15 22:37:37,356 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:37:38,263 Watching for file changes with StatReloader
+INFO 2024-07-15 22:37:47,075 "GET /subject/list/ HTTP/1.1" 200 18639
+INFO 2024-07-15 22:37:48,063 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:37:48,063 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:37:48,065 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:37:48,071 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:37:48,072 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:37:48,073 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:37:48,075 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:37:48,085 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:37:48,088 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:37:48,089 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:37:48,089 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:37:48,091 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:37:48,097 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:37:48,103 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:37:48,123 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:37:48,126 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:37:48,130 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:37:48,314 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:37:48,315 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:37:49,121 Not Found: /favicon.ico
+WARNING 2024-07-15 22:37:49,123 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:37:53,602 "GET /subject/create/ HTTP/1.1" 200 17289
+INFO 2024-07-15 22:38:06,562 "GET /subject/list/ HTTP/1.1" 200 18639
+INFO 2024-07-15 22:38:07,994 "GET /subject/create/ HTTP/1.1" 200 17289
+INFO 2024-07-15 22:38:12,898 "POST /subject/create/ HTTP/1.1" 200 17453
+INFO 2024-07-15 22:38:45,079 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 22:38:45,172 "GET /subject/list/ HTTP/1.1" 200 19314
+INFO 2024-07-15 22:38:48,997 "GET /subject/1/delete/ HTTP/1.1" 200 16842
+INFO 2024-07-15 22:38:54,783 "GET /subject/list/ HTTP/1.1" 200 19169
+INFO 2024-07-15 22:38:55,698 "GET /subject/2/delete/ HTTP/1.1" 200 16845
+INFO 2024-07-15 22:38:57,101 "GET /subject/list/ HTTP/1.1" 200 19169
+ERROR 2024-07-15 22:38:58,857 Internal Server Error: /subject/1/update/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(', '.join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: subjects/mgt_form.html
+ERROR 2024-07-15 22:38:58,860 "GET /subject/1/update/ HTTP/1.1" 500 85021
+INFO 2024-07-15 22:40:46,467 "GET /subject/list/ HTTP/1.1" 200 18913
+INFO 2024-07-15 22:40:46,516 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:40:46,517 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:40:46,525 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:40:46,535 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:40:46,537 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:40:46,542 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:40:46,544 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:40:46,545 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:40:46,550 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:40:46,551 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:40:46,553 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:40:46,556 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:40:46,560 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:40:46,562 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:40:46,574 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:40:46,588 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:40:46,640 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:40:47,899 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 22:40:47,933 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-15 22:40:48,618 Not Found: /favicon.ico
+WARNING 2024-07-15 22:40:48,618 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:41:04,680 "GET /subject/list/ HTTP/1.1" 200 18401
+INFO 2024-07-15 22:41:04,744 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 22:41:04,745 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 22:41:04,761 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 22:41:04,762 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 22:41:04,762 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 22:41:04,772 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 22:41:04,780 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 22:41:04,781 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 22:41:04,782 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 22:41:04,783 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 22:41:04,792 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 22:41:04,795 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 22:41:04,801 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 22:41:04,810 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 22:41:04,822 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-15 22:41:04,857 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 22:41:04,894 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 22:41:05,057 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-15 22:41:05,057 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-15 22:41:05,625 Not Found: /favicon.ico
+WARNING 2024-07-15 22:41:05,626 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 22:41:10,427 "GET /subject/list/ HTTP/1.1" 200 18401
+INFO 2024-07-15 22:42:03,119 "GET /subject/list/ HTTP/1.1" 200 17389
+INFO 2024-07-15 22:42:26,724 "GET /subject/list/ HTTP/1.1" 200 17378
+INFO 2024-07-15 22:42:43,242 "GET /staff/ HTTP/1.1" 200 16898
+INFO 2024-07-15 22:42:46,998 "GET /term/list/ HTTP/1.1" 200 17908
+INFO 2024-07-15 22:42:50,044 "GET /staff/ HTTP/1.1" 200 16898
+INFO 2024-07-15 22:42:51,316 "GET /student/students/ HTTP/1.1" 200 17037
+INFO 2024-07-15 22:43:21,398 "GET /subject/list/ HTTP/1.1" 200 17378
+INFO 2024-07-15 22:44:37,339 "GET /subject/list/ HTTP/1.1" 200 17726
+INFO 2024-07-15 22:45:45,614 "GET /subject/list/ HTTP/1.1" 200 17700
+INFO 2024-07-15 22:46:04,144 "GET /subject/list/ HTTP/1.1" 200 17695
+INFO 2024-07-15 22:46:24,685 "GET /subject/list/ HTTP/1.1" 200 17721
+ERROR 2024-07-15 22:46:46,700 Internal Server Error: /subject/1/update/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 81, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 63, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(', '.join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: subjects/mgt_form.html
+ERROR 2024-07-15 22:46:46,704 "GET /subject/1/update/ HTTP/1.1" 500 85021
+INFO 2024-07-15 22:55:50,823 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:55:52,659 Watching for file changes with StatReloader
+INFO 2024-07-15 22:56:09,288 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:56:10,219 Watching for file changes with StatReloader
+INFO 2024-07-15 22:58:54,484 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 22:58:55,842 Watching for file changes with StatReloader
+INFO 2024-07-15 23:00:42,680 "GET /subject/list/ HTTP/1.1" 200 17721
+INFO 2024-07-15 23:00:46,484 "GET /subject/1/update/ HTTP/1.1" 200 17261
+INFO 2024-07-15 23:00:51,794 "POST /subject/1/update/ HTTP/1.1" 200 17408
+INFO 2024-07-15 23:00:58,303 "GET /subject/list/ HTTP/1.1" 200 17721
+INFO 2024-07-15 23:00:59,768 "GET /subject/1/update/ HTTP/1.1" 200 17261
+INFO 2024-07-15 23:01:28,310 "GET /subject/1/update/ HTTP/1.1" 200 17261
+INFO 2024-07-15 23:01:29,543 "GET /subject/list/ HTTP/1.1" 200 17721
+INFO 2024-07-15 23:01:30,816 "GET /subject/2/update/ HTTP/1.1" 200 17264
+INFO 2024-07-15 23:01:35,427 "GET /subject/list/ HTTP/1.1" 200 17721
+INFO 2024-07-15 23:01:36,619 "GET /subject/1/update/ HTTP/1.1" 200 17261
+INFO 2024-07-15 23:01:39,828 "POST /subject/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-15 23:01:39,889 "GET /subject/list/ HTTP/1.1" 200 17903
+INFO 2024-07-15 23:02:05,401 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 23:02:06,522 Watching for file changes with StatReloader
+INFO 2024-07-15 23:02:08,231 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 23:02:09,125 Watching for file changes with StatReloader
+INFO 2024-07-15 23:02:20,579 "GET /subject/2/delete/ HTTP/1.1" 200 16845
+INFO 2024-07-15 23:02:22,792 "GET /subject/list/ HTTP/1.1" 200 17722
+INFO 2024-07-15 23:02:23,675 "GET /subject/2/delete/ HTTP/1.1" 200 16845
+INFO 2024-07-15 23:02:25,226 "GET /subject/list/ HTTP/1.1" 200 17722
+INFO 2024-07-15 23:02:27,861 "GET /subject/2/delete/ HTTP/1.1" 200 16845
+INFO 2024-07-15 23:02:30,093 "POST /subject/2/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 23:02:30,152 "GET /subject/list/ HTTP/1.1" 200 17306
+INFO 2024-07-15 23:02:54,341 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 23:02:55,449 Watching for file changes with StatReloader
+INFO 2024-07-15 23:03:05,575 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 23:03:07,227 Watching for file changes with StatReloader
+INFO 2024-07-15 23:03:09,093 "GET /subject/list/ HTTP/1.1" 200 17122
+INFO 2024-07-15 23:03:09,924 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-15 23:03:09,926 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-15 23:03:09,926 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 23:03:09,927 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-15 23:03:09,939 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-15 23:03:09,986 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 23:03:10,034 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 23:03:10,047 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-15 23:03:10,068 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-15 23:03:10,095 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-15 23:03:10,095 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-15 23:03:10,097 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-15 23:03:10,098 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-15 23:03:10,136 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-15 23:03:10,195 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 23:03:10,203 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-15 23:03:10,210 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 23:03:10,223 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-15 23:03:10,548 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+WARNING 2024-07-15 23:03:11,085 Not Found: /favicon.ico
+WARNING 2024-07-15 23:03:11,086 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 23:03:11,500 "GET /subject/create/ HTTP/1.1" 200 17289
+INFO 2024-07-15 23:03:16,960 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 23:03:17,023 "GET /subject/list/ HTTP/1.1" 200 17898
+INFO 2024-07-15 23:03:20,040 "GET /subject/3/delete/ HTTP/1.1" 200 16843
+INFO 2024-07-15 23:03:21,111 "POST /subject/3/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 23:03:21,165 "GET /subject/list/ HTTP/1.1" 200 17122
+INFO 2024-07-15 23:04:01,851 C:\Github deaktop11\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-15 23:04:03,647 Watching for file changes with StatReloader
+INFO 2024-07-15 23:04:04,341 "GET /subject/1/delete/ HTTP/1.1" 200 16843
+INFO 2024-07-15 23:04:06,437 "POST /subject/1/delete/ HTTP/1.1" 302 0
+INFO 2024-07-15 23:04:06,476 "GET /subject/list/ HTTP/1.1" 200 16696

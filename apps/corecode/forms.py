@@ -36,13 +36,17 @@ class AcademicTermForm(ModelForm):
         fields = ["name", "current"]
 
 
-class SubjectForm(ModelForm):
-    prefix = "Subject"
+# class SubjectForm(ModelForm):
+#     prefix = "Subject"
 
+#     class Meta:
+#         model = Subject
+#         fields = ["name"]
+
+class SubjectForm(forms.ModelForm):
     class Meta:
         model = Subject
-        fields = ["name"]
-
+        fields = ['subjectcode', 'name', 'year']
 
 class StudentClassForm(ModelForm):
     prefix = "Class"

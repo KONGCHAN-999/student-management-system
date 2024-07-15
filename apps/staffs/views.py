@@ -1,51 +1,33 @@
 from django.contrib.messages.views import SuccessMessageMixin
 from django.forms import widgets
+from django.contrib.auth.mixins import LoginRequiredMixin
 from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
 from .models import Staff
 
-
-class StaffListView(ListView):
+class StaffListView(LoginRequiredMixin, ListView):
     model = Staff
+    template_name = 'staffs/staff_list.html'  # Customize as needed
 
-
-class StaffDetailView(DetailView):
+class StaffDetailView(LoginRequiredMixin, DetailView):
     model = Staff
-    template_name = "staffs/staff_detail.html"
+    template_name = 'staffs/staff_detail.html'  # Customize as needed
 
-
-class StaffCreateView(SuccessMessageMixin, CreateView):
+class StaffCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = Staff
-    fields = "__all__"
-    success_message = "New staff successfully added"
+    template_name = 'staffs/staff_form.html'  # Customize as needed
+    success_message = "ບັນທືກຂໍ້ມູນພະນັກງານສາສຳເລັດ"
+    fields = '__all__'
 
-    def get_form(self):
-        """add date picker in forms"""
-        form = super(StaffCreateView, self).get_form()
-        form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["village"].widget = widgets.Textarea(attrs={"rows": 1})
-        form.fields["district"].widget = widgets.Textarea(attrs={"rows": 1})
-        return form
-
-
-class StaffUpdateView(SuccessMessageMixin, UpdateView):
+class StaffUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Staff
-    fields = "__all__"
-    success_message = "Record successfully updated."
+    template_name = 'staffs/staff_form.html'  # Customize as needed
+    success_message = "ອັບເດດຂໍ້ມູນພະນັກງານສຳເລັດ"
+    fields = '__all__'
 
-    def get_form(self):
-        """add date picker in forms"""
-        form = super(StaffUpdateView, self).get_form()
-        form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
-        form.fields["village"].widget = widgets.Textarea(attrs={"rows": 1})
-        form.fields["district"].widget = widgets.Textarea(attrs={"rows": 1})
-        return form
-
-
-class StaffDeleteView(DeleteView):
+class StaffDeleteView(LoginRequiredMixin, SuccessMessageMixin, DeleteView):
     model = Staff
-    success_url = reverse_lazy("staff-list")
+    template_name = 'staffs/staff_confirm_delete.html'  # Customize as needed
+    success_url = reverse_lazy('staff-list')

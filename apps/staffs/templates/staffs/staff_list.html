@@ -1,16 +1,16 @@
-{% extends 'base.html' %}
-
-{% block title %}ຂໍ້ມູນພະນັກງານ{% endblock title %}
-
+{% extends 'base.html' %} {% block title %}ຂໍ້ມູນພະນັກງານ{% endblock title %} 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'staff-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ພະນັກງານ</a>
-{% endblock breadcrumb %}
+<a class="btn btn-primary" href="{% url 'staff-create' %}">
+  <i class="fas fa-plus"></i> ເພີ່ມ ພະນັກງານ
+</a>
+{% endblock breadcrumb %} 
 
 {% block content %}
 <table id="stafftable" class="table table-bordered table-hover">
   <thead class="thead-light">
     <tr>
       <th>ລຳດັບ</th>
+      <th>ລະຫັດພະນັກງານ</th>
       <th>ຊື່ ແລະ ນາມສະກຸນ</th>
       <th>ເພດ</th>
       <th>ອາຍຸ</th>
@@ -19,39 +19,36 @@
       <th>ເມືອງ</th>
       <th>ແຂວງ</th>
       <th>ຊົນເຜົ່າ</th>
-      <th>ອິເມວ</th>
+      <th>ອີເມວ</th>
       <th>ວັນເດືອນປີເກີດ</th>
-      <th>ສະຖານະ</th>
     </tr>
   </thead>
   <tbody>
     {% for staff in object_list %}
-    <tr class='clickable-row' data-href="{% url 'staff-detail' staff.id %}">
+    <tr class="clickable-row" data-href="{% url 'staff-detail' staff.id %}">
       <td>{{ forloop.counter }}</td>
+      <td>{{ staff.staffcode }}</td>
       <td>{{ staff.last_name }} {{ staff.first_name }}</td>
       <td>{{ staff.get_gender_display }}</td>
       <td>{{ staff.age }}</td>
-      <td>{{ staff.mobile_number }}</td>
+      <td>{{ staff.tel }}</td>
       <td>{{ staff.village }}</td>
       <td>{{ staff.district }}</td>
-      <td>{{ staff.province }}</td>
+      <td>{{ staff.country }}</td>
       <td>{{ staff.ethnic }}</td>
       <td>{{ staff.email }}</td>
       <td>{{ staff.date_of_birth }}</td>
-      <td>{{ staff.get_current_status_display }}</td>
     </tr>
     {% endfor %}
   </tbody>
 </table>
-{% endblock content %}
-
-{% block morejs %}
+{% endblock content %} {% block morejs %}
 <script>
-  $('#stafftable').DataTable({
-    select: false
+  $("#stafftable").DataTable({
+    select: false,
   });
-  $('.clickable-row').on('click', function () {
-    window.location = $(this).data('href');
+  $(".clickable-row").on("click", function () {
+    window.location = $(this).data("href");
   });
 </script>
 {% endblock morejs %}

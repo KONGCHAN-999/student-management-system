@@ -49,8 +49,10 @@ urlpatterns = [
     path("class/create/", ClassCreateView.as_view(), name="class-create"),
     path("class/<int:pk>/update/", ClassUpdateView.as_view(), name="class-update"),
     path("class/<int:pk>/delete/", ClassDeleteView.as_view(), name="class-delete"),
+
+
     path("subject/list/", SubjectListView.as_view(), name="subjects"),
-    path("subject/create/", SubjectCreateView.as_view(), name="subject-create"),
+    path("subject/create/", views.SubjectCreateView.as_view(), name="subject-create"),
     path(
         "subject/<int:pk>/update/",
         SubjectUpdateView.as_view(),

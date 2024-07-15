@@ -43,11 +43,11 @@
     </div>
     <div class="form-group">
       <label for="id_date_of_birth">ວັນເດືອນປີເກີດ</label>
-      <input type="date" class="form-control" id="id_date_of_birth" name="date_of_birth" value="{{ form.date_of_birth.value|default_if_none:'' }}" required>
+      <input type="date" class="form-control" id="id_date_of_birth" name="date_of_birth" required>
     </div>
     <div class="form-group">
-      <label for="id_age">ອາຍຸ:</label>
-      <input type="text" class="form-control" id="id_age" name="age" value="{{ form.age.value|default_if_none:'' }}">
+        <label for="id_age">ອາຍຸ:</label>
+        <input type="text" class="form-control" id="id_age" name="age" readonly>
     </div>
     <div class="form-group">
       <label for="id_tel">ເບີໂທ:</label>
@@ -76,4 +76,28 @@
     <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
   </form>
 </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Set the max attribute to today's date
+    var today = new Date().toISOString().split('T')[0];
+    document.getElementById('id_date_of_birth').setAttribute('max', today);
+
+    document.getElementById('id_date_of_birth').addEventListener('change', function() {
+        var dob = new Date(this.value);
+        var age = calculateAge(dob);
+        document.getElementById('id_age').value = age;
+    });
+
+    function calculateAge(dob) {
+        var diff_ms = Date.now() - dob.getTime();
+        var age_dt = new Date(diff_ms);
+
+        return Math.abs(age_dt.getUTCFullYear() - 1970);
+    }
+});
+
+
+</script>
+
 {% endblock content %}

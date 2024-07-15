@@ -205,35 +205,32 @@ class ClassDeleteView(LoginRequiredMixin, DeleteView):
 
 class SubjectListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
     model = Subject
-    template_name = "corecode/subject_list.html"
+    template_name = "subjects/subject_list.html"
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context["form"] = SubjectForm()
         return context
 
-
 class SubjectCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = Subject
-    form_class = SubjectForm
-    template_name = "corecode/mgt_form.html"
+    template_name = "subjects/subject_form.html"
     success_url = reverse_lazy("subjects")
-    success_message = "New subject successfully added"
-
+    success_message = "ເພີ່ມຂໍ້ມູນວິຊາສຳເລັດ"
+    fields = '__all__'
 
 class SubjectUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Subject
-    fields = ["name"]
-    success_url = reverse_lazy("subjects")
-    success_message = "Subject successfully updated."
-    template_name = "corecode/mgt_form.html"
-
+    template_name = 'subjects/subjects_update_form.html'  # Customize as needed
+    success_message = "ອັບເດດຂໍ້ມູນວິຊາສຳເລັດ"
+    success_url = reverse_lazy('subjects')
+    fields = '__all__'
 
 class SubjectDeleteView(LoginRequiredMixin, DeleteView):
     model = Subject
     success_url = reverse_lazy("subjects")
-    template_name = "corecode/core_confirm_delete.html"
-    success_message = "The subject {} has been deleted with all its attached content"
+    template_name = "subjects/subject_delete.html"
+    success_message = "ລົບຂໍ້ມູນວິຊາສຳເລັດ"
 
     def delete(self, request, *args, **kwargs):
         obj = self.get_object()

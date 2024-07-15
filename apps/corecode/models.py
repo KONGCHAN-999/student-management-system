@@ -39,11 +39,43 @@ class AcademicTerm(models.Model):
     def __str__(self):
         return self.name
 
+class Year(models.Model):
+    name = models.CharField(max_length=125, unique=True)
+
+    class Meta:
+        verbose_name = "Year"
+        ordering = ["name"]
+
+    def __str__(self):
+        return self.name
+
+# class Subject(models.Model):
+#     """Subject"""
+
+#     name = models.CharField(max_length=200, unique=True)
+
+#     class Meta:
+#         ordering = ["name"]
+
+#     def __str__(self):
+#         return self.name
 
 class Subject(models.Model):
     """Subject"""
 
+    subjectcode = models.CharField(
+        max_length=200,
+        unique=True,
+        verbose_name="Subject Code",
+    )
+
     name = models.CharField(max_length=200, unique=True)
+
+    year = models.ForeignKey(
+        Year,
+        on_delete=models.CASCADE,
+        verbose_name="Year",
+    )
 
     class Meta:
         ordering = ["name"]
@@ -64,15 +96,7 @@ class StudentClass(models.Model):
         return self.name
 
 
-class Year(models.Model):
-    name = models.CharField(max_length=125, unique=True)
 
-    class Meta:
-        verbose_name = "Year"
-        ordering = ["name"]
-
-    def __str__(self):
-        return self.name
     
     
 class CostSchool(models.Model):

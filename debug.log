@@ -13520,3 +13520,433 @@ INFO 2024-07-14 19:27:51,896 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 30
 INFO 2024-07-14 19:28:00,183 "GET /staff/list/ HTTP/1.1" 200 16871
 INFO 2024-07-14 19:28:02,726 "GET /staff/create/ HTTP/1.1" 200 20453
 INFO 2024-07-14 19:28:14,187 "GET /student/students/ HTTP/1.1" 200 19320
+INFO 2024-07-15 10:11:56,384 Watching for file changes with StatReloader
+INFO 2024-07-15 10:37:20,728 Watching for file changes with StatReloader
+INFO 2024-07-15 10:37:23,452 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 10:37:23,622 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 10:37:23,657 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,667 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,690 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,698 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,704 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,710 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,715 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,724 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,724 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,735 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,737 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:23,752 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:37:24,076 "GET /static/css/login.css HTTP/1.1" 200 556
+INFO 2024-07-15 10:37:24,087 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-15 10:37:24,155 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-15 10:37:24,490 Not Found: /favicon.ico
+WARNING 2024-07-15 10:37:24,490 "GET /favicon.ico HTTP/1.1" 404 8033
+ERROR 2024-07-15 10:37:37,490 Internal Server Error: /accounts/login/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+MySQLdb.OperationalError: (2013, 'Lost connection to server during query')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\decorators.py", line 43, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\decorators\debug.py", line 89, in sensitive_post_parameters_wrapper
+    return view(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\decorators.py", line 43, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\decorators.py", line 130, in _wrapped_view
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\decorators.py", line 43, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\decorators\cache.py", line 44, in _wrapped_view_func
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\views.py", line 63, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 141, in post
+    if form.is_valid():
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\forms\forms.py", line 175, in is_valid
+    return self.is_bound and not self.errors
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\forms\forms.py", line 170, in errors
+    self.full_clean()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\forms\forms.py", line 373, in full_clean
+    self._clean_form()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\forms\forms.py", line 400, in _clean_form
+    cleaned_data = self.clean()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\forms.py", line 202, in clean
+    self.user_cache = authenticate(self.request, username=username, password=password)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\decorators\debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\__init__.py", line 76, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\backends.py", line 48, in authenticate
+    if user.check_password(password) and self.user_can_authenticate(user):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\base_user.py", line 112, in check_password
+    return check_password(raw_password, self.password, setter)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\hashers.py", line 61, in check_password
+    setter(password)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\base_user.py", line 111, in setter
+    self.save(update_fields=["password"])
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\base_user.py", line 67, in save
+    super().save(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\base.py", line 739, in save
+    self.save_base(using=using, force_insert=force_insert,
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\base.py", line 776, in save_base
+    updated = self._save_table(
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\base.py", line 858, in _save_table
+    updated = self._do_update(base_qs, using, pk_val, values, update_fields,
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\base.py", line 912, in _do_update
+    return filtered._update(values) > 0
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 802, in _update
+    return query.get_compiler(self.db).execute_sql(CURSOR)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1559, in execute_sql
+    cursor = super().execute_sql(result_type)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+django.db.utils.OperationalError: (2013, 'Lost connection to server during query')
+ERROR 2024-07-15 10:37:37,501 "POST /accounts/login/ HTTP/1.1" 500 268513
+ERROR 2024-07-15 10:38:15,570 Internal Server Error: /accounts/login/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\__init__.py", line 123, in Connect
+    return Connection(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+MySQLdb.OperationalError: (2002, "Can't connect to server on 'localhost' (10061)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Github deaktop11\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 674, in first
+    for obj in (self if self.ordered else self.order_by('pk'))[:1]:
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 280, in __iter__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1173, in execute_sql
+    cursor = self.connection.cursor()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 259, in cursor
+    return self._cursor()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 235, in _cursor
+    self.ensure_connection()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\__init__.py", line 123, in Connect
+    return Connection(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+django.db.utils.OperationalError: (2002, "Can't connect to server on 'localhost' (10061)")
+INFO 2024-07-15 10:38:15,574 - Broken pipe from ('127.0.0.1', 53019)
+
+ERROR 2024-07-15 10:38:29,667 Internal Server Error: /accounts/login/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\__init__.py", line 123, in Connect
+    return Connection(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+MySQLdb.OperationalError: (2002, "Can't connect to server on 'localhost' (10061)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Github deaktop11\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 674, in first
+    for obj in (self if self.ordered else self.order_by('pk'))[:1]:
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 280, in __iter__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1173, in execute_sql
+    cursor = self.connection.cursor()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 259, in cursor
+    return self._cursor()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 235, in _cursor
+    self.ensure_connection()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 219, in ensure_connection
+    self.connect()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\base\base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\utils\asyncio.py", line 33, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\__init__.py", line 123, in Connect
+    return Connection(*args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+django.db.utils.OperationalError: (2002, "Can't connect to server on 'localhost' (10061)")
+ERROR 2024-07-15 10:38:29,668 "POST /accounts/login/ HTTP/1.1" 500 215293
+ERROR 2024-07-15 10:39:42,581 Internal Server Error: /accounts/login/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+MySQLdb.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Github deaktop11\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 674, in first
+    for obj in (self if self.ordered else self.order_by('pk'))[:1]:
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 280, in __iter__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+django.db.utils.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+ERROR 2024-07-15 10:39:42,585 "POST /accounts/login/ HTTP/1.1" 500 154611
+ERROR 2024-07-15 10:39:47,148 Internal Server Error: /accounts/login/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+MySQLdb.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Github deaktop11\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 674, in first
+    for obj in (self if self.ordered else self.order_by('pk'))[:1]:
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 280, in __iter__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+django.db.utils.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+ERROR 2024-07-15 10:39:47,149 "GET /accounts/login/?next=/ HTTP/1.1" 500 153697
+ERROR 2024-07-15 10:39:56,268 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+MySQLdb.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Github deaktop11\student-management-system\apps\corecode\middleware.py", line 9, in __call__
+    current_session = AcademicSession.objects.filter(current=True).first()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 674, in first
+    for obj in (self if self.ordered else self.order_by('pk'))[:1]:
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 280, in __iter__
+    self._fetch_all()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\db\backends\mysql\base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 206, in execute
+    res = self._query(query)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\cursors.py", line 319, in _query
+    db.query(q)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\MySQLdb\connections.py", line 254, in query
+    _mysql.connection.query(self, query)
+django.db.utils.OperationalError: (1932, "Table 'db_school_management02.corecode_academicsession' doesn't exist in engine")
+ERROR 2024-07-15 10:39:56,271 "GET / HTTP/1.1" 500 153242
+INFO 2024-07-15 10:43:31,204 Watching for file changes with StatReloader
+INFO 2024-07-15 10:44:11,484 Watching for file changes with StatReloader
+INFO 2024-07-15 10:44:29,291 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 10:44:29,321 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 10:44:29,378 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-15 10:44:29,615 Not Found: /favicon.ico
+WARNING 2024-07-15 10:44:29,616 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 10:45:24,171 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 10:45:24,394 "GET / HTTP/1.1" 200 17225
+INFO 2024-07-15 10:45:24,430 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 10:45:24,432 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+INFO 2024-07-15 10:45:24,990 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-15 10:45:24,991 "GET /static/assets/styles.css HTTP/1.1" 200 3737
+INFO 2024-07-15 10:45:25,034 "GET /static/assets/data.js HTTP/1.1" 200 3360
+INFO 2024-07-15 10:45:25,050 "GET /static/assets/scripts.js HTTP/1.1" 200 11561
+INFO 2024-07-15 10:45:25,058 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-15 10:46:43,290 "GET / HTTP/1.1" 200 17234
+INFO 2024-07-15 10:46:57,304 "GET / HTTP/1.1" 200 17234
+INFO 2024-07-15 10:47:24,258 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-15 10:47:43,152 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-15 10:48:00,209 "GET /student/students/ HTTP/1.1" 200 17042
+INFO 2024-07-15 10:48:00,250 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0

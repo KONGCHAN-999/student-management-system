@@ -11,5 +11,8 @@ urlpatterns = [
     path('students/download-template/', views.DownloadCSVView.as_view(), name='student-download-template'),
     #Teacher link
     path('teachers/', views.TeacherListView.as_view(), name='teacher-list'),
-    
+    path('teachers/<int:pk>/', views.TeacherDetailView.as_view(), name='teacher-detail'),
+    path('teachers/create/', views.TeacherCreateView.as_view(), name='teacher-create'),
+    path('teachers/<int:pk>/update/', views.TeacherUpdateView.as_view(), name='teacher-update'),
+    path('teachers/<int:pk>/delete/', views.TeacherDeleteView.as_view(), name='teacher-delete'),
 ]

@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content-header %}
+<div class="card-header">
+    <div style="display: flex; justify-content: space-between;">
+        <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px;"
+            href="{% url 'teacher-list' %}">
+            <i class='bx bx-chevron-left'></i>
+            ຍ້ອນກັບ
+        </a>
+        <div style="font-size: 20px;">ລາຍລະອຽດຂໍ້ມູນອາຈານ</div>
+        <div></div>
+    </div>
+    <div class="card-tools">
+        <a href="{% url 'teacher-update' object.id %}" class="btn btn-tool"
+            style="color: #FFF; font-size: 17px; background-color: rgb(1, 153, 255); padding: 3px 10px; border-radius: 7px">
+            <i class="fas fa-edit"></i>
+            ແກ້ໄຂ
+        </a>
+        <a href="{% url 'teacher-delete' object.id %}" class="btn btn-tool"
+            style="color: #FFF; font-size: 18px; background-color: red; padding: 3px 10px; border-radius: 7px">
+            <i class='bx bx-trash '></i>
+            ລົບ
+        </a>
+    </div>
+</div>
+{% endblock content-header %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-sm-4">
+        <div class="row mb-2">
+            {% if object.profileimage %}
+            <img src="{{ object.profileimage.url }}" class="float-left rounded-circle mr-3"
+                style="width: 120px; height: 120px;">
+            {% else %}
+            <img src="{% static 'dist/img/userImage.png' %}" class="float-left rounded-circle mr-3"
+                style="width: 120px; height: 120px;">
+            {% endif %}
+            <div class="float-right">
+                <h5>ຊື່: {{ object.teachername }}</h5>
+                <h5>ນາມສະກຸນ: {{ object.teachersurname }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-8">
+        <div>
+            <div class="form-group border-bottom row">
+                <label class="col">ລະຫັດອາຈານ</label>
+                <div class="col">{{ object.teachercode }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ອາຍຸ</label>
+                <div class="col">{{ object.age }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ເພດ</label>
+                <div class="col">{{ object.get_gender_display }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ເບີໂທ</label>
+                <div class="col">{{ object.tel }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ອີເມວ</label>
+                <div class="col">{{ object.email }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ວັນເດືອນປີເກີດ</label>
+                <div class="col">{{ object.date_of_birth }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ບ້ານ</label>
+                <div class="col">{{ object.village }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ເມືອງ</label>
+                <div class="col">{{ object.district }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ແຂວງ</label>
+                <div class="col">{{ object.country }}</div>
+            </div>
+            <div class="form-group border-bottom row">
+                <label class="col">ຊົນເຜົ່າ</label>
+                <div class="col">{{ object.ethnic }}</div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}

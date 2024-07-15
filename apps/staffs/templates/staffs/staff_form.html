@@ -1,30 +1,91 @@
 {% extends 'base.html' %}
-
+{% load widget_tweaks %}
 
 {% block title %}
-
-  {% if object %}
-    ອັບເດດຂໍ້ມູນພະນັກງານ {{ object }}
-  {% else %}
-    ເພີ່ມພະນັກງານໃໝ່
-  {% endif %}
-
+<div style="display: flex; justify-content: space-between;">
+  <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+    href="{% url 'staff-list' %}">
+    <i class='bx bx-chevron-left'></i>
+    ຍ້ອນກັບ</a>
+  <div>ເພີ່ມຂໍ້ມູນພະນັກງານ</div>
+  <div></div>
+</div>
 {% endblock title %}
 
-
 {% block content %}
-
-<form action="" method="POST">
-  {% csrf_token %}
-
-  {% include 'corecode/form_snippet.html' %}
-
-  {% if object %}
-    <input type="submit" class="btn btn-primary" value="ອັບເດດ">
-  {% else %}
-    <input type="submit" class="btn btn-primary" value="ເພີ່ມພະນັກງານໃໝ່">
-  {% endif %}
-</form>
-
-
+<div class="container mt-4">
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <div class="form-group">
+      <label for="id_staffcode">ລະຫັດພະນັກງານ:</label>
+      <input type="text" class="form-control {% if form.staffcode.errors %}is-invalid{% endif %}" id="id_staffcode"
+        name="staffcode" value="{{ form.staffcode.value|default_if_none:'' }}" required>
+      {% for error in form.staffcode.errors %}
+      <div class="invalid-feedback">{{ error }}</div>
+      {% endfor %}
+    </div>
+    <div class="form-group">
+      <label for="id_first_name">ຊື່:</label>
+      <input type="text" class="form-control" id="id_first_name" name="first_name"
+        value="{{ form.first_name.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_last_name">ນາມສະກຸນ:</label>
+      <input type="text" class="form-control" id="id_last_name" name="last_name"
+        value="{{ form.last_name.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_gender">ເພດ:</label>
+      <select class="form-control" id="id_gender" name="gender">
+        <option value="male" {% if form.gender.value=="male" %}selected{% endif %}>ຊາຍ</option>
+        <option value="female" {% if form.gender.value=="female" %}selected{% endif %}>ຍີງ</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="id_date_of_birth">ວັນເດືອນປີເກີດ:</label>
+      <input type="date" class="form-control" id="id_date_of_birth" name="date_of_birth"
+        value="{{ form.date_of_birth.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_age">ອາຍຸ:</label>
+      <input type="number" class="form-control" id="id_age" name="age" value="{{ form.age.value|default_if_none:'' }}"
+        required>
+    </div>
+    <div class="form-group">
+      <label for="id_tel">ເບີໂທ:</label>
+      <input type="text" class="form-control" id="id_tel" name="tel" value="{{ form.tel.value|default_if_none:'' }}"
+        required>
+    </div>
+    <div class="form-group">
+      <label for="id_email">ອີເມວ:</label>
+      <input type="email" class="form-control" id="id_email" name="email"
+        value="{{ form.email.value|default_if_none:'' }}">
+    </div>
+    <div class="form-group">
+      <label for="id_profileimage">ຮູບພະນັກງານ:</label>
+      <input type="file" class="form-control-file" id="id_profileimage" name="profileimage">
+    </div>
+    <div class="form-group">
+      <label for="id_village">ບ້ານ:</label>
+      <input type="text" class="form-control" id="id_village" name="village"
+        value="{{ form.village.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_district">ເມືອງ:</label>
+      <input type="text" class="form-control" id="id_district" name="district"
+        value="{{ form.district.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_country">ແຂວງ:</label>
+      <input type="text" class="form-control" id="id_country" name="country"
+        value="{{ form.country.value|default_if_none:'' }}" required>
+    </div>
+    <div class="form-group">
+      <label for="id_ethnic">ຊົນເຜົ່າ:</label>
+      <input type="text" class="form-control" id="id_ethnic" name="ethnic"
+        value="{{ form.ethnic.value|default_if_none:'' }}" required>
+    </div>
+    <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
+  </form>
+</div>
 {% endblock content %}

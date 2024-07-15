@@ -9,7 +9,7 @@ from django.views.generic import DetailView, ListView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
 
-from .models import Student, Teacher, StudentBulkUpload
+from .models import Student, Teachers, StudentBulkUpload
 
 
 class StudentListView(LoginRequiredMixin, ListView):
@@ -114,6 +114,27 @@ class DownloadCSVView(LoginRequiredMixin, View):
         return response
 
 #Teachers
-class TeacherListView(LoginRequiredMixin, ListView):
-    model = Teacher
-    template_name = "teachers/teacher_list.html"
+class TeacherListView(ListView):
+    model = Teachers
+    template_name = 'teachers/teacher_list.html'
+
+class TeacherDetailView(DetailView):
+    model = Teachers
+    template_name = 'teachers/teacher_detail.html'
+
+class TeacherCreateView(SuccessMessageMixin, CreateView):
+    model = Teachers
+    fields = '__all__'
+    template_name = 'teachers/teacher_form.html'
+    success_message = "ບັນທຶກຂໍ້ມູນອາຈານສຳເລັດ."
+
+class TeacherUpdateView(SuccessMessageMixin, UpdateView):
+    model = Teachers
+    fields = '__all__'
+    template_name = 'teachers/teacher_form.html'
+    success_message = "ອັບເດດຂໍ້ມູນອາຈານສຳເລັດ."
+
+class TeacherDeleteView(DeleteView):
+    model = Teachers
+    template_name = 'teachers/teacher_confirm_delete.html'
+    success_url = reverse_lazy('teacher-list')

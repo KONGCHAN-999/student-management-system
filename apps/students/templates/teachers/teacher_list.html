@@ -1,45 +1,46 @@
 {% extends 'base.html' %}
 
-{% block title %}Teacher information{% endblock title %}
+{% block title %}ຂໍ້ມູນອາຈານ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> Add student</a>
-<a class="btn btn-primary" href="{% url 'student-upload' %}"><i class="fas fa-upload"></i> Upload student</a>
+<a class="btn btn-primary" href="{% url 'teacher-create' %}"><i class="fas fa-plus"></i> ເພີ່ມອາຈານ</a>
 {% endblock breadcrumb %}
 
 {% block content %}
 <div class="table-responsive">
-  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+  <table id="teachertable" class="table table-bordered table-hover" data-page-length='100'>
     <thead class="thead-light">
       <tr>
-        <th>S/N</th>
-        <th>Fullname</th>
-        <th>Gender</th>
-        <th>Age</th>
-        <th>Phone number</th>
-        <th>Village</th>
-        <th>District</th>
-        <th>Province</th>
-        <th>Ethnic</th>
-        <th>Email</th>
-        <th>Birthday</th>
+        <th>ລຳດັບ</th>
+        <th>ລະຫັດອາຈານ</th>
+        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+        <th>ເພດ</th>
+        <th>ອາຍຸ</th>
+        <th>ເບີໂທ</th>
+        <th>ອີເມວ</th>
+        <th>ວັນເດືອນປີເກີດ</th>
+        <th>ບ້ານ</th>
+        <th>ເມືອງ</th>
+        <th>ແຂວງ</th>
+        <th>ຊົນເຜົ່າ</th>
       </tr>
     </thead>
     <tbody>
 
-      {% for student in object_list %}
-      <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
+      {% for teacher in object_list %}
+      <tr class='clickable-row' data-href="{% url 'teacher-detail' teacher.id %}">
         <td>{{ forloop.counter }}</td>
-        <td>{{ student.studentsurname }} {{ student.studentname }}</td>
-        <td>{{ student.get_gender_display }}</td>
-        <td>{{ student.age }}</td>
-        <td>{{ student.tel }}</td>
-        <td>{{ student.village }}</td>
-        <td>{{ student.district }}</td>
-        <td>{{ student.country }}</td>
-        <td>{{ student.ethnic }}</td>
-        <td>{{ student.email }}</td>
-        <td>{{ student.date_of_birth }}</td>
+        <td>{{ teacher.teachercode }}</td>
+        <td>{{ teacher.teachername }} {{ teacher.teachersurname }} </td>
+        <td>{{ teacher.get_gender_display }}</td>
+        <td>{{ teacher.age }}</td>
+        <td>{{ teacher.tel }}</td>
+        <td>{{ teacher.email }}</td>
+        <td>{{ teacher.date_of_birth }}</td>
+        <td>{{ teacher.village }}</td>
+        <td>{{ teacher.district }}</td>
+        <td>{{ teacher.country }}</td>
+        <td>{{ teacher.ethnic }}</td>
       </tr>
       {% endfor %}
 
@@ -50,7 +51,7 @@
 
 {% block morejs %}
 <script>
-  $('#studenttable').DataTable({
+  $('#teachertable').DataTable({
   });
 </script>
 {% endblock morejs %}

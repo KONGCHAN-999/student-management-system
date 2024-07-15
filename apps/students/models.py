@@ -24,10 +24,10 @@ class Student(models.Model):
     country = models.CharField(max_length=200)
 
     class Meta:
-        ordering = ["studentsurname", "studentname"]
+        ordering = ["studentname", "studentsurname"]
 
     def __str__(self):
-        return f"{self.studentsurname} {self.studentname} )"
+        return f"{self.studentname} {self.studentsurname} )"
 
     def get_absolute_url(self):
         return reverse("student-detail", kwargs={"pk": self.pk})
@@ -61,3 +61,31 @@ class Teacher(models.Model):
 
     def get_absolute_url(self):
         return reverse('teacher-detail', kwargs={'pk': self.pk})
+    
+
+class Teachers(models.Model):
+   
+    GENDER_CHOICES = [("male", "ຊາຍ"), ("female", "ຍິງ")]
+    
+    teachercode = models.CharField(max_length=200, unique=True)
+    gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
+    teachername = models.CharField(max_length=200)
+    teachersurname = models.CharField(max_length=200)
+    profileimage = models.ImageField(blank=True, upload_to="students/profile/")
+    date_of_birth = models.DateField(default=timezone.now)
+    age = models.CharField(max_length=50, blank=True)
+    tel = models.CharField(max_length=100)
+    email = models.CharField(max_length=50)
+    ethnic = models.CharField(max_length=50)
+    village = models.CharField(max_length=200)
+    district = models.CharField(max_length=200)
+    country = models.CharField(max_length=200)
+
+    class Meta:
+        ordering = ["teachername", "teachersurname"]
+
+    def __str__(self):
+        return f"{self.teachername} {self.teachersurname} )"
+
+    def get_absolute_url(self):
+        return reverse("teacher-detail", kwargs={"pk": self.pk})

@@ -1,23 +1,26 @@
 {% extends 'base.html' %}
 
-
-{% block title %}
-{% endblock title %}
-
+{% block content-header %}
+<div class="card-header">
+  <div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px;"
+      href="{% url 'staff-detail' object.id %}">
+      <i class='bx bx-chevron-left'></i>
+      ຍ້ອນກັບ
+    </a>
+    <div style="font-size: 20px;">ລົບຂໍ້ມູນພະນັກງານ</div>
+    <div></div>
+  </div>
+</div>
+{% endblock content-header %}
 
 {% block content %}
-
-<form action="" method="POST">
-  {% csrf_token %}
-
-  <div class="alert">
-    <p>Are you sure you want to delete "{{ object }}"?</p>
-    <p>All contents attached to this staff will be deleted</p>
-  </div>
-
-  <input type="submit" class="btn btn-primary" value="Confirm">
-
-</form>
-
-
+<div class="container mt-4">
+  <form method="post">
+    {% csrf_token %}
+    <p>ທ່ານແນ່ໃຈວ່າຈະລົບຂໍ້ມູນ "{{ object }}"?</p>
+    <button type="submit" class="btn btn-danger">ລົບ</button>
+    <a href="{% url 'staff-detail' object.id %}" class="btn btn-secondary">ຍົກເລີກ</a>
+  </form>
+</div>
 {% endblock content %}

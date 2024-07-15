@@ -14604,3 +14604,364 @@ ERROR 2024-07-15 13:00:17,112 "GET /staff/create/ HTTP/1.1" 500 92849
 INFO 2024-07-15 13:03:43,514 "GET /staff/list/ HTTP/1.1" 200 16877
 INFO 2024-07-15 13:03:57,852 C:\Users\K\Documents\GitHub\student-management-system\apps\staffs\views.py changed, reloading.
 INFO 2024-07-15 13:03:58,728 Watching for file changes with StatReloader
+INFO 2024-07-15 13:08:35,044 Watching for file changes with StatReloader
+INFO 2024-07-15 13:08:56,562 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 13:08:56,624 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 13:08:56,726 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 13:09:01,840 "POST /accounts/login/ HTTP/1.1" 200 3313
+INFO 2024-07-15 13:09:14,044 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 13:09:14,072 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-15 13:09:14,096 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 13:09:14,099 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 13:09:14,106 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 13:09:14,106 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 13:09:19,940 "GET /student/students/ HTTP/1.1" 200 17042
+INFO 2024-07-15 13:09:22,774 "GET /student/teachers/ HTTP/1.1" 200 16874
+INFO 2024-07-15 13:09:24,468 "GET /student/teachers/create/ HTTP/1.1" 200 19821
+INFO 2024-07-15 13:09:29,617 "GET /student/students/ HTTP/1.1" 200 17042
+INFO 2024-07-15 13:09:31,780 "GET /student/students/create/ HTTP/1.1" 200 19375
+INFO 2024-07-15 13:10:49,658 "POST /student/students/create/ HTTP/1.1" 302 0
+ERROR 2024-07-15 13:10:49,924 Internal Server Error: /student/students/1/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\detail.py", line 107, in get
+    context = self.get_context_data(object=self.object)
+  File "C:\Github deaktop11\student-management-system\apps\students\views.py", line 26, in get_context_data
+    context["payments"] = Invoice.objects.filter(student=self.object)
+NameError: name 'Invoice' is not defined
+ERROR 2024-07-15 13:10:49,926 "GET /student/students/1/ HTTP/1.1" 500 88067
+ERROR 2024-07-15 13:10:57,864 Internal Server Error: /student/students/1/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\detail.py", line 107, in get
+    context = self.get_context_data(object=self.object)
+  File "C:\Github deaktop11\student-management-system\apps\students\views.py", line 26, in get_context_data
+    context["payments"] = Invoice.objects.filter(student=self.object)
+NameError: name 'Invoice' is not defined
+ERROR 2024-07-15 13:10:57,864 "GET /student/students/1/ HTTP/1.1" 500 88067
+INFO 2024-07-15 13:10:59,393 "GET /student/students/create/ HTTP/1.1" 200 19568
+INFO 2024-07-15 13:11:05,964 "GET /student/students/ HTTP/1.1" 200 17448
+INFO 2024-07-15 13:11:10,643 "GET /student/students/create/ HTTP/1.1" 200 19375
+INFO 2024-07-15 13:11:43,212 "POST /student/students/create/ HTTP/1.1" 302 0
+ERROR 2024-07-15 13:11:43,265 Internal Server Error: /student/students/2/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\mixins.py", line 71, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\detail.py", line 107, in get
+    context = self.get_context_data(object=self.object)
+  File "C:\Github deaktop11\student-management-system\apps\students\views.py", line 26, in get_context_data
+    context["payments"] = Invoice.objects.filter(student=self.object)
+NameError: name 'Invoice' is not defined
+ERROR 2024-07-15 13:11:43,267 "GET /student/students/2/ HTTP/1.1" 500 87989
+INFO 2024-07-15 13:14:34,702 C:\Github deaktop11\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-15 13:14:36,409 Watching for file changes with StatReloader
+INFO 2024-07-15 13:14:53,716 C:\Github deaktop11\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-15 13:14:55,062 Watching for file changes with StatReloader
+INFO 2024-07-15 13:14:56,960 "GET /student/students/2/ HTTP/1.1" 200 20113
+INFO 2024-07-15 13:14:57,328 "GET /static/dist/img/userImage.png HTTP/1.1" 200 19456
+INFO 2024-07-15 13:15:00,201 "GET /student/students/ HTTP/1.1" 200 17829
+INFO 2024-07-15 13:15:06,150 "GET /student/teachers/ HTTP/1.1" 200 16874
+INFO 2024-07-15 13:15:08,292 "GET /staff/list/ HTTP/1.1" 200 16877
+INFO 2024-07-15 13:15:13,613 "GET /staff/list/ HTTP/1.1" 200 16877
+ERROR 2024-07-15 13:15:15,105 Internal Server Error: /staff/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 168, in get
+    return super().get(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 133, in get
+    return self.render_to_response(self.get_context_data())
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 66, in get_context_data
+    kwargs['form'] = self.get_form()
+  File "C:\Github deaktop11\student-management-system\apps\staffs\views.py", line 28, in get_form
+    form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
+KeyError: 'date_of_admission'
+ERROR 2024-07-15 13:15:15,107 "GET /staff/create/ HTTP/1.1" 500 91336
+INFO 2024-07-15 13:15:20,106 "GET /student/teachers/ HTTP/1.1" 200 16874
+INFO 2024-07-15 13:15:21,489 "GET /student/teachers/create/ HTTP/1.1" 200 19821
+INFO 2024-07-15 14:05:41,213 Watching for file changes with StatReloader
+INFO 2024-07-15 14:06:35,199 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 14:06:35,251 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 14:06:35,395 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+WARNING 2024-07-15 14:06:35,831 Not Found: /favicon.ico
+WARNING 2024-07-15 14:06:35,832 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 14:06:41,728 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:06:41,760 "GET / HTTP/1.1" 200 17237
+INFO 2024-07-15 14:06:41,794 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 14:06:41,795 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 14:06:41,811 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 14:06:41,817 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 14:06:48,562 "GET /subject/list/ HTTP/1.1" 200 17701
+INFO 2024-07-15 14:07:03,799 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:07:03,852 "GET /subject/list/ HTTP/1.1" 200 18132
+INFO 2024-07-15 14:07:19,629 "GET /term/list/ HTTP/1.1" 200 17913
+INFO 2024-07-15 14:07:25,220 "POST /term/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:07:25,253 "GET /term/list/ HTTP/1.1" 200 18460
+INFO 2024-07-15 14:07:30,077 "GET /term/list/ HTTP/1.1" 200 18318
+INFO 2024-07-15 14:07:34,241 "GET /years/ HTTP/1.1" 200 16488
+INFO 2024-07-15 14:07:35,824 "GET /years/create/ HTTP/1.1" 200 16651
+INFO 2024-07-15 14:07:42,886 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:07:42,924 "GET /years/ HTTP/1.1" 200 16757
+INFO 2024-07-15 14:07:44,560 "GET /years/create/ HTTP/1.1" 200 16651
+INFO 2024-07-15 14:07:49,841 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:07:49,867 "GET /years/ HTTP/1.1" 200 17026
+INFO 2024-07-15 14:07:52,181 "GET /years/create/ HTTP/1.1" 200 16651
+INFO 2024-07-15 14:07:57,068 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:07:57,087 "GET /years/ HTTP/1.1" 200 17295
+INFO 2024-07-15 14:08:11,102 "GET /session/list/ HTTP/1.1" 200 18045
+INFO 2024-07-15 14:08:17,143 "POST /session/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:08:17,197 "GET /session/list/ HTTP/1.1" 200 18621
+INFO 2024-07-15 14:08:23,570 "GET /class/list/ HTTP/1.1" 200 17743
+INFO 2024-07-15 14:08:29,750 "POST /class/create/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:08:29,780 "GET /class/list/ HTTP/1.1" 200 18163
+INFO 2024-07-15 14:08:36,547 "GET /costschool/ HTTP/1.1" 200 16656
+INFO 2024-07-15 14:08:38,303 "GET /costschool/create/ HTTP/1.1" 200 16908
+INFO 2024-07-15 14:08:44,928 "POST /costschool/create/ HTTP/1.1" 302 0
+ERROR 2024-07-15 14:08:45,316 Internal Server Error: /costschool/1/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'costschool-update' with arguments '('',)' not found. 1 pattern(s) tried: ['costschool/(?P<pk>[0-9]+)/update/\\Z']
+ERROR 2024-07-15 14:08:45,322 "GET /costschool/1/ HTTP/1.1" 500 163263
+INFO 2024-07-15 14:08:52,306 "POST /costschool/create/ HTTP/1.1" 302 0
+ERROR 2024-07-15 14:08:52,409 Internal Server Error: /costschool/2/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 204, in _get_response
+    response = response.render()
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 105, in render
+    self.content = self.rendered_content
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\response.py", line 83, in rendered_content
+    return template.render(context, self._request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\template\defaulttags.py", line 449, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\urls\resolvers.py", line 698, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'costschool-update' with arguments '('',)' not found. 1 pattern(s) tried: ['costschool/(?P<pk>[0-9]+)/update/\\Z']
+ERROR 2024-07-15 14:08:52,410 "GET /costschool/2/ HTTP/1.1" 500 163263
+INFO 2024-07-15 14:08:58,535 "GET /costschool/ HTTP/1.1" 200 17354
+INFO 2024-07-15 14:09:05,315 "GET /class/list/ HTTP/1.1" 200 18020
+INFO 2024-07-15 14:09:12,454 "GET /finance/register/ HTTP/1.1" 200 17009
+INFO 2024-07-15 14:09:19,556 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 14:09:34,479 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:09:34,496 "GET / HTTP/1.1" 302 0
+INFO 2024-07-15 14:09:34,524 "GET /accounts/login/?next=/ HTTP/1.1" 200 3204
+INFO 2024-07-15 14:10:07,722 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:10:07,746 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 14:10:20,160 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 14:10:28,726 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:10:37,810 "GET /student/students/create/ HTTP/1.1" 200 19381
+WARNING 2024-07-15 14:11:07,746 Not Found: /favicon.ico
+WARNING 2024-07-15 14:11:07,747 "GET /favicon.ico HTTP/1.1" 404 8033
+INFO 2024-07-15 14:11:46,719 "GET /staff/list/ HTTP/1.1" 200 16883
+ERROR 2024-07-15 14:11:48,140 Internal Server Error: /staff/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 168, in get
+    return super().get(request, *args, **kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 133, in get
+    return self.render_to_response(self.get_context_data())
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\views\generic\edit.py", line 66, in get_context_data
+    kwargs['form'] = self.get_form()
+  File "C:\Github deaktop11\student-management-system\apps\staffs\views.py", line 28, in get_form
+    form.fields["date_of_admission"].widget = widgets.DateInput(attrs={"type": "date"})
+KeyError: 'date_of_admission'
+ERROR 2024-07-15 14:11:48,144 "GET /staff/create/ HTTP/1.1" 500 91641
+INFO 2024-07-15 14:11:53,158 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:11:57,089 "GET /student/students/2/ HTTP/1.1" 200 19926
+INFO 2024-07-15 14:11:57,163 "GET /static/dist/img/userImage.png HTTP/1.1" 304 0
+INFO 2024-07-15 14:12:24,718 "GET /student/students/2/update/ HTTP/1.1" 200 19797
+INFO 2024-07-15 14:12:37,683 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:12:39,450 "GET /student/students/2/ HTTP/1.1" 200 19926
+INFO 2024-07-15 14:12:40,628 "GET /student/students/2/delete/ HTTP/1.1" 200 16404
+INFO 2024-07-15 14:12:47,354 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:13:18,524 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:13:20,707 "GET /staff/list/ HTTP/1.1" 200 16883
+INFO 2024-07-15 14:13:23,571 "GET /student/teachers/ HTTP/1.1" 200 16880
+INFO 2024-07-15 14:13:25,437 "GET /student/teachers/create/ HTTP/1.1" 200 19827
+INFO 2024-07-15 14:13:34,702 "GET /subject/list/ HTTP/1.1" 200 17993
+INFO 2024-07-15 14:14:58,754 "GET /class/list/ HTTP/1.1" 200 18020
+INFO 2024-07-15 14:15:08,895 "GET /costschool/ HTTP/1.1" 200 17354
+INFO 2024-07-15 14:15:21,536 "GET /costschool/create/ HTTP/1.1" 200 16908
+INFO 2024-07-15 14:15:44,618 "GET /finance/register/ HTTP/1.1" 200 17009
+INFO 2024-07-15 14:15:48,914 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:16:10,839 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:16:15,181 "GET /finance/register/ HTTP/1.1" 200 17009
+INFO 2024-07-15 14:16:16,846 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:16:47,130 "GET /finance/register/ HTTP/1.1" 200 17009
+INFO 2024-07-15 14:16:50,705 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:18:33,738 "POST /finance/register/new/ HTTP/1.1" 302 0
+INFO 2024-07-15 14:18:33,793 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:18:44,500 "GET /finance/register/1/ HTTP/1.1" 200 17298
+INFO 2024-07-15 14:18:46,928 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:18:48,241 "GET /finance/register/1/ HTTP/1.1" 200 17298
+INFO 2024-07-15 14:18:48,267 - Broken pipe from ('127.0.0.1', 52594)
+
+INFO 2024-07-15 14:19:09,453 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:19:11,665 - Broken pipe from ('127.0.0.1', 52604)
+
+INFO 2024-07-15 14:19:11,700 "GET /finance/register/1/ HTTP/1.1" 200 17298
+INFO 2024-07-15 14:20:00,402 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:20:05,314 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:20:18,407 "POST /result/create/ HTTP/1.1" 200 17436
+INFO 2024-07-15 14:20:23,731 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:20:28,949 "POST /result/create/ HTTP/1.1" 200 17434
+ERROR 2024-07-15 14:20:44,355 Internal Server Error: /result/create/
+Traceback (most recent call last):
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ACER BY COMCOM\AppData\Local\Programs\Python\Python39\lib\site-packages\django\contrib\auth\decorators.py", line 21, in _wrapped_view
+    return view_func(request, *args, **kwargs)
+  File "C:\Github deaktop11\student-management-system\apps\result\views.py", line 29, in create_result
+    if stu.current_class:
+AttributeError: 'Student' object has no attribute 'current_class'
+ERROR 2024-07-15 14:20:44,357 "POST /result/create/ HTTP/1.1" 500 76569
+INFO 2024-07-15 14:20:52,115 "GET /result/edit-results/ HTTP/1.1" 200 16870
+INFO 2024-07-15 14:21:10,539 "GET /result/view/all HTTP/1.1" 200 15600
+INFO 2024-07-15 14:21:12,746 "GET /result/edit-results/ HTTP/1.1" 200 16870
+INFO 2024-07-15 14:21:30,356 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:21:38,431 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:21:44,091 "GET /result/edit-results/ HTTP/1.1" 200 16870
+INFO 2024-07-15 14:22:01,642 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:22:12,319 "GET /result/view/all HTTP/1.1" 200 15600
+INFO 2024-07-15 14:22:18,501 "GET /result/edit-results/ HTTP/1.1" 200 16870
+INFO 2024-07-15 14:22:21,363 "GET /result/view/all HTTP/1.1" 200 15600
+INFO 2024-07-15 14:22:26,367 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:23:25,155 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:25:27,543 "GET /result/create/ HTTP/1.1" 200 17512
+INFO 2024-07-15 14:29:06,256 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:29:11,823 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:29:23,336 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:30:37,215 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:30:37,254 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-15 14:30:37,263 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-15 14:30:37,264 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-15 14:30:37,264 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-15 14:30:37,267 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-15 14:30:55,710 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:30:57,364 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:31:47,441 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:31:49,390 - Broken pipe from ('127.0.0.1', 55647)
+
+INFO 2024-07-15 14:31:49,418 "GET /finance/register/1/ HTTP/1.1" 200 17298
+INFO 2024-07-15 14:32:04,642 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:32:06,080 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:32:30,504 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:32:32,344 "GET /finance/register/new/ HTTP/1.1" 200 19893
+INFO 2024-07-15 14:32:54,585 "GET /finance/register/ HTTP/1.1" 200 17454
+INFO 2024-07-15 14:33:00,223 "GET /finance/register/1/ HTTP/1.1" 200 17298
+INFO 2024-07-15 14:37:12,313 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 14:37:54,008 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:37:55,755 "GET /student/students/upload/ HTTP/1.1" 200 16746
+INFO 2024-07-15 14:38:04,824 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:38:06,325 "GET /student/students/create/ HTTP/1.1" 200 19381
+INFO 2024-07-15 14:38:09,773 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:38:12,946 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:38:44,889 "GET /student/students/create/ HTTP/1.1" 200 19381
+INFO 2024-07-15 14:39:37,395 "GET /student/students/ HTTP/1.1" 200 17835
+INFO 2024-07-15 14:39:39,264 "GET / HTTP/1.1" 200 17243
+INFO 2024-07-15 14:39:52,315 "GET / HTTP/1.1" 200 17243

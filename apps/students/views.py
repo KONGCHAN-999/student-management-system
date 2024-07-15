@@ -23,7 +23,6 @@ class StudentDetailView(LoginRequiredMixin, DetailView):
 
     def get_context_data(self, **kwargs):
         context = super(StudentDetailView, self).get_context_data(**kwargs)
-        context["payments"] = Invoice.objects.filter(student=self.object)
         return context
 
 
@@ -45,17 +44,6 @@ class StudentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
             return self.form_invalid(form)
         return super().form_valid(form)
     
-
-# class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
-#     model = Student
-#     fields = "__all__"
-#     success_message = "Record successfully updated."
-
-#     def get_form(self):
-#         """add date picker in forms"""
-#         form = super(StudentUpdateView, self).get_form()
-#         form.fields["date_of_birth"].widget = widgets.DateInput(attrs={"type": "date"})
-#         return form
 
 class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Student

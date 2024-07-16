@@ -1,0 +1,16 @@
+<!-- templates/academic_terms/academic_term_confirm_delete.html -->
+{% extends 'base.html' %}
+
+{% block title %}Confirm Delete{% endblock title %}
+
+{% block content %}
+<div class="container mt-4">
+  <h1>Confirm Delete</h1>
+  <p>Are you sure you want to delete "{{ object }}"?</p>
+  <form method="post">
+    {% csrf_token %}
+    <a href="{% url 'academic_term_list' %}" class="btn btn-secondary">Cancel</a>
+    <button type="submit" class="btn btn-danger">Delete</button>
+  </form>
+</div>
+{% endblock content %}

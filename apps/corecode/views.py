@@ -109,60 +109,29 @@ class SessionDeleteView(LoginRequiredMixin, DeleteView):
         messages.success(self.request, self.success_message.format(obj.name))
         return super(SessionDeleteView, self).delete(request, *args, **kwargs)
 
-
-class TermListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
+class AcademicTermListView(LoginRequiredMixin, ListView):
     model = AcademicTerm
-    template_name = "corecode/term_list.html"
+    template_name = 'trems/academic_term_list.html'
+    context_object_name = 'academic_terms'
 
-    def get_context_data(self, **kwargs):
-        context = super().get_context_data(**kwargs)
-        context["form"] = AcademicTermForm()
-        return context
-
-
-class TermCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+class AcademicTermCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = AcademicTerm
     form_class = AcademicTermForm
-    template_name = "corecode/mgt_form.html"
-    success_url = reverse_lazy("terms")
-    success_message = "New term successfully added"
+    template_name = 'trems/academic_term_form.html'
+    success_url = reverse_lazy('academic_term_list')
+    success_message = "New academic term successfully added"
 
-
-class TermUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
+class AcademicTermUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = AcademicTerm
     form_class = AcademicTermForm
-    success_url = reverse_lazy("terms")
-    success_message = "Term successfully updated."
-    template_name = "corecode/mgt_form.html"
+    template_name = 'trems/academic_term_update_form.html'
+    success_url = reverse_lazy('academic_term_list')
+    success_message = "Academic term successfully updated"
 
-    def form_valid(self, form):
-        obj = self.object
-        if obj.current == False:
-            terms = (
-                AcademicTerm.objects.filter(current=True)
-                .exclude(name=obj.name)
-                .exists()
-            )
-            if not terms:
-                messages.warning(self.request, "You must set a term to current.")
-                return redirect("term")
-        return super().form_valid(form)
-
-
-class TermDeleteView(LoginRequiredMixin, DeleteView):
+class AcademicTermDeleteView(LoginRequiredMixin, DeleteView):
     model = AcademicTerm
-    success_url = reverse_lazy("terms")
-    template_name = "corecode/core_confirm_delete.html"
-    success_message = "The term {} has been deleted with all its attached content"
-
-    def delete(self, request, *args, **kwargs):
-        obj = self.get_object()
-        if obj.current == True:
-            messages.warning(request, "Cannot delete term as it is set to current")
-            return redirect("terms")
-        messages.success(self.request, self.success_message.format(obj.name))
-        return super(TermDeleteView, self).delete(request, *args, **kwargs)
-
+    template_name = 'trems/academic_term_confirm_delete.html'
+    success_url = reverse_lazy('academic_term_list')
 
 class ClassListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
     model = StudentClass
@@ -236,39 +205,6 @@ class SubjectDeleteView(LoginRequiredMixin, DeleteView):
         obj = self.get_object()
         messages.success(self.request, self.success_message.format(obj.name))
         return super(SubjectDeleteView, self).delete(request, *args, **kwargs)
-
-
-class CurrentSessionAndTermView(LoginRequiredMixin, View):
-    """Current SEssion and Term"""
-
-    form_class = CurrentSessionForm
-    template_name = "corecode/current_session.html"
-
-    def get(self, request, *args, **kwargs):
-        form = self.form_class(
-            initial={
-                "current_session": AcademicSession.objects.filter(current=True).first(),
-                "current_term": AcademicTerm.objects.filter(current=True).first(),
-            }
-        )
-        return render(request, self.template_name, {"form": form})
-
-    def post(self, request, *args, **kwargs):
-        form = self.form_class(
-            request.POST,
-            initial={
-                "current_session": AcademicSession.objects.filter(current=True).first(),
-                "current_term": AcademicTerm.objects.filter(current=True).first(),
-            }
-        )
-        if form.is_valid():
-            session = form.cleaned_data["current_session"]
-            term = form.cleaned_data["current_term"]
-            AcademicSession.objects.filter(name=session).update(current=True)
-            AcademicSession.objects.exclude(name=session).update(current=False)
-            AcademicTerm.objects.filter(name=term).update(current=True)
-
-        return render(request, self.template_name, {"form": form})
 
 
 #Years

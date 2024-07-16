@@ -45,12 +45,6 @@
         <li class="nav-item d-none d-sm-inline-block">
           <a href="{% url 'home' %} " class="nav-link"><i class="fa fa-home"></i></a>
         </li>
-        <!-- <li class="nav-item d-none d-sm-inline-block">
-          <a href="{% url 'current-session' %}" class="nav-link">Session: {{ current_session }}</a>
-        </li>
-        <li class="nav-item d-none d-sm-inline-block">
-          <a href="{% url 'current-session' %}" class="nav-link">Term: {{ current_term }}</a>
-        </li> -->
       </ul>
 
       <!-- Right navbar links -->
@@ -145,7 +139,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'terms' %}" class="nav-link">
+                  <a href="{% url 'academic_term_list' %}" class="nav-link">
                     <i class='nav-icon bx bx-receipt'></i>
 
                     <p>
@@ -221,7 +215,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="#" class="nav-link">
+                  <a href="{% url 'payment_list' %}" class="nav-link">
                     <i class='nav-icon bx bx-wallet'></i>
                     <p>
                       ຊຳລະຄ່າຮຽນ
@@ -240,14 +234,14 @@
                 </p>
               </a>
               <ul class="nav nav-treeview box_link_native_menu">
-                <li class="nav-item">
+                <!-- <li class="nav-item">
                   <a href="{% url 'create-result' %}" class="nav-link">
                     <i class='nav-icon bx bx-wallet'></i>
                     <p>
                       ໃຫ້ຄະແນນ
                     </p>
                   </a>
-                </li>
+                </li> -->
                 <li class="nav-item">
                   <a href="{% url 'edit-results' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>

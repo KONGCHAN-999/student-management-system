@@ -1,4 +1,4 @@
-from .models import AcademicSession, AcademicTerm
+from .models import AcademicSession
 
 
 class SiteWideConfigs:
@@ -7,10 +7,8 @@ class SiteWideConfigs:
 
     def __call__(self, request):
         current_session = AcademicSession.objects.filter(current=True).first()
-        current_term = AcademicTerm.objects.filter(current=True).first()
 
         request.current_session = current_session
-        request.current_term = current_term
 
         response = self.get_response(request)
 

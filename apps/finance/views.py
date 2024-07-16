@@ -7,7 +7,7 @@ from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
 from apps.students.models import Student
 from .forms import RegisterStudentForm
-from .models import RegisterStudent
+from .models import RegisterStudent, Payment
 
 class RegisterStudentListView(LoginRequiredMixin, ListView):
     model = RegisterStudent
@@ -36,3 +36,15 @@ class RegisterStudentDeleteView(DeleteView):
     template_name = 'registers/register_student_confirm_delete.html'
     success_url = reverse_lazy('register_student_list')
     context_object_name = 'register_student'
+    
+    
+class PaymentListView(ListView):
+    model = Payment
+    template_name = 'payments/payment_list.html' 
+    context_object_name = 'payments' 
+
+# class PaymentCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+#     model = RegisterStudent
+#     template_name = 'registers/register_student_form.html'
+#     success_url = reverse_lazy('register_student_list')
+#     success_message = "ບັນທືກຂໍ້ມູນສຳເລັດ"

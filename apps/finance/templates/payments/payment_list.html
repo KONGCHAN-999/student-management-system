@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load humanize %}
+
+{% block title %}ຂໍ້ມູນຊໍາລະຄ່າຮຽນ{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'register_student_create' %}"><i class="fas fa-plus"></i> ຊໍາລະຄ່າຮຽນ</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="registerstudenttable" class="table table-bordered table-hover">
+    <thead class="thead-light">
+      <tr>
+        <th>ລຳດັບ</th>
+        <th>ເລກທີລົງທະບຽນ</th>
+        <th>ວັນທີລົງທະບຽນ</th>
+        <th>ຄ່າຮຽນ</th>
+        <th>ເງີນທີຈ່າຍ</th>
+        <th>ເງີນທີຄ້າງຈ່າຍ</th>
+        <th>ສະຖານະຈ່າຍ</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for register_student in object_list %}
+      <tr class='clickable-row' data-href="{% url 'register_student_detail' register_student.id %}">
+        <td>{{ forloop.counter }}</td>
+        <td>{{ payments.date_paid }}</td>
+        <td>{{ payments.cost }}</td>
+        <td>{{ payments.paied }}</td>
+        <td>{{ payments.paynotyet }}</td>
+        <td>{{ payments.status }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock content %}
+
+{% block morejs %}
+<script>
+  $('#registerstudenttable').DataTable({
+    select: false
+  });
+
+  $('.clickable-row').on('click', function() {
+    window.location = $(this).data('href');
+  });
+</script>
+{% endblock morejs %}

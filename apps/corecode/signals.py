@@ -10,9 +10,3 @@ def after_saving_session(sender, created, instance, *args, **kwargs):
     if instance.current is True:
         AcademicSession.objects.exclude(pk=instance.id).update(current=False)
 
-
-@receiver(post_save, sender=AcademicTerm)
-def after_saving_term(sender, created, instance, *args, **kwargs):
-    """Change all academic terms to false if this is true."""
-    if instance.current is True:
-        AcademicTerm.objects.exclude(pk=instance.id).update(current=False)

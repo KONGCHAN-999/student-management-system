@@ -1,39 +1,36 @@
-{% extends 'base.html' %}
-
-{% block title %}ຂໍ້ມູນຊັ້ນຮຽນ{% endblock title %}
-
+{% extends 'base.html' %} {% load widget_tweaks %} {% block title %}
+ຂໍ້ມູນຊັ້ນຮຽນ {% endblock title %} 
 {% block breadcrumb %}
 <a class="btn btn-primary" href="{% url 'year-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ຊັ້ນຮຽນ</a>
 {% endblock breadcrumb %}
-
 {% block content %}
-<div class="table-responsive">
-  <table id="yeartable" class="table table-bordered table-hover">
-    <thead class="thead-light">
-      <tr>
-        <th>ລຳດັບ</th>
-        <th>ຊັ້ນຮຽນ</th>
-        <th>ຈັດການ</th>
-      </tr>
-    </thead>
-    <tbody>
-      {% for year in years %}
-      <tr>
-        <td>{{ forloop.counter }}</td>
-        <td>{{ year.name }}</td>
-        <td>
-          <a href="{% url 'year-update' year.id %}" class="btn btn-sm btn-info">ແກ້ເໄຂ</a>
-          <a href="{% url 'year-delete' year.id %}" class="btn btn-sm btn-danger">ລຶບ</a>
-        </td>
-      </tr>
-      {% endfor %}
-    </tbody>
-  </table>
+<div class="row">
+  <div class="col-sm-12">
+    <table class="table table-bordered">
+      <thead class="thead-light">
+        <tr>
+          <th>ລຳດັບ</th>
+          <th>ຊິ້ນຮຽນ</th>
+          <th>ຈັດການ</th>
+      </thead>
+      <tbody>
+        {% for object in object_list %}
+        <tr>
+          <td>{{ forloop.counter }}</td>
+          <td>{{ object.name }}</td>
+          <td>
+            <a href="{% url 'year-update' object.id %}" class="btn-primary" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"
+              ><i class="fa fa-edit"></i> ແກ້ໄຂ</a
+            >
+            <a href="{% url 'year-delete' object.id %}" class="btn-danger" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
+              
+              <i class='bx bx-trash-alt'></i> ລົບຊັ້ນຮຽນ</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
 </div>
-{% endblock content %}
 
-{% block morejs %}
-<script>
-  $('#yeartable').DataTable();
-</script>
-{% endblock morejs %}
+{% endblock content %}

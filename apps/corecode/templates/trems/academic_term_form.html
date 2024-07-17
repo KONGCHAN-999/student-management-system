@@ -1,10 +1,10 @@
-<!-- templates/academic_terms/academic_term_form.html -->
 {% extends 'base.html' %}
 {% load widget_tweaks %}
 
 {% block title %}
 <div style="display: flex; justify-content: space-between;">
-  <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;" href="{% url 'academic_term_list' %}">
+  <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+    href="{% url 'academic_term_list' %}">
     <i class='bx bx-chevron-left'></i> ຍ້ອນກັບ
   </a>
   <div>ເພີ່ມຂໍ້ມູນພາກຮຽນ</div>
@@ -17,10 +17,11 @@
   <form method="post">
     {% csrf_token %}
     <div class="form-group">
-      <label for="id_name">ຊື່ພາກຮຽນ:</label>
-      <input type="text" class="form-control {% if form.name.errors %}is-invalid{% endif %}" id="id_name" name="name" value="{{ form.name.value|default_if_none:'' }}" >
+      <label for="id_name">ພາກຮຽນ:</label>
+      <input type="text" class="form-control {% if form.name.errors %}is-invalid{% endif %}" id="id_name" name="name"
+        value="{{ form.name.value|default_if_none:'' }}" required>
       {% for error in form.name.errors %}
-        <div class="invalid-feedback">{{ error }}</div>
+      <div class="invalid-feedback">{{ error }}</div>
       {% endfor %}
     </div>
     <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>

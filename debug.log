@@ -18368,3 +18368,361 @@ INFO 2024-07-16 23:09:29,725 "GET /finance/payment/ HTTP/1.1" 200 16602
 INFO 2024-07-16 23:12:51,720 "GET /student/students/ HTTP/1.1" 200 17302
 INFO 2024-07-16 23:12:53,535 "GET /student/students/create/ HTTP/1.1" 200 19800
 INFO 2024-07-16 23:13:39,935 "GET /student/students/create/ HTTP/1.1" 200 19806
+INFO 2024-07-17 21:01:38,023 Watching for file changes with StatReloader
+INFO 2024-07-17 21:02:37,556 "GET / HTTP/1.1" 302 0
+INFO 2024-07-17 21:02:37,654 "GET /accounts/login/?next=/ HTTP/1.1" 200 3294
+INFO 2024-07-17 21:02:38,097 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 21:02:38,154 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 21:02:38,159 "GET /static/dist/img/images.jfif HTTP/1.1" 200 10646
+INFO 2024-07-17 21:02:38,161 "GET /static/css/login.css HTTP/1.1" 200 704
+INFO 2024-07-17 21:02:38,175 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 21:02:38,177 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 21:02:38,188 "GET /static/dist/css/login-page.css HTTP/1.1" 200 9064
+INFO 2024-07-17 21:02:38,197 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 21:02:38,204 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 21:02:38,218 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 21:02:38,237 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 21:02:38,237 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 21:02:38,245 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 21:02:38,253 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 21:02:38,391 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-17 21:02:38,614 Not Found: /favicon.ico
+WARNING 2024-07-17 21:02:38,615 "GET /favicon.ico HTTP/1.1" 404 7875
+INFO 2024-07-17 21:02:44,861 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:02:44,915 "GET / HTTP/1.1" 200 16962
+INFO 2024-07-17 21:02:44,949 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 21:02:44,953 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 21:02:44,958 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 21:02:44,965 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 21:02:44,968 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 21:02:45,325 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 21:02:47,140 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-17 21:03:06,606 "GET /term/ HTTP/1.1" 200 16329
+INFO 2024-07-17 21:03:07,706 "GET /term/add/ HTTP/1.1" 200 16555
+INFO 2024-07-17 21:03:08,353 "POST /term/add/ HTTP/1.1" 200 16640
+INFO 2024-07-17 21:03:09,368 "POST /term/add/ HTTP/1.1" 200 16640
+INFO 2024-07-17 21:03:10,784 "POST /term/add/ HTTP/1.1" 200 16640
+INFO 2024-07-17 21:03:40,509 "GET /student/students/ HTTP/1.1" 200 17302
+INFO 2024-07-17 21:03:41,631 "GET /student/students/upload/ HTTP/1.1" 200 16465
+INFO 2024-07-17 21:03:43,916 "GET /student/students/create/ HTTP/1.1" 200 19806
+INFO 2024-07-17 21:04:28,921 "GET /term/ HTTP/1.1" 200 16329
+INFO 2024-07-17 21:04:32,522 "GET /subject/list/ HTTP/1.1" 200 16848
+INFO 2024-07-17 21:08:23,906 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:08:24,959 Watching for file changes with StatReloader
+INFO 2024-07-17 21:09:00,920 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:09:01,838 Watching for file changes with StatReloader
+INFO 2024-07-17 21:09:36,751 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\urls.py changed, reloading.
+INFO 2024-07-17 21:09:37,571 Watching for file changes with StatReloader
+INFO 2024-07-17 21:10:34,692 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:10:35,580 Watching for file changes with StatReloader
+INFO 2024-07-17 21:10:39,746 "GET / HTTP/1.1" 200 16962
+INFO 2024-07-17 21:10:44,939 "GET /term/ HTTP/1.1" 200 16239
+INFO 2024-07-17 21:11:22,246 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:12:38,297 "GET /term/ HTTP/1.1" 200 16254
+INFO 2024-07-17 21:12:56,703 "GET /term/ HTTP/1.1" 200 16245
+INFO 2024-07-17 21:12:56,857 "GET /term/ HTTP/1.1" 200 16245
+INFO 2024-07-17 21:13:17,287 "GET /term/ HTTP/1.1" 200 16219
+INFO 2024-07-17 21:17:50,205 "GET /term/ HTTP/1.1" 200 16248
+INFO 2024-07-17 21:17:50,570 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 21:17:50,582 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 21:17:50,586 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 21:17:50,587 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 21:17:50,591 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 21:17:50,594 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 21:17:50,595 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 21:17:50,615 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 21:17:50,624 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 21:17:50,630 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 21:17:50,645 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 21:17:50,652 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 21:17:50,654 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 21:17:50,656 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 21:17:50,665 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 21:17:50,669 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 21:17:51,007 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 21:17:51,941 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 21:17:51,946 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 21:17:52,961 Not Found: /favicon.ico
+WARNING 2024-07-17 21:17:52,962 "GET /favicon.ico HTTP/1.1" 404 7875
+INFO 2024-07-17 21:18:46,320 "GET /term/ HTTP/1.1" 200 16242
+ERROR 2024-07-17 21:18:47,568 Internal Server Error: /term/add/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: trems/subject_form.html
+ERROR 2024-07-17 21:18:47,570 "GET /term/add/ HTTP/1.1" 500 86307
+ERROR 2024-07-17 21:18:51,570 Internal Server Error: /term/add/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: trems/subject_form.html
+ERROR 2024-07-17 21:18:51,571 "GET /term/add/ HTTP/1.1" 500 86307
+INFO 2024-07-17 21:19:20,151 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:19:21,208 Watching for file changes with StatReloader
+INFO 2024-07-17 21:19:22,713 "GET /term/ HTTP/1.1" 200 16242
+ERROR 2024-07-17 21:19:24,128 Internal Server Error: /term/add/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\smartif.py", line 180, in translate_token
+    op = OPERATORS[token]
+         ~~~~~~~~~^^^^^^^
+KeyError: 'form.year.value==year.id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 861, in do_for
+    nodelist_loop = parser.parse(
+                    ^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 960, in do_if
+    condition = TemplateIfParser(parser, bits).parse()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 893, in __init__
+    super().__init__(*args, **kwargs)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\smartif.py", line 171, in __init__
+    mapped_tokens.append(self.translate_token(token))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\smartif.py", line 182, in translate_token
+    return self.create_var(token)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 896, in create_var
+    return TemplateLiteral(self.template_parser.compile_filter(value), value)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 597, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 698, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: '==year.id' from 'form.year.value==year.id'
+ERROR 2024-07-17 21:19:24,137 "GET /term/add/ HTTP/1.1" 500 239982
+INFO 2024-07-17 21:19:57,679 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:19:58,864 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:19:59,685 "GET /term/add/ HTTP/1.1" 200 16790
+INFO 2024-07-17 21:20:01,806 "GET /subject/list/ HTTP/1.1" 200 16848
+INFO 2024-07-17 21:20:05,644 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:22:13,049 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:22:14,159 "GET /term/add/ HTTP/1.1" 200 16554
+INFO 2024-07-17 21:22:20,060 "POST /term/add/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:22:20,083 "GET /subject/list/ HTTP/1.1" 200 17026
+INFO 2024-07-17 21:22:29,529 "GET /term/ HTTP/1.1" 200 16951
+INFO 2024-07-17 21:23:00,033 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:23:00,897 Watching for file changes with StatReloader
+INFO 2024-07-17 21:23:06,741 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:23:07,580 Watching for file changes with StatReloader
+INFO 2024-07-17 21:23:39,621 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:23:40,455 Watching for file changes with StatReloader
+INFO 2024-07-17 21:23:54,649 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:23:55,587 Watching for file changes with StatReloader
+INFO 2024-07-17 21:23:57,100 "GET /term/ HTTP/1.1" 200 16951
+INFO 2024-07-17 21:25:19,123 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:25:20,148 Watching for file changes with StatReloader
+INFO 2024-07-17 21:25:40,578 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:25:41,430 Watching for file changes with StatReloader
+INFO 2024-07-17 21:27:38,894 "GET /term/ HTTP/1.1" 200 16945
+INFO 2024-07-17 21:27:40,127 "GET /term/ HTTP/1.1" 200 16945
+INFO 2024-07-17 21:27:42,633 "GET /term/update/1/ HTTP/1.1" 200 16517
+INFO 2024-07-17 21:27:49,731 "POST /term/update/1/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:27:49,756 "GET /term/ HTTP/1.1" 200 17132
+INFO 2024-07-17 21:28:22,170 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:28:24,199 "GET /term/delete/1/ HTTP/1.1" 200 16174
+INFO 2024-07-17 21:28:28,316 "POST /term/delete/1/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:28:28,334 "GET /term/ HTTP/1.1" 200 16242
+INFO 2024-07-17 21:28:30,184 "GET /term/add/ HTTP/1.1" 200 16554
+INFO 2024-07-17 21:28:51,944 "POST /term/add/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:28:51,966 "GET /term/ HTTP/1.1" 200 17126
+INFO 2024-07-17 21:28:55,189 "GET /term/delete/2/ HTTP/1.1" 200 16174
+INFO 2024-07-17 21:30:19,870 "GET / HTTP/1.1" 200 16962
+INFO 2024-07-17 21:30:23,308 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:30:24,490 "GET /term/delete/2/ HTTP/1.1" 200 16569
+INFO 2024-07-17 21:30:30,035 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:30:31,052 "GET /term/delete/2/ HTTP/1.1" 200 16569
+INFO 2024-07-17 21:30:31,793 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:30:33,779 "GET /term/update/2/ HTTP/1.1" 200 16517
+INFO 2024-07-17 21:30:36,307 "POST /term/update/2/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:30:36,327 "GET /term/ HTTP/1.1" 200 17129
+INFO 2024-07-17 21:30:39,880 "GET /term/add/ HTTP/1.1" 200 16554
+INFO 2024-07-17 21:30:40,897 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:30:46,201 "GET /years/ HTTP/1.1" 200 16482
+INFO 2024-07-17 21:30:49,698 "GET /years/create/ HTTP/1.1" 200 16409
+INFO 2024-07-17 21:30:53,752 "GET /years/1/update/ HTTP/1.1" 200 16425
+INFO 2024-07-17 21:30:56,366 "GET /years/1/delete/ HTTP/1.1" 200 16426
+INFO 2024-07-17 21:31:04,331 "GET /years/create/ HTTP/1.1" 200 16409
+INFO 2024-07-17 21:31:06,918 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:31:06,935 "GET /years/ HTTP/1.1" 200 16750
+INFO 2024-07-17 21:31:13,387 "GET /years/2/update/ HTTP/1.1" 200 16423
+INFO 2024-07-17 21:31:16,302 "GET /years/2/delete/ HTTP/1.1" 200 16424
+INFO 2024-07-17 21:31:17,208 "POST /years/2/delete/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:31:17,231 "GET /years/ HTTP/1.1" 200 16482
+INFO 2024-07-17 21:35:24,644 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:35:25,726 Watching for file changes with StatReloader
+INFO 2024-07-17 21:36:59,346 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:37:00,169 Watching for file changes with StatReloader
+INFO 2024-07-17 21:37:15,366 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:37:16,157 Watching for file changes with StatReloader
+INFO 2024-07-17 21:38:49,825 "GET /years/ HTTP/1.1" 200 16827
+INFO 2024-07-17 21:39:03,490 "GET /term/ HTTP/1.1" 200 16942
+INFO 2024-07-17 21:39:06,993 "GET /years/ HTTP/1.1" 200 16827
+INFO 2024-07-17 21:41:22,110 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:41:24,325 "GET /years/1/delete/ HTTP/1.1" 200 16426
+INFO 2024-07-17 21:41:26,580 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:41:27,690 "GET /years/1/delete/ HTTP/1.1" 200 16426
+INFO 2024-07-17 21:41:28,994 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:41:29,723 "GET /years/1/update/ HTTP/1.1" 200 16403
+INFO 2024-07-17 21:41:32,420 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:43:20,627 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:43:22,992 "GET /years/1/update/ HTTP/1.1" 200 16403
+INFO 2024-07-17 21:43:25,097 "GET /years/1/update/ HTTP/1.1" 200 16403
+INFO 2024-07-17 21:43:50,422 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:43:51,388 Watching for file changes with StatReloader
+INFO 2024-07-17 21:43:52,485 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:43:53,411 "GET /years/ HTTP/1.1" 200 16717
+INFO 2024-07-17 21:43:54,381 "GET /years/1/update/ HTTP/1.1" 200 16585
+INFO 2024-07-17 21:44:13,232 "POST /years/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:44:13,252 "GET /years/ HTTP/1.1" 200 16919
+INFO 2024-07-17 21:44:20,253 "GET /years/1/update/ HTTP/1.1" 200 16597
+INFO 2024-07-17 21:44:21,394 "GET /years/ HTTP/1.1" 200 16729
+INFO 2024-07-17 21:44:22,443 "GET /years/create/ HTTP/1.1" 200 16387
+INFO 2024-07-17 21:45:17,870 "GET /years/ HTTP/1.1" 200 16729
+INFO 2024-07-17 21:45:20,474 "GET /years/create/ HTTP/1.1" 200 16515
+INFO 2024-07-17 21:45:24,947 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:45:24,968 "GET /years/ HTTP/1.1" 200 17458
+INFO 2024-07-17 21:45:28,793 "GET /years/3/update/ HTTP/1.1" 200 16583
+INFO 2024-07-17 21:45:39,878 "POST /years/3/update/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:45:39,901 "GET /years/ HTTP/1.1" 200 17463
+INFO 2024-07-17 21:45:41,877 "GET /years/1/update/ HTTP/1.1" 200 16597
+INFO 2024-07-17 21:45:45,729 "POST /years/1/update/ HTTP/1.1" 302 0
+INFO 2024-07-17 21:45:45,751 "GET /years/ HTTP/1.1" 200 17451
+INFO 2024-07-17 21:45:49,664 "GET /years/3/delete/ HTTP/1.1" 200 16426
+INFO 2024-07-17 21:45:53,114 "GET /years/ HTTP/1.1" 200 17261
+INFO 2024-07-17 21:46:42,826 "GET /years/ HTTP/1.1" 200 17261
+INFO 2024-07-17 21:46:44,175 "GET /years/3/delete/ HTTP/1.1" 200 16558
+INFO 2024-07-17 21:46:52,498 "GET /years/ HTTP/1.1" 200 17261
+INFO 2024-07-17 21:47:03,292 "GET /session/list/ HTTP/1.1" 200 17896
+INFO 2024-07-17 21:47:17,841 "GET /class/list/ HTTP/1.1" 200 17462
+INFO 2024-07-17 21:54:29,723 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:54:30,605 Watching for file changes with StatReloader
+INFO 2024-07-17 21:54:44,831 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 21:54:45,799 Watching for file changes with StatReloader
+INFO 2024-07-17 21:55:04,174 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 21:55:05,117 Watching for file changes with StatReloader
+INFO 2024-07-17 21:59:59,919 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 22:00:00,791 Watching for file changes with StatReloader
+INFO 2024-07-17 22:00:14,069 Watching for file changes with StatReloader
+INFO 2024-07-17 22:01:18,708 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 22:01:19,580 Watching for file changes with StatReloader
+INFO 2024-07-17 22:05:27,487 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\migrations\0002_alter_registerstudent_options_payment.py changed, reloading.
+INFO 2024-07-17 22:05:28,361 Watching for file changes with StatReloader
+INFO 2024-07-17 22:05:35,347 C:\Users\K\Documents\GitHub\student-management-system\apps\result\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-17 22:05:36,152 Watching for file changes with StatReloader
+INFO 2024-07-17 22:06:48,869 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\migrations\0002_alter_registerstudent_options_payment.py changed, reloading.
+INFO 2024-07-17 22:06:49,897 Watching for file changes with StatReloader
+INFO 2024-07-17 22:07:20,739 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\migrations\__init__.py changed, reloading.
+INFO 2024-07-17 22:07:21,616 Watching for file changes with StatReloader
+INFO 2024-07-17 22:07:47,272 C:\Users\K\Documents\GitHub\student-management-system\apps\result\migrations\0001_initial.py changed, reloading.
+INFO 2024-07-17 22:07:48,133 Watching for file changes with StatReloader
+INFO 2024-07-17 22:08:46,990 Watching for file changes with StatReloader
+INFO 2024-07-17 22:09:10,101 "GET /class/list/ HTTP/1.1" 302 0
+INFO 2024-07-17 22:09:10,136 "GET /accounts/login/?next=/class/list/ HTTP/1.1" 200 3305
+INFO 2024-07-17 22:09:53,696 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-17 22:09:53,731 "GET /class/list/ HTTP/1.1" 200 16173
+INFO 2024-07-17 22:10:07,072 "GET /class/list/ HTTP/1.1" 200 16173
+INFO 2024-07-17 22:10:45,635 "GET /class/list/ HTTP/1.1" 200 16173
+INFO 2024-07-17 22:10:46,380 "GET /class/list/ HTTP/1.1" 200 16173
+INFO 2024-07-17 22:11:32,952 "GET /class/list/ HTTP/1.1" 200 16243
+INFO 2024-07-17 22:11:35,564 "GET /years/create/ HTTP/1.1" 200 16515
+INFO 2024-07-17 22:11:37,266 "GET /years/ HTTP/1.1" 200 16173
+INFO 2024-07-17 22:11:41,447 "GET /class/list/ HTTP/1.1" 200 16243

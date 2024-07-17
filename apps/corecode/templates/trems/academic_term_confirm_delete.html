@@ -1,16 +1,27 @@
-<!-- templates/academic_terms/academic_term_confirm_delete.html -->
 {% extends 'base.html' %}
 
-{% block title %}Confirm Delete{% endblock title %}
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
+        href="{% url 'academic_term_list' %}">
+        <i class='bx bx-chevron-left'></i>
+        ຍ້ອນກັບ</a>
+    <div style="font-size: 30px;">ຢືນຍັນການລົບ</div>
+    <div></div>
+</div>
+
+{% endblock title %}
+
 
 {% block content %}
-<div class="container mt-4">
-  <h1>Confirm Delete</h1>
-  <p>Are you sure you want to delete "{{ object }}"?</p>
-  <form method="post">
-    {% csrf_token %}
-    <a href="{% url 'academic_term_list' %}" class="btn btn-secondary">Cancel</a>
-    <button type="submit" class="btn btn-danger">Delete</button>
-  </form>
-</div>
+  <div class="card-body">
+    <form method="post">
+      {% csrf_token %}
+      <p>ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລົບ "{{ object.name }}"?</p>
+      <div class="form-group">
+        <button type="submit" class="btn btn-danger">ແມ່ນແລ້ວ, ລົບ</button>
+        <a href="{% url 'academic_term_list' %}" class="btn btn-secondary">ຍົກເລີກ</a>
+      </div>
+    </form>
+  </div>
 {% endblock content %}

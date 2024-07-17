@@ -85,16 +85,19 @@ class Subject(models.Model):
 
 class StudentClass(models.Model):
     name = models.CharField(max_length=200, unique=True)
-
+    contain = models.CharField(max_length=200, unique=True)
+    
+    year = models.ForeignKey(
+        Year,
+        on_delete=models.CASCADE,
+        verbose_name="Year",
+    )
+    
     class Meta:
-        verbose_name = "Class"
-        verbose_name_plural = "Classes"
         ordering = ["name"]
 
     def __str__(self):
         return self.name
-
-
 
     
     

@@ -34,10 +34,10 @@ urlpatterns = [
         name="session-delete",
     ),
     
-    path('term/', views.AcademicTermListView.as_view(), name='academic_term_list'),
-    path('term/add/', views.AcademicTermCreateView.as_view(), name='academic_term_add'),
-    path('term/update/<int:pk>/', views.AcademicTermUpdateView.as_view(), name='academic_term_update'),
-    path('term/delete/<int:pk>/', views.AcademicTermDeleteView.as_view(), name='academic_term_delete'),
+    path('term/', views.TermListView.as_view(), name='academic_term_list'),
+    path('term/add/', views.TermCreateView.as_view(), name='academic_term_add'),
+    path('term/update/<int:pk>/', views.TermUpdateView.as_view(), name='academic_term_update'),
+    path('term/delete/<int:pk>/', views.TermDeleteView.as_view(), name='academic_term_delete'),
     
     path("class/list/", ClassListView.as_view(), name="classes"),
     path("class/create/", ClassCreateView.as_view(), name="class-create"),

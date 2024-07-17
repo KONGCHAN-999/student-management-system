@@ -109,67 +109,41 @@ class SessionDeleteView(LoginRequiredMixin, DeleteView):
         messages.success(self.request, self.success_message.format(obj.name))
         return super(SessionDeleteView, self).delete(request, *args, **kwargs)
 
-class AcademicTermListView(LoginRequiredMixin, ListView):
-    model = AcademicTerm
-    template_name = 'trems/academic_term_list.html'
-    context_object_name = 'academic_terms'
 
-class AcademicTermCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+class TermListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
     model = AcademicTerm
-    form_class = AcademicTermForm
-    template_name = 'trems/academic_term_form.html'
-    success_url = reverse_lazy('academic_term_list')
-    success_message = "New academic term successfully added"
-
-class AcademicTermUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
-    model = AcademicTerm
-    form_class = AcademicTermForm
-    template_name = 'trems/academic_term_update_form.html'
-    success_url = reverse_lazy('academic_term_list')
-    success_message = "Academic term successfully updated"
-
-class AcademicTermDeleteView(LoginRequiredMixin, DeleteView):
-    model = AcademicTerm
-    template_name = 'trems/academic_term_confirm_delete.html'
-    success_url = reverse_lazy('academic_term_list')
-
-class ClassListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
-    model = StudentClass
-    template_name = "corecode/class_list.html"
+    template_name = "trems/academic_term_list.html"
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context["form"] = StudentClassForm()
+        context["form"] = SubjectForm()
         return context
 
+class TermCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+    model = AcademicTerm
+    template_name = "trems/academic_term_form.html"
+    success_url = reverse_lazy("academic_term_list")
+    success_message = "ເພີ່ມຂໍ້ມູນພາກຮຽນສຳເລັດ"
+    fields = '__all__'
 
-class ClassCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
-    model = StudentClass
-    form_class = StudentClassForm
-    template_name = "corecode/mgt_form.html"
-    success_url = reverse_lazy("classes")
-    success_message = "New class successfully added"
+class TermUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
+    model = AcademicTerm
+    template_name = 'trems/term_update_form.html'  # Customize as needed
+    success_message = "ອັບເດດຂໍ້ມູນພາກຮຽນສຳເລັດ"
+    success_url = reverse_lazy('academic_term_list')
+    fields = '__all__'
 
-
-class ClassUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
-    model = StudentClass
-    fields = ["name"]
-    success_url = reverse_lazy("classes")
-    success_message = "class successfully updated."
-    template_name = "corecode/mgt_form.html"
-
-
-class ClassDeleteView(LoginRequiredMixin, DeleteView):
-    model = StudentClass
-    success_url = reverse_lazy("classes")
-    template_name = "corecode/core_confirm_delete.html"
-    success_message = "The class {} has been deleted with all its attached content"
+class TermDeleteView(LoginRequiredMixin, DeleteView):
+    model = AcademicTerm
+    success_url = reverse_lazy("academic_term_list")
+    template_name = "trems/academic_term_confirm_delete.html"
+    success_message = "ລົບຂໍ້ມູນພາກຮຽນສຳເລັດ"
 
     def delete(self, request, *args, **kwargs):
         obj = self.get_object()
-        print(obj.name)
         messages.success(self.request, self.success_message.format(obj.name))
-        return super(ClassDeleteView, self).delete(request, *args, **kwargs)
+        return super(TermDeleteView, self).delete(request, *args, **kwargs)
+
 
 
 class SubjectListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
@@ -208,38 +182,68 @@ class SubjectDeleteView(LoginRequiredMixin, DeleteView):
 
 
 #Years
-class YearListView(ListView):
+class YearListView(LoginRequiredMixin, ListView):
     model = Year
     template_name = 'years/year_list.html'
     context_object_name = 'years'
 
-class YearCreateView(CreateView):
+class YearCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = Year
     fields = ['name']
     template_name = 'years/year_form.html'
     success_url = reverse_lazy('year-list')
+    success_message = "ເພີ່ມຂໍ້ມູນຊັ້ນຮຽນສຳເລັດ"
 
-    def get_context_data(self, **kwargs):
-        context = super().get_context_data(**kwargs)
-        context['title'] = 'Create Year'
-        return context
-
-class YearUpdateView(UpdateView):
+class YearUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = Year
     fields = ['name']
-    template_name = 'years/year_form.html'
+    template_name = 'years/year_update_form.html'
     success_url = reverse_lazy('year-list')
+    success_message = "ອັບເດດຂໍ້ມູນຊັ້ນຮຽນສຳເລັດ"
 
-    def get_context_data(self, **kwargs):
-        context = super().get_context_data(**kwargs)
-        context['title'] = 'Update Year'
-        return context
-
-class YearDeleteView(DeleteView):
+class YearDeleteView(LoginRequiredMixin, DeleteView):
     model = Year
     template_name = 'years/year_confirm_delete.html'
     success_url = reverse_lazy('year-list')
- 
+
+#Classes
+
+
+class ClassListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
+    model = StudentClass
+    template_name = "classes/class_list.html"
+    context_object_name = 'classes'
+
+class ClassCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+    model = StudentClass
+    form_class = StudentClassForm
+    template_name = "corecode/mgt_form.html"
+    success_url = reverse_lazy("classes")
+    success_message = "New class successfully added"
+
+
+class ClassUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
+    model = StudentClass
+    fields = ["name"]
+    success_url = reverse_lazy("classes")
+    success_message = "class successfully updated."
+    template_name = "corecode/mgt_form.html"
+
+
+class ClassDeleteView(LoginRequiredMixin, DeleteView):
+    model = StudentClass
+    success_url = reverse_lazy("classes")
+    template_name = "corecode/core_confirm_delete.html"
+    success_message = "The class {} has been deleted with all its attached content"
+
+    def delete(self, request, *args, **kwargs):
+        obj = self.get_object()
+        print(obj.name)
+        messages.success(self.request, self.success_message.format(obj.name))
+        return super(ClassDeleteView, self).delete(request, *args, **kwargs)
+
+
+
 #Cost
 
 class CostSchoolListView(ListView):

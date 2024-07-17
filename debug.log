@@ -19325,3 +19325,123 @@ INFO 2024-07-17 23:03:38,478 "GET /class/2/update/ HTTP/1.1" 200 17049
 INFO 2024-07-17 23:03:55,067 "GET /class/list/ HTTP/1.1" 200 16820
 INFO 2024-07-17 23:04:03,777 "GET /costschool/ HTTP/1.1" 200 16375
 INFO 2024-07-17 23:04:08,042 "GET /session/list/ HTTP/1.1" 200 17470
+INFO 2024-07-17 23:09:23,102 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 23:09:24,035 Watching for file changes with StatReloader
+INFO 2024-07-17 23:16:31,952 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 23:16:32,878 Watching for file changes with StatReloader
+INFO 2024-07-17 23:17:17,528 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-17 23:17:18,311 Watching for file changes with StatReloader
+INFO 2024-07-17 23:18:52,898 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\urls.py changed, reloading.
+INFO 2024-07-17 23:18:53,821 Watching for file changes with StatReloader
+INFO 2024-07-17 23:20:06,033 "GET /session/list/ HTTP/1.1" 200 16169
+INFO 2024-07-17 23:20:06,406 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:20:06,407 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:20:06,412 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:20:06,413 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:20:06,420 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:20:06,423 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:20:06,426 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:20:06,427 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:20:06,429 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:20:06,431 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:20:06,437 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:20:06,438 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:20:06,440 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:20:06,441 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:20:06,442 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:20:06,463 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:20:06,480 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:20:06,967 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 23:20:06,968 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 23:20:08,119 Not Found: /favicon.ico
+WARNING 2024-07-17 23:20:08,119 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:20:10,444 "GET /sessions/ HTTP/1.1" 200 16169
+INFO 2024-07-17 23:22:47,610 "GET /sessions/ HTTP/1.1" 200 16163
+INFO 2024-07-17 23:22:47,630 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:22:47,631 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:22:47,637 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:22:47,640 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:22:47,645 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:22:47,647 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:22:47,649 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:22:47,654 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:22:47,655 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:22:47,655 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:22:47,659 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:22:47,661 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:22:47,661 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:22:47,663 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:22:47,665 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:22:47,673 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:22:47,684 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:22:48,389 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-17 23:22:48,390 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-17 23:22:49,544 Not Found: /favicon.ico
+WARNING 2024-07-17 23:22:49,545 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:22:53,389 "GET /sessions/create/ HTTP/1.1" 200 16511
+INFO 2024-07-17 23:23:23,376 "GET /sessions/create/ HTTP/1.1" 200 16508
+INFO 2024-07-17 23:23:23,399 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:23:23,405 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:23:23,407 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:23:23,407 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:23:23,407 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:23:23,415 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:23:23,417 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:23:23,418 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:23:23,420 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:23:23,424 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:23:23,429 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:23:23,430 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:23:23,431 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:23:23,432 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:23:23,434 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:23:23,442 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:23:23,451 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:23:24,204 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 23:23:24,206 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 23:23:25,207 Not Found: /favicon.ico
+WARNING 2024-07-17 23:23:25,208 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:23:48,446 "POST /sessions/create/ HTTP/1.1" 302 0
+INFO 2024-07-17 23:23:48,474 "GET /session/list/ HTTP/1.1" 200 16892
+INFO 2024-07-17 23:24:29,904 "GET /session/list/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:24:30,529 "GET /session/list/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:24:31,808 "GET /sessions/1/delete/ HTTP/1.1" 200 16558
+INFO 2024-07-17 23:24:34,366 "GET /sessions/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:24:37,417 "GET /sessions/1/delete/ HTTP/1.1" 200 16558
+INFO 2024-07-17 23:24:38,263 "POST /sessions/1/delete/ HTTP/1.1" 302 0
+INFO 2024-07-17 23:24:38,283 "GET /session/list/ HTTP/1.1" 200 16163
+INFO 2024-07-17 23:24:39,533 "GET /sessions/create/ HTTP/1.1" 200 16508
+INFO 2024-07-17 23:24:42,181 "POST /sessions/create/ HTTP/1.1" 302 0
+INFO 2024-07-17 23:24:42,203 "GET /session/list/ HTTP/1.1" 200 16892
+INFO 2024-07-17 23:24:43,696 "GET /sessions/2/update/ HTTP/1.1" 200 16579
+INFO 2024-07-17 23:25:32,837 "GET /sessions/2/update/ HTTP/1.1" 200 16576
+INFO 2024-07-17 23:25:34,522 "GET /sessions/2/update/ HTTP/1.1" 200 16576
+INFO 2024-07-17 23:25:34,542 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:25:34,543 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:25:34,550 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:25:34,553 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:25:34,553 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:25:34,559 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:25:34,560 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:25:34,562 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:25:34,568 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:25:34,568 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:25:34,569 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:25:34,570 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:25:34,572 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:25:34,576 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:25:34,576 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:25:34,585 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:25:34,594 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:25:35,343 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-17 23:25:35,343 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-17 23:25:36,251 Not Found: /favicon.ico
+WARNING 2024-07-17 23:25:36,252 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:25:36,688 "GET /sessions/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:25:37,869 "GET /sessions/2/update/ HTTP/1.1" 200 16576
+INFO 2024-07-17 23:25:49,337 "POST /sessions/2/update/ HTTP/1.1" 302 0
+INFO 2024-07-17 23:25:49,360 "GET /session/list/ HTTP/1.1" 200 16895
+INFO 2024-07-17 23:25:50,660 "GET /sessions/2/update/ HTTP/1.1" 200 16576
+INFO 2024-07-17 23:25:51,317 "GET /sessions/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:25:55,626 "GET /costschool/ HTTP/1.1" 200 16371
+INFO 2024-07-17 23:26:07,318 "GET /costschool/create/ HTTP/1.1" 200 16638

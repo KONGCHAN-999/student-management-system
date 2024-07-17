@@ -82,6 +82,16 @@ class Subject(models.Model):
     def __str__(self):
         return self.name
 
+class Session(models.Model):
+    """Session"""
+
+    name = models.CharField(max_length=200, unique=True)
+
+    class Meta:
+        ordering = ["name"]
+
+    def __str__(self):
+        return self.name
 
 class StudentClass(models.Model):
     name = models.CharField(max_length=200, unique=True)

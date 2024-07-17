@@ -24,6 +24,7 @@ from .models import (
     Subject,
     Year,
     CostSchool,
+    Session,
 )
 
 
@@ -205,6 +206,45 @@ class YearDeleteView(LoginRequiredMixin, DeleteView):
     model = Year
     template_name = 'years/year_confirm_delete.html'
     success_url = reverse_lazy('year-list')
+
+
+#Session
+
+class SessionListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
+    model = Session
+    template_name = "sessions/session_list.html"
+    context_object_name = 'sessions'
+    fields = '__all__'
+
+class SessionCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
+    model = Session
+    template_name = "sessions/session_form.html"
+    success_url = reverse_lazy("sessions")
+    success_message = "ເພີ່ມຂໍ້ມູນສົກຮຽນສຳເລັດ"
+    fields = '__all__'
+
+class SessionUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
+    model = Session
+    fields = '__all__'
+    success_url = reverse_lazy("sessions")
+    success_message = "ອັບເດດຂໍ້ມູນສົກຮຽນສຳເລັດ"
+    template_name = "sessions/session_update_form.html"
+
+
+class SessionDeleteView(LoginRequiredMixin, DeleteView):
+    model = Session
+    success_url = reverse_lazy("sessions")
+    template_name = "sessions/session_confirm_delete.html"
+    success_message = "ລົບຂໍ້ມູນສົກຮຽນສຳເລັດ"
+
+    def delete(self, request, *args, **kwargs):
+        obj = self.get_object()
+        print(obj.name)
+        messages.success(self.request, self.success_message.format(obj.name))
+        return super(SessionDeleteView, self).delete(request, *args, **kwargs)
+
+
+
 
 #Classes
 

@@ -39,6 +39,12 @@ urlpatterns = [
     path('term/update/<int:pk>/', views.TermUpdateView.as_view(), name='academic_term_update'),
     path('term/delete/<int:pk>/', views.TermDeleteView.as_view(), name='academic_term_delete'),
     
+    path('sessions/', views.SessionListView.as_view(), name='session-list'),
+    path('sessions/create/', views.SessionCreateView.as_view(), name='session-create'),
+    path('sessions/<int:pk>/update/', views.SessionUpdateView.as_view(), name='session-update'),
+    path('sessions/<int:pk>/delete/', views.SessionDeleteView.as_view(), name='session-delete'),
+    
+    
     path("class/list/", ClassListView.as_view(), name="classes"),
     path("class/create/", ClassCreateView.as_view(), name="class-create"),
     path("class/<int:pk>/update/", ClassUpdateView.as_view(), name="class-update"),

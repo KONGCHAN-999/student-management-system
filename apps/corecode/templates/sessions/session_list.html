@@ -1,0 +1,36 @@
+{% extends 'base.html' %} {% load widget_tweaks %} {% block title %}
+ຂໍ້ມູນສົກຮຽນ {% endblock title %} 
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'session-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ສົກຮຽນ</a>
+{% endblock breadcrumb %}
+{% block content %}
+<div class="row">
+  <div class="col-sm-12">
+    <table class="table table-bordered">
+      <thead class="thead-light">
+        <tr>
+          <th>ລຳດັບ</th>
+          <th>ສົກຮຽນ</th>
+          <th>ຈັດການ</th>
+      </thead>
+      <tbody>
+        {% for object in object_list %}
+        <tr>
+          <td>{{ forloop.counter }}</td>
+          <td>{{ object.name }}</td>
+          <td>
+            <a href="{% url 'session-update' object.id %}" class="btn-primary" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"
+              ><i class="fa fa-edit"></i> ແກ້ໄຂ</a
+            >
+            <a href="{% url 'session-delete' object.id %}" class="btn-danger" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
+              
+              <i class='bx bx-trash-alt'></i> ລົບສົກຮຽນ</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock content %}

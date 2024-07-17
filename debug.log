@@ -19445,3 +19445,650 @@ INFO 2024-07-17 23:25:50,660 "GET /sessions/2/update/ HTTP/1.1" 200 16576
 INFO 2024-07-17 23:25:51,317 "GET /sessions/ HTTP/1.1" 200 16708
 INFO 2024-07-17 23:25:55,626 "GET /costschool/ HTTP/1.1" 200 16371
 INFO 2024-07-17 23:26:07,318 "GET /costschool/create/ HTTP/1.1" 200 16638
+INFO 2024-07-17 23:27:46,741 "GET /subject/list/ HTTP/1.1" 200 16839
+INFO 2024-07-17 23:27:54,817 "GET /subject/list/ HTTP/1.1" 200 16839
+INFO 2024-07-17 23:27:57,619 "GET /term/ HTTP/1.1" 200 16923
+INFO 2024-07-17 23:28:00,165 "GET /sessions/ HTTP/1.1" 200 16708
+INFO 2024-07-17 23:28:03,386 "GET /class/list/ HTTP/1.1" 200 16816
+ERROR 2024-07-17 23:32:38,248 Internal Server Error: /class/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 228, in do_block
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'title' appears more than once
+ERROR 2024-07-17 23:32:38,253 "GET /class/list/ HTTP/1.1" 500 204758
+WARNING 2024-07-17 23:32:38,373 Not Found: /favicon.ico
+WARNING 2024-07-17 23:32:38,373 "GET /favicon.ico HTTP/1.1" 404 8640
+ERROR 2024-07-17 23:33:04,268 Internal Server Error: /class/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 228, in do_block
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'title' appears more than once
+ERROR 2024-07-17 23:33:04,270 "GET /class/list/ HTTP/1.1" 500 204630
+ERROR 2024-07-17 23:33:06,612 Internal Server Error: /class/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 228, in do_block
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'title' appears more than once
+ERROR 2024-07-17 23:33:06,614 "GET /class/list/ HTTP/1.1" 500 204758
+WARNING 2024-07-17 23:33:06,717 Not Found: /favicon.ico
+WARNING 2024-07-17 23:33:06,718 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:33:36,869 "GET /class/list/ HTTP/1.1" 200 16816
+INFO 2024-07-17 23:33:36,889 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:33:36,891 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:33:36,901 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:33:36,901 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:33:36,902 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:33:36,909 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:33:36,913 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:33:36,914 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:33:36,919 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:33:36,920 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:33:36,921 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:33:36,923 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:33:36,924 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:33:36,928 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:33:36,928 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:33:36,935 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:33:36,949 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:33:37,748 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 23:33:37,751 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 23:33:38,911 Not Found: /favicon.ico
+WARNING 2024-07-17 23:33:38,911 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:33:41,642 "GET /costschool/ HTTP/1.1" 200 16262
+INFO 2024-07-17 23:33:45,710 "GET /class/create/ HTTP/1.1" 200 17018
+INFO 2024-07-17 23:34:05,913 "GET /costschool/ HTTP/1.1" 200 16267
+INFO 2024-07-17 23:34:05,933 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:34:05,938 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:34:05,943 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:34:05,944 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:34:05,948 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:34:05,949 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:34:05,953 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:34:05,956 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:34:05,958 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:34:05,960 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:34:05,962 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:34:05,964 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:34:05,968 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:34:05,968 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:34:05,969 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:34:05,977 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:34:05,989 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:34:06,836 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-17 23:34:06,837 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-17 23:34:07,509 Not Found: /favicon.ico
+WARNING 2024-07-17 23:34:07,510 "GET /favicon.ico HTTP/1.1" 404 8640
+INFO 2024-07-17 23:34:08,135 "GET /costschool/create/ HTTP/1.1" 200 16638
+INFO 2024-07-17 23:35:19,095 "GET /costschool/ HTTP/1.1" 200 16267
+INFO 2024-07-17 23:35:20,651 "GET /costschool/create/ HTTP/1.1" 200 16905
+INFO 2024-07-17 23:35:38,166 "GET /class/list/ HTTP/1.1" 200 16816
+INFO 2024-07-17 23:35:42,590 "GET /costschool/ HTTP/1.1" 200 16267
+INFO 2024-07-17 23:35:46,488 "GET /costschool/create/ HTTP/1.1" 200 16905
+INFO 2024-07-17 23:37:45,837 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 23:37:46,765 Watching for file changes with StatReloader
+INFO 2024-07-17 23:39:07,957 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 23:39:08,837 Watching for file changes with StatReloader
+INFO 2024-07-17 23:41:05,690 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 23:41:06,724 Watching for file changes with StatReloader
+INFO 2024-07-17 23:42:05,711 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-17 23:42:06,580 Watching for file changes with StatReloader
+INFO 2024-07-17 23:42:10,849 "GET /costschool/create/ HTTP/1.1" 200 16902
+INFO 2024-07-17 23:42:11,209 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:42:11,212 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:42:11,212 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:42:11,216 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:42:11,217 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:42:11,220 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:42:11,221 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:42:11,225 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:42:11,225 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:42:11,228 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:42:11,236 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:42:11,239 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:42:11,240 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:42:11,240 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:42:11,242 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:42:11,252 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:42:11,261 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:42:11,872 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 23:42:11,875 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 23:42:12,850 Not Found: /favicon.ico
+WARNING 2024-07-17 23:42:12,850 "GET /favicon.ico HTTP/1.1" 404 8640
+WARNING 2024-07-17 23:42:15,491 Method Not Allowed (GET): /accounts/logout/
+WARNING 2024-07-17 23:42:15,503 Method Not Allowed: /accounts/logout/
+WARNING 2024-07-17 23:42:15,503 "GET /accounts/logout/ HTTP/1.1" 405 0
+WARNING 2024-07-17 23:47:47,816 Method Not Allowed (GET): /accounts/logout/
+WARNING 2024-07-17 23:47:47,827 Method Not Allowed: /accounts/logout/
+WARNING 2024-07-17 23:47:47,827 "GET /accounts/logout/ HTTP/1.1" 405 0
+INFO 2024-07-17 23:56:49,211 C:\Users\K\Documents\GitHub\student-management-system\school_app\urls.py changed, reloading.
+INFO 2024-07-17 23:56:50,189 Watching for file changes with StatReloader
+INFO 2024-07-17 23:57:04,322 C:\Users\K\Documents\GitHub\student-management-system\school_app\urls.py changed, reloading.
+INFO 2024-07-17 23:57:05,191 Watching for file changes with StatReloader
+INFO 2024-07-17 23:57:09,406 "GET /costschool/create/ HTTP/1.1" 200 16893
+INFO 2024-07-17 23:57:09,759 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:57:09,762 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:57:09,767 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:57:09,767 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:57:09,772 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:57:09,778 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:57:09,779 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:57:09,779 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:57:09,780 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:57:09,784 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:57:09,789 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:57:09,790 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:57:09,791 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:57:09,794 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:57:09,795 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:57:09,806 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:57:09,814 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:57:10,449 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-17 23:57:10,450 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+WARNING 2024-07-17 23:57:11,860 Method Not Allowed (GET): /logout/
+WARNING 2024-07-17 23:57:11,870 Method Not Allowed: /logout/
+WARNING 2024-07-17 23:57:11,870 "GET /logout/ HTTP/1.1" 405 0
+INFO 2024-07-17 23:58:14,026 C:\Users\K\Documents\GitHub\student-management-system\school_app\settings.py changed, reloading.
+INFO 2024-07-17 23:58:15,060 Watching for file changes with StatReloader
+INFO 2024-07-17 23:58:28,547 "GET /costschool/create/ HTTP/1.1" 200 16893
+INFO 2024-07-17 23:58:28,891 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-17 23:58:28,894 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-17 23:58:28,896 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-17 23:58:28,900 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-17 23:58:28,901 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-17 23:58:28,906 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-17 23:58:28,910 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-17 23:58:28,913 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-17 23:58:28,915 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-17 23:58:28,916 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-17 23:58:28,916 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-17 23:58:28,921 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-17 23:58:28,923 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-17 23:58:28,924 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-17 23:58:28,924 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-17 23:58:28,935 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-17 23:58:28,944 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-17 23:58:29,147 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-17 23:58:29,150 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-17 23:58:30,632 Not Found: /favicon.ico
+WARNING 2024-07-17 23:58:30,633 "GET /favicon.ico HTTP/1.1" 404 8762
+WARNING 2024-07-17 23:58:32,152 Method Not Allowed (GET): /logout/
+WARNING 2024-07-17 23:58:32,163 Method Not Allowed: /logout/
+WARNING 2024-07-17 23:58:32,163 "GET /logout/ HTTP/1.1" 405 0
+INFO 2024-07-17 23:59:01,126 "GET / HTTP/1.1" 200 16949
+INFO 2024-07-17 23:59:12,706 Watching for file changes with StatReloader
+INFO 2024-07-17 23:59:13,876 "GET / HTTP/1.1" 200 16949
+WARNING 2024-07-17 23:59:16,185 Method Not Allowed (GET): /logout/
+WARNING 2024-07-17 23:59:16,196 Method Not Allowed: /logout/
+WARNING 2024-07-17 23:59:16,197 "GET /logout/ HTTP/1.1" 405 0
+INFO 2024-07-17 23:59:47,741 Watching for file changes with StatReloader
+INFO 2024-07-17 23:59:49,145 "GET / HTTP/1.1" 200 16949
+INFO 2024-07-17 23:59:52,479 "GET / HTTP/1.1" 200 16949
+WARNING 2024-07-17 23:59:54,559 Method Not Allowed (GET): /logout/
+WARNING 2024-07-17 23:59:54,570 Method Not Allowed: /logout/
+WARNING 2024-07-17 23:59:54,571 "GET /logout/ HTTP/1.1" 405 0
+INFO 2024-07-18 00:06:26,113 "GET /sessions/ HTTP/1.1" 200 16699
+INFO 2024-07-18 00:06:30,021 "GET /costschool/ HTTP/1.1" 200 16258
+INFO 2024-07-18 00:06:31,125 "GET /costschool/create/ HTTP/1.1" 200 16893
+INFO 2024-07-18 00:06:36,849 "GET /costschool/ HTTP/1.1" 200 16258
+INFO 2024-07-18 00:09:50,581 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:09:51,364 Watching for file changes with StatReloader
+INFO 2024-07-18 00:10:10,783 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:10:11,702 Watching for file changes with StatReloader
+INFO 2024-07-18 00:10:16,524 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\urls.py changed, reloading.
+INFO 2024-07-18 00:10:17,403 Watching for file changes with StatReloader
+INFO 2024-07-18 00:10:42,133 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:10:42,977 Watching for file changes with StatReloader
+INFO 2024-07-18 00:15:54,314 "GET /costschool/ HTTP/1.1" 200 16258
+INFO 2024-07-18 00:15:55,913 "GET /costschool/create/ HTTP/1.1" 200 17048
+INFO 2024-07-18 00:16:02,511 "GET /costschool/ HTTP/1.1" 200 16258
+INFO 2024-07-18 00:16:59,765 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-18 00:17:00,731 Watching for file changes with StatReloader
+INFO 2024-07-18 00:17:25,136 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-18 00:17:26,062 Watching for file changes with StatReloader
+INFO 2024-07-18 00:17:38,232 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\models.py changed, reloading.
+INFO 2024-07-18 00:17:39,310 Watching for file changes with StatReloader
+INFO 2024-07-18 00:17:56,972 "GET /costschool/ HTTP/1.1" 200 16258
+INFO 2024-07-18 00:17:57,320 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:17:57,323 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:17:57,325 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:17:57,328 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:17:57,328 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:17:57,332 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:17:57,333 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:17:57,341 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:17:57,341 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:17:57,342 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:17:57,347 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:17:57,348 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:17:57,350 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:17:57,351 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:17:57,353 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:17:57,364 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:17:57,373 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:17:58,366 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-18 00:17:58,366 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:17:59,924 "GET /costschool/create/ HTTP/1.1" 200 17048
+WARNING 2024-07-18 00:18:00,200 Not Found: /favicon.ico
+WARNING 2024-07-18 00:18:00,201 "GET /favicon.ico HTTP/1.1" 404 8563
+ERROR 2024-07-18 00:18:02,268 Internal Server Error: /costschool/create/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 123, in get_success_url
+    url = self.object.get_absolute_url()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CostSchool2' object has no attribute 'get_absolute_url'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 182, in post
+    return super().post(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 151, in post
+    return self.form_valid(form)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 134, in form_valid
+    return super().form_valid(form)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 63, in form_valid
+    return HttpResponseRedirect(self.get_success_url())
+                                ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 125, in get_success_url
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: No URL to redirect to.  Either provide a url or define a get_absolute_url method on the Model.
+ERROR 2024-07-18 00:18:02,270 "POST /costschool/create/ HTTP/1.1" 500 102228
+INFO 2024-07-18 00:18:11,113 "GET /costschool/ HTTP/1.1" 200 16817
+INFO 2024-07-18 00:18:15,088 "GET /costschool/ HTTP/1.1" 200 16817
+INFO 2024-07-18 00:18:32,258 "GET /costschool/ HTTP/1.1" 200 16817
+INFO 2024-07-18 00:18:32,286 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:18:32,288 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:18:32,294 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:18:32,294 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:18:32,296 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:18:32,303 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:18:32,305 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:18:32,307 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:18:32,312 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:18:32,313 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:18:32,313 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:18:32,314 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:18:32,314 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:18:32,321 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:18:32,322 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:18:32,327 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:18:32,341 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:18:32,999 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:18:33,000 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-18 00:18:33,901 Not Found: /favicon.ico
+WARNING 2024-07-18 00:18:33,902 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-18 00:18:41,835 "GET /sessions/ HTTP/1.1" 200 16699
+INFO 2024-07-18 00:18:47,994 "GET /costschool/ HTTP/1.1" 200 16817
+INFO 2024-07-18 00:19:40,039 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:19:40,818 Watching for file changes with StatReloader
+INFO 2024-07-18 00:19:58,039 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:19:59,062 Watching for file changes with StatReloader
+INFO 2024-07-18 00:20:01,312 "GET /costschool/ HTTP/1.1" 200 16817
+INFO 2024-07-18 00:20:01,681 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:20:01,683 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:20:01,686 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:20:01,688 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:20:01,692 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:20:01,695 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:20:01,698 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:20:01,701 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:20:01,702 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:20:01,705 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:20:01,707 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:20:01,712 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:20:01,716 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:20:01,720 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:20:01,722 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:20:01,735 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:20:01,737 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:20:02,095 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:20:02,098 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-18 00:20:03,169 "GET /costschool/create/ HTTP/1.1" 200 17048
+WARNING 2024-07-18 00:20:03,430 Not Found: /favicon.ico
+WARNING 2024-07-18 00:20:03,431 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-18 00:20:09,032 "POST /costschool/create/ HTTP/1.1" 302 0
+INFO 2024-07-18 00:20:09,055 "GET /costschool/ HTTP/1.1" 200 17376
+INFO 2024-07-18 00:21:30,754 "GET /costschool/ HTTP/1.1" 200 17404
+INFO 2024-07-18 00:21:30,776 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:21:30,776 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:21:30,782 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:21:30,782 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:21:30,783 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:21:30,796 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:21:30,797 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:21:30,798 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:21:30,802 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:21:30,805 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:21:30,809 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:21:30,810 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:21:30,811 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:21:30,812 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:21:30,813 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:21:30,814 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:21:30,828 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:21:31,643 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:21:31,644 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-18 00:21:33,144 Not Found: /favicon.ico
+WARNING 2024-07-18 00:21:33,145 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-18 00:21:35,693 "GET /costschool/create/ HTTP/1.1" 200 17048
+INFO 2024-07-18 00:21:36,909 "GET /costschool/ HTTP/1.1" 200 17404
+INFO 2024-07-18 00:21:43,320 "GET /costschool/2/delete/ HTTP/1.1" 200 16087
+INFO 2024-07-18 00:21:44,451 "GET /costschool/ HTTP/1.1" 200 17404
+INFO 2024-07-18 00:22:42,913 "GET /costschool/ HTTP/1.1" 200 17404
+INFO 2024-07-18 00:22:42,933 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:22:42,937 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:22:42,941 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:22:42,942 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:22:42,943 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:22:42,950 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:22:42,951 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:22:42,954 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:22:42,959 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:22:42,959 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:22:42,960 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:22:42,962 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:22:42,963 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:22:42,968 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:22:42,968 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:22:42,974 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:22:42,986 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:22:43,973 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:22:43,974 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-18 00:22:44,883 "GET /costschool/2/delete/ HTTP/1.1" 200 16557
+WARNING 2024-07-18 00:22:45,120 Not Found: /favicon.ico
+WARNING 2024-07-18 00:22:45,120 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-18 00:22:46,613 "POST /costschool/2/delete/ HTTP/1.1" 302 0
+INFO 2024-07-18 00:22:46,636 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:22:48,042 "GET /costschool/1/delete/ HTTP/1.1" 200 16557
+INFO 2024-07-18 00:22:49,001 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:22:49,946 "GET /costschool/1/delete/ HTTP/1.1" 200 16557
+INFO 2024-07-18 00:22:50,709 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:22:52,802 "GET /costschool/1/delete/ HTTP/1.1" 200 16557
+INFO 2024-07-18 00:22:53,691 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:22:54,593 "GET /costschool/1/update/ HTTP/1.1" 200 17073
+INFO 2024-07-18 00:22:58,287 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:23:50,290 C:\Users\K\Documents\GitHub\student-management-system\apps\corecode\views.py changed, reloading.
+INFO 2024-07-18 00:23:51,165 Watching for file changes with StatReloader
+INFO 2024-07-18 00:24:48,767 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:24:50,086 "GET /costschool/1/update/ HTTP/1.1" 200 17028
+INFO 2024-07-18 00:24:52,858 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:25:20,704 "GET /costschool/1/update/ HTTP/1.1" 200 17028
+INFO 2024-07-18 00:25:24,246 "GET /costschool/ HTTP/1.1" 200 16831
+INFO 2024-07-18 00:25:39,088 "GET /class/list/ HTTP/1.1" 200 16807
+ERROR 2024-07-18 00:25:57,141 Internal Server Error: /class/list/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 479, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\urls\resolvers.py", line 851, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for '#' not found. '#' is not a valid view function or pattern name.
+ERROR 2024-07-18 00:25:57,145 "GET /class/list/ HTTP/1.1" 500 152355
+INFO 2024-07-18 00:26:07,857 "GET /class/list/ HTTP/1.1" 200 16796
+INFO 2024-07-18 00:26:08,261 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-18 00:26:08,264 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-18 00:26:08,279 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-18 00:26:08,282 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-18 00:26:08,282 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-18 00:26:08,290 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-18 00:26:08,301 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-18 00:26:08,303 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-18 00:26:08,303 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-18 00:26:08,304 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-18 00:26:08,304 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-18 00:26:08,310 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-18 00:26:08,311 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-18 00:26:08,316 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-18 00:26:08,316 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-18 00:26:08,319 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-18 00:26:08,336 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+INFO 2024-07-18 00:26:09,267 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-18 00:26:09,270 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+WARNING 2024-07-18 00:26:10,113 Not Found: /favicon.ico
+WARNING 2024-07-18 00:26:10,113 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-18 00:26:11,527 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-18 00:26:18,107 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-18 00:26:19,943 "GET /finance/register/new/ HTTP/1.1" 200 19233

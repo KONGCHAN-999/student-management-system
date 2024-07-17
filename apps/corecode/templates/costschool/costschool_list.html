@@ -1,47 +1,45 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %} {% load widget_tweaks %} 
 
-{% block title %}ຂໍ້ມູນຄ່າຮຽນ{% endblock title %}
+{% block title %}
+    ຂໍ້ມູນຄ່າຮຽນ 
+{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'costschool-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ຄ່າຮຽນ</a>
+<a class="btn btn-primary" href="{% url 'costschool-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ຂໍ້ມູນຄ່າຮຽນ</a>
 {% endblock breadcrumb %}
 
 {% block content %}
-<div class="table-responsive">
-    <table id="costschooltable" class="table table-bordered table-hover">
-        <thead class="thead-light">
-            <tr>
-                <th>ລຳດັບ</th>
-                <th>ຄ່າຮຽນ</th>
-                <th>ສົກຮຽນ</th>
-                <th>ຊັ້ນຮຽນ</th>
-                <th>ຈັດການ</th>
-            </tr>
-        </thead>
-        <tbody>
-            {% for costschool in costschools %}
-            <tr>
-                <td>{{ forloop.counter }}</td>
-                <td>{{ costschool.cost }}</td>
-                <td>{{ costschool.academicSession }}</td>
-                <td>{{ costschool.year_level }}</td>
-                <td>
-                    {% if costschool.id %}
-                    <a href="{% url 'costschool-update' costschool.id %}" class="btn btn-sm btn-info">ແກ້ໄຂ</a>
-                    <a href="{% url 'costschool-delete' costschool.id %}" class="btn btn-sm btn-danger">ລຶບ</a>
-                    {% else %}
-                    <span class="text-danger">ID ບໍ່ຖືກຕ້ອງ</span>
-                    {% endif %}
-                </td>
-            </tr>
-            {% endfor %}
-        </tbody>
-    </table>
-</div>
-{% endblock content %}
+<div class="row">
+  <div class="col-sm-12">
+    <table class="table table-bordered">
+      <thead class="thead-light">
+        <tr>
+          <th>ລຳດັບ</th>
+          <th>ຄ່າຮຽນ</th>
+          <th>ສົກຮຽນ</th>
+          <th>ຊັ້ນຮຽນ</th>
+          <th>ຈັດການ</th>
+      </thead>
+      <tbody>
+        {% for object in object_list %}
+        <tr>
+          <td>{{ forloop.counter }}</td>
+          <td>{{ object.cost }}</td>
+          <td>{{ object.Session }}</td>
+          <td>{{ object.year }}</td>
+          <td>
+            <a href="{% url 'costschool-update' object.id %}" class="btn-primary"
+              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"><i class="fa fa-edit"></i> ແກ້ໄຂ</a>
+            <a href="{% url 'costschool-delete' object.id %}" class="btn-danger"
+              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
 
-{% block morejs %}
-<script>
-    $('#costschooltable').DataTable();
-</script>
-{% endblock morejs %}
+              <i class='bx bx-trash-alt'></i> ລົບ</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock content %}

@@ -126,3 +126,20 @@ class CostSchool(models.Model):
 
     def get_absolute_url(self):
         return reverse('costschool-detail', kwargs={'pk': self.pk})
+    
+
+class CostSchool2(models.Model):
+    cost = models.CharField(max_length=255)
+    Session = models.ForeignKey(
+        Session, on_delete=models.CASCADE, verbose_name="Session"
+    )
+    year = models.ForeignKey(
+        Year, on_delete=models.CASCADE, verbose_name="Year"
+    )
+
+    class Meta:
+        ordering = ["cost"]
+
+    def __str__(self):
+        return f"{self.cost}"
+    

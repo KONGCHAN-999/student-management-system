@@ -25,6 +25,7 @@ from .models import (
     Year,
     CostSchool,
     Session,
+    CostSchool2
 )
 
 
@@ -285,27 +286,27 @@ class ClassDeleteView(LoginRequiredMixin, DeleteView):
 
 
 #Cost
-
 class CostSchoolListView(ListView):
-    model = CostSchool
+    model = CostSchool2
     template_name = 'costschool/costschool_list.html'
     context_object_name = 'costschools'
-
-class CostSchoolDetailView(DetailView):
-    model = CostSchool
-    template_name = 'costschool/costschool_detail.html'
+    fields = '__all__'
 
 class CostSchoolCreateView(CreateView):
-    model = CostSchool
+    model = CostSchool2
     fields = '__all__'
     template_name = 'costschool/costschool_form.html'
-
+    success_message = "ເພີ່ມຂໍ້ມູນຄ່າຮຽນສຳເລັດ"
+    success_url = reverse_lazy("costschool-list")
+    fields = '__all__'
+    
 class CostSchoolUpdateView(UpdateView):
-    model = CostSchool
+    model = CostSchool2
+    template_name = 'costschool/costschool_update_form.html'
+    success_message = "ອັບເດດຂໍ້ມູນຄ່າຮຽນສຳເລັດ"
     fields = '__all__'
-    template_name = 'costschool/costschool_form.html'
 
 class CostSchoolDeleteView(DeleteView):
-    model = CostSchool
+    model = CostSchool2
     template_name = 'costschool/costschool_confirm_delete.html'
     success_url = reverse_lazy('costschool-list')

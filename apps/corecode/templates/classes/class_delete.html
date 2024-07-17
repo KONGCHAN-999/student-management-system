@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}
+<div style="display: flex; justify-content: space-between;">
+    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
+        href="{% url 'classes' %}">
+        <i class='bx bx-chevron-left'></i>
+        ຍ້ອນກັບ</a>
+    <div style="font-size: 30px;">ຢືນຍັນການລົບ</div>
+    <div></div>
+</div>
+
+{% endblock title %}
+
+
+{% block content %}
+  <div class="card-body">
+    <form method="post">
+      {% csrf_token %}
+      <p>ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລົບ "{{ object.name }}"?</p>
+      <div class="form-group">
+        <button type="submit" class="btn btn-danger">ແມ່ນແລ້ວ, ລົບ</button>
+        <a href="{% url 'classes' %}" class="btn btn-secondary">ຍົກເລີກ</a>
+      </div>
+    </form>
+  </div>
+{% endblock content %}

@@ -227,14 +227,14 @@ class ClassUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     fields = '__all__'
     success_url = reverse_lazy("classes")
     success_message = "ອັບເດດຂໍ້ມູນຫ້ອງຮຽນສຳເລັດ"
-    template_name = "corecode/mgt_form.html"
+    template_name = "classes/class_update_form.html"
 
 
 class ClassDeleteView(LoginRequiredMixin, DeleteView):
     model = StudentClass
     success_url = reverse_lazy("classes")
-    template_name = "corecode/core_confirm_delete.html"
-    success_message = "The class {} has been deleted with all its attached content"
+    template_name = "classes/class_delete.html"
+    success_message = "ລົບຂໍ້ມູນຫ້ອງຮຽນສຳເລັດ"
 
     def delete(self, request, *args, **kwargs):
         obj = self.get_object()

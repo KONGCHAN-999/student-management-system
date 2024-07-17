@@ -1,7 +1,7 @@
 {% extends 'base.html' %} {% load widget_tweaks %} {% block title %}
-ຂໍ້ມູນຫ້ອງຮຽນ {% endblock title %} 
+ຂໍ້ມູນຫ້ອງຮຽນ {% endblock title %}
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'year-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ຫ້ອງຮຽນ</a>
+<a class="btn btn-primary" href="{% url 'class-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ຫ້ອງຮຽນ</a>
 {% endblock breadcrumb %}
 {% block content %}
 <div class="row">
@@ -23,11 +23,11 @@
           <td>{{ object.contain }}</td>
           <td>{{ object.year }}</td>
           <td>
-            <a href="{% url 'year-update' object.id %}" class="btn-primary" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"
-              ><i class="fa fa-edit"></i> ແກ້ໄຂ</a
-            >
-            <a href="{% url 'year-delete' object.id %}" class="btn-danger" style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
-              
+            <a href="{% url 'year-update' object.id %}" class="btn-primary"
+              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"><i class="fa fa-edit"></i> ແກ້ໄຂ</a>
+            <a href="{% url 'year-delete' object.id %}" class="btn-danger"
+              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
+
               <i class='bx bx-trash-alt'></i> ລົບຫ້ອງຮຽນ</a>
           </td>
         </tr>

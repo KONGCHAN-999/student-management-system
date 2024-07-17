@@ -213,20 +213,20 @@ class ClassListView(LoginRequiredMixin, SuccessMessageMixin, ListView):
     model = StudentClass
     template_name = "classes/class_list.html"
     context_object_name = 'classes'
+    fields = '__all__'
 
 class ClassCreateView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
     model = StudentClass
-    form_class = StudentClassForm
-    template_name = "corecode/mgt_form.html"
+    template_name = "classes/class_form.html"
     success_url = reverse_lazy("classes")
-    success_message = "New class successfully added"
-
+    success_message = "ເພີ່ມຂໍ້ມູນຫ້ອງຮຽນສຳເລັດ"
+    fields = '__all__'
 
 class ClassUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     model = StudentClass
-    fields = ["name"]
+    fields = '__all__'
     success_url = reverse_lazy("classes")
-    success_message = "class successfully updated."
+    success_message = "ອັບເດດຂໍ້ມູນຫ້ອງຮຽນສຳເລັດ"
     template_name = "corecode/mgt_form.html"
 
 

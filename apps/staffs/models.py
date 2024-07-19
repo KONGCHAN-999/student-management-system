@@ -2,7 +2,6 @@ from django.core.validators import RegexValidator, EmailValidator
 from django.db import models
 from django.urls import reverse
 from django.utils import timezone
-from apps.students.models import Teacher
 
 
 class Staff(models.Model):

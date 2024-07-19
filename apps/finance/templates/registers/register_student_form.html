@@ -1,79 +1,77 @@
-{% extends 'base.html' %}
-{% load widget_tweaks %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <script>
+        function fetchStudentData() {
+            const studentCode = document.getElementById('studentcode').value;
+            if (studentCode) {
+                fetch(`/api/get_student/?studentcode=${studentCode}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.error) {
+                            alert(data.error);
+                        } else {
+                            document.getElementById('gender').value = data.gender;
+                            document.getElementById('studentname').value = data.studentname;
+                            document.getElementById('studentsurname').value = data.studentsurname;
+                            document.getElementById('date_of_birth').value = data.date_of_birth;
+                            document.getElementById('age').value = data.age;
+                            document.getElementById('tel').value = data.tel;
+                            document.getElementById('email').value = data.email;
+                            document.getElementById('ethnic').value = data.ethnic;
+                            document.getElementById('village').value = data.village;
+                            document.getElementById('district').value = data.district;
+                            document.getElementById('country').value = data.country;
+                        }
+                    })
+                    .catch(error => console.error('Error:', error));
+            }
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <label for="studentcode">ລະຫັດນັກສືກສາ:</label>
+        <input type="text" id="studentcode" name="studentcode" onblur="fetchStudentData()">
+        
+        <label for="gender">ກຸ່ມເພດ:</label>
+        <select id="gender" name="gender">
+            <option value="male">ຊາຍ</option>
+            <option value="female">ຍິງ</option>
+        </select>
 
-{% block title %}
-<div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
-        href="{% url 'register_student_list' %}">
-        <i class='bx bx-chevron-left'></i>
-        ຍ້ອນກັບ</a>
-    <div>ລົງທະບຽນນັກສືກສາ</div>
-    <div></div>
-</div>
-{% endblock title %}
+        <label for="studentname">ຊື່:</label>
+        <input type="text" id="studentname" name="studentname">
 
-{% block content %}
-<div class="container mt-4">
-    <form method="post" enctype="multipart/form-data">
-        {% csrf_token %}
+        <label for="studentsurname">ນາມສະກຸນ:</label>
+        <input type="text" id="studentsurname" name="studentsurname">
 
-        <div class="form-group">
-            <label for="id_registercode">ເລກທີລົງທະບຽນ:</label>
-            {% render_field form.registercode class="form-control" %}
-            {% for error in form.registercode.errors %}
-            <div class="invalid-feedback">This field is required.</div>
-            {% endfor %}
-        </div>
+        <label for="date_of_birth">ວັນເກີດ:</label>
+        <input type="date" id="date_of_birth" name="date_of_birth">
 
-        <div class="form-group">
-            <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
-            {% render_field form.studentcode class="form-control" %}
-            {% for error in form.studentcode.errors %}
-            <div class="invalid-feedback">This field is required.</div>
-            {% endfor %}
-        </div>
+        <label for="age">ອາຍຸ:</label>
+        <input type="text" id="age" name="age">
 
-        <div class="form-group">
-            <label for="id_student">ນັກສຶກສາ:</label>
-            {% render_field form.student class="form-control" %}
-        </div>
+        <label for="tel">ເບີໂທ:</label>
+        <input type="text" id="tel" name="tel">
 
-        <div class="form-group">
-            <label for="id_term">ພາກຮຽນ:</label>
-            {% render_field form.term class="form-control" %}
-        </div>
+        <label for="email">ອີເມວ:</label>
+        <input type="email" id="email" name="email">
 
-        <div class="form-group">
-            <label for="id_session">ສົກຮຽນ:</label>
-            {% render_field form.session class="form-control" %}
-        </div>
+        <label for="ethnic">ຊົນເຜົ່າ:</label>
+        <input type="text" id="ethnic" name="ethnic">
 
-        <div class="form-group">
-            <label for="id_class_for">ຫ້ອງຮຽນ:</label>
-            {% render_field form.class_for class="form-control" %}
-        </div>
+        <label for="village">ບ້ານ:</label>
+        <input type="text" id="village" name="village">
 
-        <div class="form-group">
-            <label for="id_date_paid">ວັນທີລົງທະບຽນ:</label>
-            {% render_field form.date_paid class="form-control" %}
-        </div>
+        <label for="district">ເມືອງ:</label>
+        <input type="text" id="district" name="district">
 
-        <div class="form-group">
-            <label for="id_year">ປີ:</label>
-            {% render_field form.year class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_cost">ຄ່າຮຽນ:</label>
-            {% render_field form.cost class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_status">ສະຖານະຈ່າຍ:</label>
-            {% render_field form.status class="form-control" %}
-        </div>
-
-        <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
+        <label for="country">ປະເທດ:</label>
+        <input type="text" id="country" name="country">
     </form>
-</div>
-{% endblock content %}
+</body>
+</html>

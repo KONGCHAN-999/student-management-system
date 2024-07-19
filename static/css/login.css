@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@100..900&display=swap");
+
 * {
   font-family: "Noto Sans Lao", sans-serif;
   font-optical-sizing: auto;
@@ -36,4 +38,12 @@
 
 .color_bg:hover {
   background-color: rgba(32, 69, 190, 0.918);
+}
+
+
+.box_content_l p, .validate-input input, .color_bg{
+  font-family: "Noto Sans Lao", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }

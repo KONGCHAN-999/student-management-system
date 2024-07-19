@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="{% static 'dist/css/adminlte.min.css' %}">
 
   <!--Login Page Csss-->
-  <link rel="stylesheet" href="/static/css/login.css">
+  <link rel="stylesheet" href="{% static 'css/login.css' %}">
 
   <link rel="stylesheet" href="{% static 'dist/css/login-page.css' %}">
 
@@ -53,6 +53,7 @@
           {% endif %}
           {% endif %}
           </span>
+          
           <div class="wrap-input100 validate-input" data-validate="Valid email is required: ex@abc.xyz">
             <input class="input100" id="id_username" name="username" type="text" placeholder="ຊື່...">
             <span class="symbol-input100">

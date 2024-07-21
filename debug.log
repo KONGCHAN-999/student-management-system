@@ -20709,3 +20709,1077 @@ INFO 2024-07-19 11:02:40,469 Watching for file changes with StatReloader
 INFO 2024-07-19 11:02:44,250 "GET /finance/register/new/ HTTP/1.1" 200 3327
 WARNING 2024-07-19 11:03:48,755 Not Found: /api/get_student/
 WARNING 2024-07-19 11:03:48,756 "GET /api/get_student/?studentcode=st001 HTTP/1.1" 404 8596
+INFO 2024-07-20 11:33:10,801 Watching for file changes with StatReloader
+INFO 2024-07-20 11:33:26,135 "GET /admin/ HTTP/1.1" 302 0
+INFO 2024-07-20 11:33:26,283 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4158
+INFO 2024-07-20 11:33:26,409 "GET /static/admin/css/login.css HTTP/1.1" 200 958
+WARNING 2024-07-20 11:33:26,643 Not Found: /favicon.ico
+WARNING 2024-07-20 11:33:26,644 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-20 11:33:41,781 "GET / HTTP/1.1" 302 0
+INFO 2024-07-20 11:33:41,815 "GET /accounts/login/?next=/ HTTP/1.1" 200 3305
+INFO 2024-07-20 11:33:41,846 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,847 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,853 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,854 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,856 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,858 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,858 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,860 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,874 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,875 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,875 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,876 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,876 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,880 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:41,950 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,412 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-20 11:33:52,468 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 11:33:52,494 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,495 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,496 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,497 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,497 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,497 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-20 11:33:52,565 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-20 11:34:08,490 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 11:34:27,541 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 11:34:28,528 Watching for file changes with StatReloader
+INFO 2024-07-20 11:45:58,647 "GET /finance/register/new/ HTTP/1.1" 200 3327
+WARNING 2024-07-20 11:46:36,915 Not Found: /api/get_student/
+WARNING 2024-07-20 11:46:36,915 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+INFO 2024-07-20 11:47:13,597 "GET /student/students/ HTTP/1.1" 200 17234
+INFO 2024-07-20 12:24:50,060 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 12:24:51,089 Watching for file changes with StatReloader
+INFO 2024-07-20 12:25:13,709 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-20 12:25:14,708 Watching for file changes with StatReloader
+INFO 2024-07-20 12:25:53,912 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:25:55,037 Watching for file changes with StatReloader
+INFO 2024-07-20 12:26:35,324 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 12:26:36,336 Watching for file changes with StatReloader
+INFO 2024-07-20 12:27:21,738 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:27:22,575 Watching for file changes with StatReloader
+INFO 2024-07-20 12:29:02,333 "GET /student/students/ HTTP/1.1" 200 17234
+INFO 2024-07-20 12:29:03,664 "GET /student/students/create/ HTTP/1.1" 200 19783
+INFO 2024-07-20 12:29:06,103 "GET /student/students/ HTTP/1.1" 200 17234
+INFO 2024-07-20 12:29:08,361 "GET /finance/register/ HTTP/1.1" 200 16699
+INFO 2024-07-20 12:29:09,835 "GET /finance/my_view/ HTTP/1.1" 200 1982
+WARNING 2024-07-20 12:29:12,127 Not Found: /get_field2/
+WARNING 2024-07-20 12:29:12,128 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:30:23,317 Forbidden (CSRF token from POST incorrect.): /admin/login/
+WARNING 2024-07-20 12:30:23,329 "POST /admin/login/?next=/admin/ HTTP/1.1" 403 2517
+INFO 2024-07-20 12:30:34,009 "GET /admin HTTP/1.1" 301 0
+INFO 2024-07-20 12:30:34,102 "GET /admin/ HTTP/1.1" 200 6585
+INFO 2024-07-20 12:30:37,403 "GET /admin/ HTTP/1.1" 200 6585
+INFO 2024-07-20 12:30:47,575 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\admin.py changed, reloading.
+INFO 2024-07-20 12:30:48,644 Watching for file changes with StatReloader
+INFO 2024-07-20 12:30:49,431 "GET /admin/ HTTP/1.1" 200 6526
+INFO 2024-07-20 12:30:49,656 "GET /admin/ HTTP/1.1" 200 6526
+ERROR 2024-07-20 12:30:51,013 Internal Server Error: /admin/finance/mymodel/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: finance_mymodel
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 716, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 188, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 186, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\sites.py", line 240, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 188, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 186, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in changelist_view
+    cl = self.get_changelist_instance(request)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 864, in get_changelist_instance
+    return ChangeList(
+           ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 145, in __init__
+    self.get_results(request)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 312, in get_results
+    result_count = paginator.count
+                   ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\paginator.py", line 110, in count
+    return c()
+           ^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 620, in count
+    return self.query.get_count(using=self.db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\query.py", line 629, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\query.py", line 615, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: finance_mymodel
+ERROR 2024-07-20 12:30:51,022 "GET /admin/finance/mymodel/ HTTP/1.1" 500 198524
+ERROR 2024-07-20 12:30:53,077 Internal Server Error: /admin/finance/mymodel/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: finance_mymodel
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 716, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 188, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 186, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\sites.py", line 240, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 188, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\decorators.py", line 186, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 1985, in changelist_view
+    cl = self.get_changelist_instance(request)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\options.py", line 864, in get_changelist_instance
+    return ChangeList(
+           ^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 145, in __init__
+    self.get_results(request)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 312, in get_results
+    result_count = paginator.count
+                   ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\utils\functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\paginator.py", line 110, in count
+    return c()
+           ^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 620, in count
+    return self.query.get_count(using=self.db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\query.py", line 629, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\query.py", line 615, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: finance_mymodel
+ERROR 2024-07-20 12:30:53,080 "GET /admin/finance/mymodel/ HTTP/1.1" 500 198661
+INFO 2024-07-20 12:31:39,868 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7450
+INFO 2024-07-20 12:31:39,940 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:31:39,974 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7450
+INFO 2024-07-20 12:31:40,495 - Broken pipe from ('127.0.0.1', 54148)
+INFO 2024-07-20 12:31:40,565 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2024-07-20 12:31:40,566 - Broken pipe from ('127.0.0.1', 54145)
+INFO 2024-07-20 12:31:40,570 - Broken pipe from ('127.0.0.1', 54147)
+INFO 2024-07-20 12:31:40,591 - Broken pipe from ('127.0.0.1', 54149)
+INFO 2024-07-20 12:31:40,595 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7450
+INFO 2024-07-20 12:31:40,616 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6811
+INFO 2024-07-20 12:31:40,624 - Broken pipe from ('127.0.0.1', 54153)
+INFO 2024-07-20 12:31:40,628 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2024-07-20 12:31:40,628 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2024-07-20 12:31:40,633 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9042
+INFO 2024-07-20 12:31:40,644 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:31:40,649 - Broken pipe from ('127.0.0.1', 54146)
+INFO 2024-07-20 12:31:40,653 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2024-07-20 12:31:40,657 - Broken pipe from ('127.0.0.1', 54156)
+INFO 2024-07-20 12:31:40,658 - Broken pipe from ('127.0.0.1', 54155)
+INFO 2024-07-20 12:31:40,659 "GET /static/admin/js/actions.js HTTP/1.1" 200 8067
+INFO 2024-07-20 12:31:40,659 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2024-07-20 12:31:40,661 - Broken pipe from ('127.0.0.1', 54154)
+INFO 2024-07-20 12:31:40,673 - Broken pipe from ('127.0.0.1', 54150)
+INFO 2024-07-20 12:31:40,679 - Broken pipe from ('127.0.0.1', 54151)
+INFO 2024-07-20 12:31:40,680 - Broken pipe from ('127.0.0.1', 54152)
+INFO 2024-07-20 12:31:40,681 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2024-07-20 12:31:40,759 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2024-07-20 12:31:40,811 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2024-07-20 12:31:42,588 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7450
+INFO 2024-07-20 12:31:42,613 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:31:43,889 "GET /admin/finance/mymodel/add/ HTTP/1.1" 200 8850
+INFO 2024-07-20 12:31:43,916 "GET /static/admin/css/forms.css HTTP/1.1" 200 9090
+INFO 2024-07-20 12:31:43,922 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:31:43,923 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2024-07-20 12:31:43,931 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11800
+INFO 2024-07-20 12:31:43,944 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2024-07-20 12:31:54,480 "POST /admin/finance/mymodel/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:31:54,535 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8954
+INFO 2024-07-20 12:31:54,563 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:31:54,588 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2024-07-20 12:31:59,105 "GET /finance/my_view/ HTTP/1.1" 200 1982
+INFO 2024-07-20 12:32:00,113 "GET /finance/my_view/ HTTP/1.1" 200 1982
+WARNING 2024-07-20 12:32:00,239 Not Found: /favicon.ico
+WARNING 2024-07-20 12:32:00,239 "GET /favicon.ico HTTP/1.1" 404 8563
+WARNING 2024-07-20 12:32:02,049 Not Found: /get_field2/
+WARNING 2024-07-20 12:32:02,049 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:32:04,367 Not Found: /get_field2/
+WARNING 2024-07-20 12:32:04,367 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:32:05,655 Not Found: /get_field2/
+WARNING 2024-07-20 12:32:05,656 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:32:40,274 Not Found: /get_field2/
+WARNING 2024-07-20 12:32:40,275 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:32:42,703 Not Found: /get_field2/
+WARNING 2024-07-20 12:32:42,704 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 12:32:44,924 "GET /admin/finance/mymodel/1/change/ HTTP/1.1" 200 9112
+INFO 2024-07-20 12:32:44,956 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:32:48,962 "POST /admin/finance/mymodel/1/change/ HTTP/1.1" 200 9265
+INFO 2024-07-20 12:32:48,990 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:32:52,508 "POST /admin/finance/mymodel/1/change/ HTTP/1.1" 200 9265
+INFO 2024-07-20 12:32:52,534 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:32:54,346 "POST /admin/finance/mymodel/1/change/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:32:54,372 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8956
+INFO 2024-07-20 12:32:54,402 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:32:55,328 "GET /admin/finance/mymodel/1/change/ HTTP/1.1" 200 9112
+INFO 2024-07-20 12:32:55,359 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:32:57,387 "POST /admin/finance/mymodel/1/change/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:32:57,414 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8956
+INFO 2024-07-20 12:32:57,443 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2024-07-20 12:33:00,511 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:00,511 "GET /get_field2/?field1=1 HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:33:03,802 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:03,802 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:33:07,441 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:07,441 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:33:07,780 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:07,781 "GET /get_field2/?field1=aa HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:33:08,061 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:08,061 "GET /get_field2/?field1=aag HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:33:08,220 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:08,220 "GET /get_field2/?field1=aaga HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:33:08,319 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:08,320 "GET /get_field2/?field1=aagad HTTP/1.1" 404 8576
+WARNING 2024-07-20 12:33:08,462 Not Found: /get_field2/
+WARNING 2024-07-20 12:33:08,463 "GET /get_field2/?field1=aagadf HTTP/1.1" 404 8577
+INFO 2024-07-20 12:34:37,923 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:34:38,855 Watching for file changes with StatReloader
+INFO 2024-07-20 12:34:49,032 "GET /finance/my_view/ HTTP/1.1" 200 1982
+INFO 2024-07-20 12:34:49,589 "GET /finance/my_view/ HTTP/1.1" 200 1982
+WARNING 2024-07-20 12:34:49,763 Not Found: /favicon.ico
+WARNING 2024-07-20 12:34:49,764 "GET /favicon.ico HTTP/1.1" 404 8563
+WARNING 2024-07-20 12:34:51,445 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:51,446 "GET /get_field2/?field1=1 HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:53,288 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:53,289 "GET /get_field2/?field1=1%5C HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:34:53,432 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:53,432 "GET /get_field2/?field1=1%5Ca HTTP/1.1" 404 8576
+WARNING 2024-07-20 12:34:53,652 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:53,653 "GET /get_field2/?field1=1%5C HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:34:53,825 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:53,825 "GET /get_field2/?field1=1 HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:54,139 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:54,140 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:54,781 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:54,782 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:55,735 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:55,736 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:56,331 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:56,331 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:56,878 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:56,878 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:57,373 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:57,374 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:58,388 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:58,388 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:34:59,066 Not Found: /get_field2/
+WARNING 2024-07-20 12:34:59,067 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:35:57,649 Not Found: /get_field2/
+WARNING 2024-07-20 12:35:57,650 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 12:35:59,640 "GET /admin/finance/mymodel/1/change/ HTTP/1.1" 200 9112
+INFO 2024-07-20 12:35:59,668 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:36:01,542 "POST /admin/finance/mymodel/1/change/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:36:01,589 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8956
+INFO 2024-07-20 12:36:01,624 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2024-07-20 12:36:04,267 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:04,268 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:36:07,079 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:07,079 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:36:08,856 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:08,857 "GET /get_field2/?field1=Field1 HTTP/1.1" 404 8577
+WARNING 2024-07-20 12:36:10,442 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:10,443 "GET /get_field2/?field1=Field2 HTTP/1.1" 404 8577
+WARNING 2024-07-20 12:36:11,843 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:11,844 "GET /get_field2/?field1=Field1 HTTP/1.1" 404 8577
+WARNING 2024-07-20 12:36:12,722 Not Found: /get_field2/
+WARNING 2024-07-20 12:36:12,722 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 12:40:14,731 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:40:15,786 Watching for file changes with StatReloader
+INFO 2024-07-20 12:40:31,102 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 12:40:32,190 Watching for file changes with StatReloader
+INFO 2024-07-20 12:41:02,160 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-20 12:41:03,234 Watching for file changes with StatReloader
+INFO 2024-07-20 12:41:30,750 "GET /finance/my_view/ HTTP/1.1" 200 1665
+WARNING 2024-07-20 12:41:30,877 Not Found: /favicon.ico
+WARNING 2024-07-20 12:41:30,877 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-20 12:41:31,756 "GET /finance/my_view/ HTTP/1.1" 200 1665
+WARNING 2024-07-20 12:41:31,853 Not Found: /favicon.ico
+WARNING 2024-07-20 12:41:31,854 "GET /favicon.ico HTTP/1.1" 404 8563
+WARNING 2024-07-20 12:41:32,858 Not Found: /get_field2/
+WARNING 2024-07-20 12:41:32,859 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:41:36,064 Not Found: /get_field2/
+WARNING 2024-07-20 12:41:36,064 "GET /get_field2/?field1=b HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:41:43,480 Not Found: /get_field2/
+WARNING 2024-07-20 12:41:43,481 "GET /get_field2/?field1=s HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:41:43,571 Not Found: /get_field2/
+WARNING 2024-07-20 12:41:43,572 "GET /get_field2/?field1=sd HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:41:43,717 Not Found: /get_field2/
+WARNING 2024-07-20 12:41:43,718 "GET /get_field2/?field1=sdf HTTP/1.1" 404 8574
+INFO 2024-07-20 12:41:49,745 "GET /admin/finance/mymodel/add/ HTTP/1.1" 200 8850
+INFO 2024-07-20 12:41:49,775 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:41:57,271 "POST /admin/finance/mymodel/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:41:57,359 "GET /admin/finance/mymodel/ HTTP/1.1" 200 9242
+INFO 2024-07-20 12:41:57,408 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2024-07-20 12:42:00,227 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:00,228 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:00,561 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:00,561 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+INFO 2024-07-20 12:42:14,837 "POST /admin/finance/mymodel/ HTTP/1.1" 200 7671
+INFO 2024-07-20 12:42:14,964 "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2024-07-20 12:42:15,727 "POST /admin/finance/mymodel/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:42:15,753 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7589
+INFO 2024-07-20 12:42:15,785 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:42:18,369 "GET /finance/my_view/ HTTP/1.1" 200 1665
+WARNING 2024-07-20 12:42:19,277 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:19,278 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:21,994 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:21,995 "GET /get_field2/?field1=1 HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:23,295 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:23,296 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:23,395 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:23,395 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:42:24,797 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:24,798 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:25,206 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:25,206 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:42:28,045 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:28,046 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:28,669 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:28,669 "GET /get_field2/?field1=a2 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:42:28,709 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:28,710 "GET /get_field2/?field1=a23 HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:42:29,981 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:29,982 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:30,237 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:30,237 "GET /get_field2/?field1=a2 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:42:52,027 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:52,028 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:42:52,653 Not Found: /get_field2/
+WARNING 2024-07-20 12:42:52,653 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+INFO 2024-07-20 12:43:05,914 "GET /finance/my_view/ HTTP/1.1" 200 1665
+WARNING 2024-07-20 12:43:12,154 Not Found: /get_field2/
+WARNING 2024-07-20 12:43:12,155 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:43:12,702 Not Found: /get_field2/
+WARNING 2024-07-20 12:43:12,702 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:43:14,708 Not Found: /get_field2/
+WARNING 2024-07-20 12:43:14,709 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:43:20,274 Not Found: /get_field2/
+WARNING 2024-07-20 12:43:20,275 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:43:22,005 Not Found: /get_field2/
+WARNING 2024-07-20 12:43:22,006 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+INFO 2024-07-20 12:44:54,186 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 12:44:55,205 Watching for file changes with StatReloader
+WARNING 2024-07-20 12:45:01,164 Not Found: /finance/my_view/
+WARNING 2024-07-20 12:45:01,165 "GET /finance/my_view/ HTTP/1.1" 404 10433
+WARNING 2024-07-20 12:45:01,274 Not Found: /favicon.ico
+WARNING 2024-07-20 12:45:01,274 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-20 12:45:06,036 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 12:45:06,411 "GET /static/dist/css/adminlte.min.css.map HTTP/1.1" 200 2149167
+INFO 2024-07-20 12:45:06,417 "GET /static/plugins/toastr/toastr.js.map HTTP/1.1" 200 25633
+INFO 2024-07-20 12:45:06,418 "GET /static/dist/js/adminlte.js.map HTTP/1.1" 200 113276
+INFO 2024-07-20 12:45:06,430 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js.map HTTP/1.1" 200 318045
+WARNING 2024-07-20 12:45:06,678 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 12:45:14,996 "GET /finance/register/ HTTP/1.1" 200 16691
+WARNING 2024-07-20 12:45:15,677 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 12:45:16,286 "GET /finance/ HTTP/1.1" 200 1665
+WARNING 2024-07-20 12:45:18,023 Not Found: /get_field2/
+WARNING 2024-07-20 12:45:18,024 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:45:18,860 Not Found: /get_field2/
+WARNING 2024-07-20 12:45:18,861 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+INFO 2024-07-20 12:45:52,988 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:45:54,051 Watching for file changes with StatReloader
+INFO 2024-07-20 12:46:31,673 Watching for file changes with StatReloader
+INFO 2024-07-20 12:46:46,789 "GET /finance/ HTTP/1.1" 200 1671
+WARNING 2024-07-20 12:46:46,965 Not Found: /favicon.ico
+WARNING 2024-07-20 12:46:46,966 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-20 12:46:50,636 "GET /finance/ HTTP/1.1" 200 1671
+WARNING 2024-07-20 12:46:53,039 Not Found: /get_field2/
+WARNING 2024-07-20 12:46:53,040 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:46:53,832 Not Found: /get_field2/
+WARNING 2024-07-20 12:46:53,832 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:46:58,533 Not Found: /get_field2/
+WARNING 2024-07-20 12:46:58,534 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:47:00,463 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:00,464 "GET /get_field2/?field1=s HTTP/1.1" 404 8572
+INFO 2024-07-20 12:47:13,697 "GET /admin/finance/mymodel/ HTTP/1.1" 200 7450
+INFO 2024-07-20 12:47:13,728 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:47:15,254 "GET /admin/finance/mymodel/add/ HTTP/1.1" 200 8850
+INFO 2024-07-20 12:47:15,285 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:47:17,374 "POST /admin/finance/mymodel/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:47:17,407 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8954
+INFO 2024-07-20 12:47:17,437 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:47:20,355 "GET /finance/ HTTP/1.1" 200 1671
+WARNING 2024-07-20 12:47:21,655 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:21,655 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:47:25,458 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:25,458 "GET /get_field2/?field1=s HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:47:26,237 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:26,238 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:47:26,535 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:26,535 "GET /get_field2/?field1=aa HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:47:26,787 Not Found: /get_field2/
+WARNING 2024-07-20 12:47:26,787 "GET /get_field2/?field1=aaa HTTP/1.1" 404 8574
+INFO 2024-07-20 12:48:51,631 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:48:52,661 Watching for file changes with StatReloader
+INFO 2024-07-20 12:49:31,913 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:49:32,734 Watching for file changes with StatReloader
+INFO 2024-07-20 12:49:40,757 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 12:49:41,584 Watching for file changes with StatReloader
+INFO 2024-07-20 12:50:01,039 "GET /finance/ HTTP/1.1" 200 1716
+WARNING 2024-07-20 12:50:02,114 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:02,115 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:50:05,471 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:05,472 "GET /get_field2/?field1=1 HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:50:06,183 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:06,184 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:50:06,224 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:06,225 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:50:06,796 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:06,796 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:50:06,919 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:06,919 "GET /get_field2/?field1=aa HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:50:06,963 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:06,963 "GET /get_field2/?field1=aa1 HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:50:07,341 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,342 "GET /get_field2/?field1=aa HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:50:07,365 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,366 "GET /get_field2/?field1=aaa HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:50:07,401 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,402 "GET /get_field2/?field1=aaa1 HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:50:07,663 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,665 "GET /get_field2/?field1=aaa HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:50:07,691 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,691 "GET /get_field2/?field1=aaaa HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:50:07,699 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,699 "GET /get_field2/?field1=aaaa1 HTTP/1.1" 404 8576
+WARNING 2024-07-20 12:50:07,916 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,916 "GET /get_field2/?field1=aaaa HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:50:07,932 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,933 "GET /get_field2/?field1=aaaaa HTTP/1.1" 404 8576
+WARNING 2024-07-20 12:50:07,947 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:07,948 "GET /get_field2/?field1=aaaaa1 HTTP/1.1" 404 8577
+WARNING 2024-07-20 12:50:08,109 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,109 "GET /get_field2/?field1=aaaaa1a HTTP/1.1" 404 8578
+WARNING 2024-07-20 12:50:08,151 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,151 "GET /get_field2/?field1=aaaaa1a HTTP/1.1" 404 8578
+WARNING 2024-07-20 12:50:08,166 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,166 "GET /get_field2/?field1=aaaaa1a1 HTTP/1.1" 404 8579
+WARNING 2024-07-20 12:50:08,388 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,389 "GET /get_field2/?field1=aaaaa1aa HTTP/1.1" 404 8579
+WARNING 2024-07-20 12:50:08,418 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,419 "GET /get_field2/?field1=aaaaa1a HTTP/1.1" 404 8578
+WARNING 2024-07-20 12:50:08,436 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,436 "GET /get_field2/?field1=aaaaa1a1 HTTP/1.1" 404 8579
+WARNING 2024-07-20 12:50:08,697 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,697 "GET /get_field2/?field1=aaaaa1a1a HTTP/1.1" 404 8580
+WARNING 2024-07-20 12:50:08,981 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:08,981 "GET /get_field2/?field1=aaaaa1a1aa HTTP/1.1" 404 8581
+WARNING 2024-07-20 12:50:09,521 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:09,521 "GET /get_field2/?field1=aaaaa1a1a HTTP/1.1" 404 8580
+WARNING 2024-07-20 12:50:10,037 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,038 "GET /get_field2/?field1=aaaaa1a1 HTTP/1.1" 404 8579
+WARNING 2024-07-20 12:50:10,064 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,065 "GET /get_field2/?field1=aaaaa1a HTTP/1.1" 404 8578
+WARNING 2024-07-20 12:50:10,100 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,100 "GET /get_field2/?field1=aaaaa1 HTTP/1.1" 404 8577
+WARNING 2024-07-20 12:50:10,132 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,132 "GET /get_field2/?field1=aaaaa HTTP/1.1" 404 8576
+WARNING 2024-07-20 12:50:10,161 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,162 "GET /get_field2/?field1=aaaa HTTP/1.1" 404 8575
+WARNING 2024-07-20 12:50:10,196 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,197 "GET /get_field2/?field1=aaa HTTP/1.1" 404 8574
+WARNING 2024-07-20 12:50:10,227 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,227 "GET /get_field2/?field1=aa HTTP/1.1" 404 8573
+WARNING 2024-07-20 12:50:10,256 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:10,256 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 12:50:15,148 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8740
+INFO 2024-07-20 12:50:15,174 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:50:15,881 "GET /admin/finance/mymodel/ HTTP/1.1" 200 8740
+INFO 2024-07-20 12:50:15,912 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:50:17,925 "GET /admin/finance/mymodel/add/ HTTP/1.1" 200 8850
+INFO 2024-07-20 12:50:17,954 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:50:19,688 "POST /admin/finance/mymodel/add/ HTTP/1.1" 200 9023
+INFO 2024-07-20 12:50:19,720 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:50:23,044 "POST /admin/finance/mymodel/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 12:50:23,070 "GET /admin/finance/mymodel/ HTTP/1.1" 200 9242
+INFO 2024-07-20 12:50:23,099 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 12:50:26,927 "GET /finance/ HTTP/1.1" 200 1716
+WARNING 2024-07-20 12:50:28,276 Not Found: /get_field2/
+WARNING 2024-07-20 12:50:28,277 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 12:51:02,940 "GET /finance/ HTTP/1.1" 200 1716
+WARNING 2024-07-20 12:54:46,784 Not Found: /get_field2/
+WARNING 2024-07-20 12:54:46,785 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 12:54:47,497 Not Found: /get_field2/
+WARNING 2024-07-20 12:54:47,497 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 14:11:22,637 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:22,637 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 14:11:22,659 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:22,660 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 14:11:22,817 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:22,817 "GET /get_field2/?field1=A HTTP/1.1" 404 8572
+WARNING 2024-07-20 14:11:25,571 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:25,571 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 14:11:25,595 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:25,595 "GET /get_field2/?field1=a11 HTTP/1.1" 404 8574
+WARNING 2024-07-20 14:11:25,614 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:25,614 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+WARNING 2024-07-20 14:11:25,721 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:25,722 "GET /get_field2/?field1=a1 HTTP/1.1" 404 8573
+WARNING 2024-07-20 14:11:28,680 Not Found: /get_field2/
+WARNING 2024-07-20 14:11:28,680 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 14:16:01,556 "GET /finance/ HTTP/1.1" 200 1716
+INFO 2024-07-20 14:16:01,791 "GET /finance/ HTTP/1.1" 200 1716
+WARNING 2024-07-20 14:16:02,805 Not Found: /get_field2/
+WARNING 2024-07-20 14:16:02,806 "GET /get_field2/?field1=a HTTP/1.1" 404 8572
+INFO 2024-07-20 14:29:40,819 Watching for file changes with StatReloader
+INFO 2024-07-20 14:30:01,374 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-20 14:30:02,411 Watching for file changes with StatReloader
+INFO 2024-07-20 14:30:58,292 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:30:59,212 Watching for file changes with StatReloader
+INFO 2024-07-20 14:31:18,390 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:31:19,270 Watching for file changes with StatReloader
+INFO 2024-07-20 14:31:29,225 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:31:30,083 Watching for file changes with StatReloader
+INFO 2024-07-20 14:31:42,071 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:31:42,999 Watching for file changes with StatReloader
+INFO 2024-07-20 14:37:05,383 Watching for file changes with StatReloader
+WARNING 2024-07-20 14:37:08,894 Not Found: /finance/
+WARNING 2024-07-20 14:37:08,895 "GET /finance/ HTTP/1.1" 404 9669
+WARNING 2024-07-20 14:37:09,592 Not Found: /finance/
+WARNING 2024-07-20 14:37:09,592 "GET /finance/ HTTP/1.1" 404 9669
+WARNING 2024-07-20 14:37:09,841 Not Found: /finance/
+WARNING 2024-07-20 14:37:09,842 "GET /finance/ HTTP/1.1" 404 9669
+WARNING 2024-07-20 14:37:10,064 Not Found: /finance/
+WARNING 2024-07-20 14:37:10,065 "GET /finance/ HTTP/1.1" 404 9669
+WARNING 2024-07-20 14:37:10,213 Not Found: /finance/
+WARNING 2024-07-20 14:37:10,214 "GET /finance/ HTTP/1.1" 404 9669
+INFO 2024-07-20 14:37:14,709 "GET / HTTP/1.1" 302 0
+INFO 2024-07-20 14:37:14,759 "GET /accounts/login/?next=/ HTTP/1.1" 200 3305
+INFO 2024-07-20 14:37:19,674 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-20 14:37:19,700 "GET / HTTP/1.1" 200 16938
+WARNING 2024-07-20 14:37:20,214 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:37:49,347 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-20 14:37:50,366 Watching for file changes with StatReloader
+INFO 2024-07-20 14:41:46,369 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:41:47,353 Watching for file changes with StatReloader
+INFO 2024-07-20 14:42:03,735 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:42:04,534 Watching for file changes with StatReloader
+INFO 2024-07-20 14:42:07,279 "GET /finance/register/ HTTP/1.1" 200 16691
+WARNING 2024-07-20 14:42:08,009 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:42:08,230 Not Found: /favicon.ico
+WARNING 2024-07-20 14:42:08,230 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-20 14:42:14,591 "GET /finance/ HTTP/1.1" 200 2580
+WARNING 2024-07-20 14:42:26,436 Not Found: /admin/finance/mymodel/
+WARNING 2024-07-20 14:42:26,437 "GET /admin/finance/mymodel/ HTTP/1.1" 404 10119
+INFO 2024-07-20 14:42:30,983 "GET /admin/ HTTP/1.1" 200 5534
+INFO 2024-07-20 14:42:47,737 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\admin.py changed, reloading.
+INFO 2024-07-20 14:42:48,669 Watching for file changes with StatReloader
+INFO 2024-07-20 14:42:49,712 "GET /admin/ HTTP/1.1" 200 6200
+INFO 2024-07-20 14:42:50,685 "GET /admin/finance/mymodel1/ HTTP/1.1" 200 7461
+INFO 2024-07-20 14:42:50,742 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 14:42:51,104 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6811
+INFO 2024-07-20 14:42:51,107 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2024-07-20 14:42:51,113 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2024-07-20 14:42:51,115 "GET /static/admin/js/actions.js HTTP/1.1" 200 8067
+INFO 2024-07-20 14:42:51,116 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2024-07-20 14:42:51,120 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9042
+INFO 2024-07-20 14:42:51,121 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2024-07-20 14:42:51,124 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2024-07-20 14:42:52,413 "GET /admin/finance/mymodel1/add/ HTTP/1.1" 200 9565
+INFO 2024-07-20 14:42:52,445 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 14:42:54,168 "POST /admin/finance/mymodel1/add/ HTTP/1.1" 200 9825
+INFO 2024-07-20 14:42:54,201 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 14:43:06,138 "POST /admin/finance/mymodel1/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 14:43:06,170 "GET /admin/finance/mymodel1/ HTTP/1.1" 200 8922
+INFO 2024-07-20 14:43:06,198 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 14:43:24,808 "GET /finance/ HTTP/1.1" 200 2613
+INFO 2024-07-20 14:46:45,776 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:46:46,771 Watching for file changes with StatReloader
+INFO 2024-07-20 14:47:24,203 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\admin.py changed, reloading.
+INFO 2024-07-20 14:47:25,198 Watching for file changes with StatReloader
+INFO 2024-07-20 14:47:48,856 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\models.py changed, reloading.
+INFO 2024-07-20 14:47:49,717 Watching for file changes with StatReloader
+WARNING 2024-07-20 14:48:11,835 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:48:12,032 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:48:12,413 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:48:12,935 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 14:48:13,175 "GET / HTTP/1.1" 200 16938
+WARNING 2024-07-20 14:48:13,744 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:49:18,536 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:49:19,412 Watching for file changes with StatReloader
+INFO 2024-07-20 14:49:54,539 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:49:55,515 Watching for file changes with StatReloader
+INFO 2024-07-20 14:50:20,201 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:50:21,192 Watching for file changes with StatReloader
+INFO 2024-07-20 14:50:46,871 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:50:47,633 Watching for file changes with StatReloader
+INFO 2024-07-20 14:51:53,856 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:51:54,761 Watching for file changes with StatReloader
+INFO 2024-07-20 14:52:15,344 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:52:16,251 Watching for file changes with StatReloader
+INFO 2024-07-20 14:52:20,014 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:52:20,820 Watching for file changes with StatReloader
+INFO 2024-07-20 14:53:21,785 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:53:22,720 Watching for file changes with StatReloader
+INFO 2024-07-20 14:53:29,624 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:53:30,486 Watching for file changes with StatReloader
+INFO 2024-07-20 14:54:11,879 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:54:12,766 Watching for file changes with StatReloader
+INFO 2024-07-20 14:54:16,477 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:54:17,430 Watching for file changes with StatReloader
+INFO 2024-07-20 14:54:20,138 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:54:20,975 Watching for file changes with StatReloader
+INFO 2024-07-20 14:54:24,564 "GET / HTTP/1.1" 200 16938
+WARNING 2024-07-20 14:54:24,996 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:54:26,801 "GET /finance/payment/ HTTP/1.1" 200 16578
+WARNING 2024-07-20 14:54:27,410 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:54:28,498 "GET /finance/register/new/ HTTP/1.1" 200 3327
+WARNING 2024-07-20 14:54:32,079 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:54:32,172 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:54:32,398 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:54:34,654 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:54:58,028 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:54:59,206 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:55:00,010 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:55:00,485 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:55:00,575 "GET /finance/register/new/ HTTP/1.1" 200 3327
+INFO 2024-07-20 14:55:24,261 "GET /finance/register/new/ HTTP/1.1" 200 3327
+WARNING 2024-07-20 14:55:25,743 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:25,870 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:26,164 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:55:26,679 "GET /finance/register/new/ HTTP/1.1" 200 3327
+WARNING 2024-07-20 14:55:28,609 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:28,713 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:28,952 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:55:31,983 "GET /finance/register/ HTTP/1.1" 200 16707
+WARNING 2024-07-20 14:55:32,548 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:33,598 Bad Request: /finance/api/get_student/
+WARNING 2024-07-20 14:55:33,599 "GET /finance/api/get_student/ HTTP/1.1" 400 28
+WARNING 2024-07-20 14:55:36,536 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:36,712 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:55:36,905 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:56:10,080 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:56:10,975 Watching for file changes with StatReloader
+INFO 2024-07-20 14:56:31,694 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:56:32,559 Watching for file changes with StatReloader
+INFO 2024-07-20 14:56:41,720 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:56:42,533 Watching for file changes with StatReloader
+INFO 2024-07-20 14:56:44,076 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:56:44,826 Watching for file changes with StatReloader
+INFO 2024-07-20 14:56:49,522 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:56:50,270 Watching for file changes with StatReloader
+INFO 2024-07-20 14:57:13,701 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:57:14,803 Watching for file changes with StatReloader
+INFO 2024-07-20 14:57:36,301 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:57:37,270 Watching for file changes with StatReloader
+INFO 2024-07-20 14:57:54,793 "GET /finance/register/ HTTP/1.1" 200 16691
+WARNING 2024-07-20 14:57:55,352 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:57:57,249 "GET /finance/register/ HTTP/1.1" 200 16691
+WARNING 2024-07-20 14:57:57,636 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+ERROR 2024-07-20 14:58:04,442 Internal Server Error: /finance/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 178, in get
+    return super().get(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 142, in get
+    return self.render_to_response(self.get_context_data())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 72, in get_context_data
+    kwargs["form"] = self.get_form()
+                     ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 36, in get_form
+    form_class = self.get_form_class()
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 103, in get_form_class
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Using ModelFormMixin (base class of StudentCreateView2) without the 'fields' attribute is prohibited.
+ERROR 2024-07-20 14:58:04,446 "GET /finance/ HTTP/1.1" 500 101029
+WARNING 2024-07-20 14:58:08,490 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:58:08,625 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:58:08,885 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:58:15,951 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 14:58:17,047 Watching for file changes with StatReloader
+WARNING 2024-07-20 14:58:18,476 Not Found: /finance/
+WARNING 2024-07-20 14:58:18,477 "GET /finance/ HTTP/1.1" 404 10055
+WARNING 2024-07-20 14:58:20,800 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:58:20,954 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:58:21,146 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:58:21,781 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-20 14:58:22,024 "GET /finance/register/ HTTP/1.1" 200 16707
+WARNING 2024-07-20 14:58:22,594 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 14:58:22,923 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-20 14:58:23,356 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-20 14:58:23,357 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-20 14:58:23,370 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-20 14:58:23,398 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-20 14:58:23,406 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-20 14:58:23,409 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-20 14:58:23,410 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-20 14:58:23,417 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-20 14:58:23,451 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-20 14:58:23,456 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-20 14:58:23,461 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-20 14:58:23,467 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-20 14:58:23,485 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-20 14:58:23,487 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-20 14:58:23,492 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-20 14:58:23,502 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-20 14:58:23,516 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-20 14:58:23,517 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-20 14:58:23,905 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+WARNING 2024-07-20 14:58:24,070 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 14:58:24,225 Not Found: /favicon.ico
+WARNING 2024-07-20 14:58:24,226 "GET /favicon.ico HTTP/1.1" 404 8563
+ERROR 2024-07-20 14:58:24,439 Internal Server Error: /finance/student_create2/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 178, in get
+    return super().get(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 142, in get
+    return self.render_to_response(self.get_context_data())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 72, in get_context_data
+    kwargs["form"] = self.get_form()
+                     ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 36, in get_form
+    form_class = self.get_form_class()
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 103, in get_form_class
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Using ModelFormMixin (base class of StudentCreateView2) without the 'fields' attribute is prohibited.
+ERROR 2024-07-20 14:58:24,441 "GET /finance/student_create2/ HTTP/1.1" 500 101253
+INFO 2024-07-20 14:59:12,941 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 14:59:13,839 Watching for file changes with StatReloader
+ERROR 2024-07-20 14:59:16,000 Internal Server Error: /finance/student_create2/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 178, in get
+    return super().get(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 142, in get
+    return self.render_to_response(self.get_context_data())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 72, in get_context_data
+    kwargs["form"] = self.get_form()
+                     ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 36, in get_form
+    form_class = self.get_form_class()
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 103, in get_form_class
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Using ModelFormMixin (base class of StudentCreateView2) without the 'fields' attribute is prohibited.
+ERROR 2024-07-20 14:59:16,003 "GET /finance/student_create2/ HTTP/1.1" 500 101363
+INFO 2024-07-20 14:59:19,656 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-20 14:59:25,627 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-20 14:59:28,684 "GET /student/students/ HTTP/1.1" 200 16743
+INFO 2024-07-20 14:59:33,143 "GET /finance/register/ HTTP/1.1" 200 16707
+ERROR 2024-07-20 14:59:34,426 Internal Server Error: /finance/student_create2/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 178, in get
+    return super().get(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 142, in get
+    return self.render_to_response(self.get_context_data())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 72, in get_context_data
+    kwargs["form"] = self.get_form()
+                     ^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 36, in get_form
+    form_class = self.get_form_class()
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\edit.py", line 103, in get_form_class
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Using ModelFormMixin (base class of StudentCreateView2) without the 'fields' attribute is prohibited.
+ERROR 2024-07-20 14:59:34,428 "GET /finance/student_create2/ HTTP/1.1" 500 101226
+INFO 2024-07-20 15:03:34,672 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:03:35,614 Watching for file changes with StatReloader
+INFO 2024-07-20 15:03:48,653 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:03:49,647 Watching for file changes with StatReloader
+INFO 2024-07-20 15:04:00,594 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-20 15:04:01,516 Watching for file changes with StatReloader
+WARNING 2024-07-20 15:04:26,915 Not Found: /finance/student_create2/
+WARNING 2024-07-20 15:04:26,916 "GET /finance/student_create2/ HTTP/1.1" 404 10097
+INFO 2024-07-20 15:04:28,685 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 15:04:29,392 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 15:04:31,095 "GET /finance/student/form/ HTTP/1.1" 200 3327
+INFO 2024-07-20 15:04:39,894 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:04:43,832 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 15:04:45,433 "GET /student/students/ HTTP/1.1" 200 16743
+INFO 2024-07-20 15:04:46,649 "GET /student/students/create/ HTTP/1.1" 200 19783
+INFO 2024-07-20 15:05:07,913 "POST /student/students/create/ HTTP/1.1" 302 0
+INFO 2024-07-20 15:05:07,950 "GET /student/students/1/ HTTP/1.1" 200 19922
+INFO 2024-07-20 15:05:08,098 "GET /static/dist/img/userImage.png HTTP/1.1" 200 19456
+INFO 2024-07-20 15:05:09,057 "GET /student/students/ HTTP/1.1" 200 17232
+INFO 2024-07-20 15:05:12,359 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 15:05:13,621 "GET /finance/student/form/ HTTP/1.1" 200 3329
+WARNING 2024-07-20 15:05:18,456 Not Found: /api/get_student/
+WARNING 2024-07-20 15:05:18,456 "GET /api/get_student/?studentcode=st001 HTTP/1.1" 404 8596
+WARNING 2024-07-20 15:05:24,010 Not Found: /api/get_student/
+WARNING 2024-07-20 15:05:24,011 "GET /api/get_student/?studentcode=st001 HTTP/1.1" 404 8596
+WARNING 2024-07-20 15:05:27,094 Not Found: /api/get_student/
+WARNING 2024-07-20 15:05:27,095 "GET /api/get_student/?studentcode=st00 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:05:43,932 Not Found: /api/get_student/
+WARNING 2024-07-20 15:05:43,933 "GET /api/get_student/?studentcode=st00 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:06:14,330 Not Found: /api/get_student/
+WARNING 2024-07-20 15:06:14,330 "GET /api/get_student/?studentcode=st00 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:06:14,960 Not Found: /api/get_student/
+WARNING 2024-07-20 15:06:14,961 "GET /api/get_student/?studentcode=st00 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:06:15,157 Not Found: /api/get_student/
+WARNING 2024-07-20 15:06:15,157 "GET /api/get_student/?studentcode=st00 HTTP/1.1" 404 8595
+INFO 2024-07-20 15:06:59,408 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:07:00,376 Watching for file changes with StatReloader
+INFO 2024-07-20 15:07:16,655 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:07:17,550 Watching for file changes with StatReloader
+INFO 2024-07-20 15:07:30,637 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\admin.py changed, reloading.
+INFO 2024-07-20 15:07:31,691 Watching for file changes with StatReloader
+INFO 2024-07-20 15:07:33,579 "GET /finance/student/form/ HTTP/1.1" 200 3329
+WARNING 2024-07-20 15:07:40,149 Not Found: /admin/finance/mymodel1/
+WARNING 2024-07-20 15:07:40,149 "GET /admin/finance/mymodel1/ HTTP/1.1" 404 10299
+INFO 2024-07-20 15:07:43,841 "GET /admin/ HTTP/1.1" 200 6524
+INFO 2024-07-20 15:07:45,289 "GET /admin/finance/student/ HTTP/1.1" 200 7444
+INFO 2024-07-20 15:07:45,332 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 15:07:46,869 "GET /admin/finance/student/add/ HTTP/1.1" 200 16176
+INFO 2024-07-20 15:07:46,910 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 15:07:47,031 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2024-07-20 15:07:47,033 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2024-07-20 15:07:47,114 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2024-07-20 15:08:03,938 "POST /admin/finance/student/add/ HTTP/1.1" 302 0
+INFO 2024-07-20 15:08:03,967 "GET /admin/finance/student/ HTTP/1.1" 200 8939
+INFO 2024-07-20 15:08:04,003 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-20 15:08:06,336 "GET /finance/student/form/ HTTP/1.1" 200 3329
+WARNING 2024-07-20 15:08:14,215 Not Found: /api/get_student/
+WARNING 2024-07-20 15:08:14,215 "GET /api/get_student/?studentcode=st004 HTTP/1.1" 404 8596
+INFO 2024-07-20 15:08:19,071 "GET /finance/student/form/ HTTP/1.1" 200 3329
+WARNING 2024-07-20 15:08:21,766 Not Found: /api/get_student/
+WARNING 2024-07-20 15:08:21,766 "GET /api/get_student/?studentcode=a003 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:08:32,253 Not Found: /api/get_student/
+WARNING 2024-07-20 15:08:32,253 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+INFO 2024-07-20 15:09:07,984 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:09:09,056 Watching for file changes with StatReloader
+INFO 2024-07-20 15:09:11,825 "GET /finance/student/form/ HTTP/1.1" 200 3329
+WARNING 2024-07-20 15:09:16,861 Not Found: /api/get_student/
+WARNING 2024-07-20 15:09:16,861 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+INFO 2024-07-20 15:10:43,989 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-20 15:10:44,934 Watching for file changes with StatReloader
+INFO 2024-07-20 15:10:56,005 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:10:56,658 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:10:56,907 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:10:57,228 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:10:57,508 "GET /finance/student/form/ HTTP/1.1" 200 3329
+INFO 2024-07-20 15:11:02,276 "GET /finance/student/form/ HTTP/1.1" 200 3327
+WARNING 2024-07-20 15:11:06,953 Not Found: /api/get_student/
+WARNING 2024-07-20 15:11:06,954 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+WARNING 2024-07-20 15:52:18,654 Not Found: /api/get_student/
+WARNING 2024-07-20 15:52:18,654 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+WARNING 2024-07-20 16:02:33,566 Not Found: /api/get_student/
+WARNING 2024-07-20 16:02:33,567 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+WARNING 2024-07-20 16:09:44,716 Not Found: /api/get_student/
+WARNING 2024-07-20 16:09:44,716 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+INFO 2024-07-20 16:11:53,096 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 17:14:01,737 Watching for file changes with StatReloader
+INFO 2024-07-20 17:14:03,590 "GET / HTTP/1.1" 302 0
+INFO 2024-07-20 17:14:03,611 "GET /accounts/login/?next=/ HTTP/1.1" 200 3305
+INFO 2024-07-20 17:14:03,643 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-20 17:14:07,705 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-20 17:14:07,735 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-20 17:14:09,901 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 17:14:11,704 "GET /finance/student/form/ HTTP/1.1" 200 3328
+WARNING 2024-07-20 17:14:14,563 Not Found: /api/get_student/
+WARNING 2024-07-20 17:14:14,563 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+WARNING 2024-07-20 17:14:22,251 Not Found: /api/get_student/
+WARNING 2024-07-20 17:14:22,251 "GET /api/get_student/?studentcode=a005 HTTP/1.1" 404 8595
+WARNING 2024-07-20 17:14:23,870 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 17:14:23,916 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+WARNING 2024-07-20 17:14:24,013 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-20 17:14:28,143 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-20 17:14:45,621 "GET /finance/student/form/ HTTP/1.1" 200 3328
+INFO 2024-07-20 17:14:52,094 "GET /student/students/ HTTP/1.1" 200 17232
+INFO 2024-07-20 17:14:56,283 "GET /finance/register/ HTTP/1.1" 200 16704
+INFO 2024-07-21 12:06:27,244 Watching for file changes with StatReloader
+INFO 2024-07-21 12:37:37,031 "GET / HTTP/1.1" 302 0
+INFO 2024-07-21 12:37:37,099 "GET /accounts/login/?next=/ HTTP/1.1" 200 3305
+INFO 2024-07-21 12:37:37,126 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,132 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,133 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,136 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,138 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,140 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,142 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,142 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,150 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,151 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,152 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,152 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,152 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,156 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:37,224 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-21 12:37:37,516 Not Found: /favicon.ico
+WARNING 2024-07-21 12:37:37,517 "GET /favicon.ico HTTP/1.1" 404 8563
+INFO 2024-07-21 12:37:42,120 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-21 12:37:42,179 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-21 12:37:42,207 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,208 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,208 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,209 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,209 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,210 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-21 12:37:42,281 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0

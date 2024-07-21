@@ -6,9 +6,8 @@ from django.http import JsonResponse
 from django.views.generic import DetailView, ListView
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 
-from apps.students.models import Student
 from .forms import RegisterStudentForm
-from .models import RegisterStudent, Payment
+from .models import RegisterStudent, Payment, Student
 
 class RegisterStudentListView(LoginRequiredMixin, ListView):
     model = RegisterStudent
@@ -53,24 +52,9 @@ class PaymentListView(ListView):
 #     success_message = "ບັນທືກຂໍ້ມູນສຳເລັດ"
 
 
-
-def get_student_data(request):
-    studentcode = request.GET.get('studentcode', None)
-    if studentcode:
-        try:
-            student = Student.objects.get(studentcode=studentcode)
-            data = {
-                'studentname': student.studentname,
-            }
-            return JsonResponse(data)
-        except Student.DoesNotExist:
-            return JsonResponse({'error': 'Student not found'}, status=404)
-    return JsonResponse({'error': 'No student code provided'}, status=400)
-
-
-from django.http import JsonResponse
-from .models import Student
-
+def student_form(request):
+    return render(request, 'my_template.html')
+    
 def get_student(request):
     student_code = request.GET.get('studentcode')
     if student_code:
@@ -80,7 +64,7 @@ def get_student(request):
                 'gender': student.gender,
                 'studentname': student.studentname,
                 'studentsurname': student.studentsurname,
-                'date_of_birth': student.date_of_birth,
+                'date_of_birth': student.date_of_birth.strftime('%Y-%m-%d'),  # format date to string
                 'age': student.age,
                 'tel': student.tel,
                 'email': student.email,

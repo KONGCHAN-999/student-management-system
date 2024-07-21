@@ -49,9 +49,29 @@ class Payment(models.Model):
         return f"{self.registercode}"
 
 
-class YourModel(models.Model):
-    field_name = models.CharField(max_length=100, unique=True)  # Adjust field_name and max_length as needed
-    related_field = models.CharField(max_length=100)  # Adjust related_field and max_length as needed
+class Student(models.Model):
+   
+    GENDER_CHOICES = [("male", "ຊາຍ"), ("female", "ຍິງ")]
+    
+    studentcode = models.CharField(max_length=200, unique=True)
+    gender = models.CharField(max_length=10, choices=GENDER_CHOICES, default="male")
+    studentname = models.CharField(max_length=200)
+    studentsurname = models.CharField(max_length=200)
+    profileimage = models.ImageField(blank=True, upload_to="students/profile/")
+    date_of_birth = models.DateField(default=timezone.now)
+    age = models.CharField(max_length=50, blank=True)
+    tel = models.CharField(max_length=100)
+    email = models.CharField(max_length=50)
+    ethnic = models.CharField(max_length=50)
+    village = models.CharField(max_length=200)
+    district = models.CharField(max_length=200)
+    country = models.CharField(max_length=200)
+
+    class Meta:
+        ordering = ["studentname", "studentsurname"]
 
     def __str__(self):
-        return self.field_name
+        return f"{self.studentname} {self.studentsurname} )"
+
+    def get_absolute_url(self):
+        return reverse("student-detail", kwargs={"pk": self.pk})

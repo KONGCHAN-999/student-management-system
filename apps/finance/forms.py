@@ -2,7 +2,6 @@ from django.forms import inlineformset_factory, modelformset_factory
 from django import forms
 from .models import RegisterStudent
 
-
 class RegisterStudentForm(forms.ModelForm):
     class Meta:
         model = RegisterStudent

@@ -2,7 +2,7 @@ from django.contrib import admin
 
 # Register your models here.
 
-from .models import YourModel
+from .models import Student
 
 
-admin.site.register(YourModel)
+admin.site.register(Student)

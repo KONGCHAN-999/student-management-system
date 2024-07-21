@@ -21783,3 +21783,568 @@ INFO 2024-07-21 12:37:42,209 "GET /static/plugins/Datatables/datatables.min.js H
 INFO 2024-07-21 12:37:42,209 "GET /static/assets/styles.css HTTP/1.1" 304 0
 INFO 2024-07-21 12:37:42,210 "GET /static/assets/data.js HTTP/1.1" 304 0
 INFO 2024-07-21 12:37:42,281 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+ERROR 2024-07-21 12:40:21,132 Internal Server Error: /result/view/all
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 91, in get
+    session=request.current_session, term=request.current_term
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WSGIRequest' object has no attribute 'current_term'
+ERROR 2024-07-21 12:40:21,135 "GET /result/view/all HTTP/1.1" 500 83948
+INFO 2024-07-21 12:54:07,986 C:\Users\K\Documents\GitHub\student-management-system\apps\result\models.py changed, reloading.
+INFO 2024-07-21 12:54:08,952 Watching for file changes with StatReloader
+INFO 2024-07-21 12:54:47,423 C:\Users\K\Documents\GitHub\student-management-system\apps\result\models.py changed, reloading.
+INFO 2024-07-21 12:54:48,325 Watching for file changes with StatReloader
+INFO 2024-07-21 12:56:18,855 "GET / HTTP/1.1" 200 16938
+INFO 2024-07-21 13:01:30,196 C:\Users\K\Documents\GitHub\student-management-system\apps\result\models.py changed, reloading.
+INFO 2024-07-21 13:01:31,171 Watching for file changes with StatReloader
+INFO 2024-07-21 13:04:11,884 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:04:13,012 Watching for file changes with StatReloader
+INFO 2024-07-21 13:04:20,928 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:04:21,787 Watching for file changes with StatReloader
+INFO 2024-07-21 13:04:36,991 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:04:37,824 Watching for file changes with StatReloader
+INFO 2024-07-21 13:05:01,347 C:\Users\K\Documents\GitHub\student-management-system\apps\result\forms.py changed, reloading.
+INFO 2024-07-21 13:05:02,210 Watching for file changes with StatReloader
+INFO 2024-07-21 13:05:03,847 C:\Users\K\Documents\GitHub\student-management-system\apps\result\forms.py changed, reloading.
+INFO 2024-07-21 13:05:04,801 Watching for file changes with StatReloader
+INFO 2024-07-21 13:05:37,892 C:\Users\K\Documents\GitHub\student-management-system\apps\result\urls.py changed, reloading.
+INFO 2024-07-21 13:05:38,773 Watching for file changes with StatReloader
+INFO 2024-07-21 13:05:52,976 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:05:53,958 Watching for file changes with StatReloader
+INFO 2024-07-21 13:06:31,256 C:\Users\K\Documents\GitHub\student-management-system\apps\result\urls.py changed, reloading.
+INFO 2024-07-21 13:06:32,105 Watching for file changes with StatReloader
+INFO 2024-07-21 13:07:43,604 "GET / HTTP/1.1" 200 16930
+INFO 2024-07-21 13:07:44,006 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 200 6454
+INFO 2024-07-21 13:07:44,009 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 200 58582
+INFO 2024-07-21 13:07:44,015 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 200 19736
+INFO 2024-07-21 13:07:44,018 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 200 25807
+INFO 2024-07-21 13:07:44,023 "GET /static/assets/styles.css HTTP/1.1" 200 3525
+INFO 2024-07-21 13:07:44,023 "GET /static/css/home_page2.css HTTP/1.1" 200 297
+INFO 2024-07-21 13:07:44,040 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 200 836225
+INFO 2024-07-21 13:07:44,052 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 200 13881
+INFO 2024-07-21 13:07:44,058 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 200 5253
+INFO 2024-07-21 13:07:44,077 "GET /static/dist/js/adminlte.js HTTP/1.1" 200 59416
+INFO 2024-07-21 13:07:44,082 "GET /static/dist/js/demo.js HTTP/1.1" 200 13042
+INFO 2024-07-21 13:07:44,091 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 200 42395
+INFO 2024-07-21 13:07:44,100 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80704
+INFO 2024-07-21 13:07:44,101 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 200 88147
+INFO 2024-07-21 13:07:44,103 "GET /static/assets/data.js HTTP/1.1" 200 3349
+INFO 2024-07-21 13:07:44,114 "GET /static/assets/scripts.js HTTP/1.1" 200 10895
+INFO 2024-07-21 13:07:44,123 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 79444
+INFO 2024-07-21 13:07:44,124 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 200 13584
+INFO 2024-07-21 13:07:44,494 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 200 2042927
+WARNING 2024-07-21 13:07:44,870 Not Found: /favicon.ico
+WARNING 2024-07-21 13:07:44,870 "GET /favicon.ico HTTP/1.1" 404 8563
+ERROR 2024-07-21 13:07:48,529 Internal Server Error: /result/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 125, in get
+    return render(request, 'absence_record_list.html', {'records': records})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: absence_record_list.html
+ERROR 2024-07-21 13:07:48,533 "GET /result/ HTTP/1.1" 500 96576
+INFO 2024-07-21 13:08:27,586 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:08:28,623 Watching for file changes with StatReloader
+ERROR 2024-07-21 13:08:29,688 Internal Server Error: /result/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 125, in get
+    return render(request, 'absences/absence_record_list.html', {'records': records})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 63, in render
+    reraise(exc, self.backend)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 84, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+ERROR 2024-07-21 13:08:29,693 "GET /result/ HTTP/1.1" 500 148691
+INFO 2024-07-21 13:08:32,355 "GET / HTTP/1.1" 200 16930
+ERROR 2024-07-21 13:08:34,303 Internal Server Error: /result/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 125, in get
+    return render(request, 'absences/absence_record_list.html', {'records': records})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 63, in render
+    reraise(exc, self.backend)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 84, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base_generic.html
+ERROR 2024-07-21 13:08:34,305 "GET /result/ HTTP/1.1" 500 148554
+INFO 2024-07-21 13:08:58,563 "GET /result/ HTTP/1.1" 200 15742
+ERROR 2024-07-21 13:09:01,550 Internal Server Error: /result/new/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 130, in get
+    return render(request, 'absence_record_form.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: absence_record_form.html
+ERROR 2024-07-21 13:09:01,551 "GET /result/new/ HTTP/1.1" 500 97110
+INFO 2024-07-21 13:09:28,394 C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py changed, reloading.
+INFO 2024-07-21 13:09:29,404 Watching for file changes with StatReloader
+INFO 2024-07-21 13:10:24,926 "GET /result/ HTTP/1.1" 200 15742
+INFO 2024-07-21 13:10:26,103 "GET /result/new/ HTTP/1.1" 200 17387
+INFO 2024-07-21 13:10:39,897 "GET /student/students/ HTTP/1.1" 200 17224
+INFO 2024-07-21 13:10:50,798 "GET /subject/list/ HTTP/1.1" 200 16207
+INFO 2024-07-21 13:10:52,001 "GET /subject/create/ HTTP/1.1" 200 16887
+INFO 2024-07-21 13:11:09,060 "GET /sessions/ HTTP/1.1" 200 16135
+INFO 2024-07-21 13:11:10,702 "GET /sessions/create/ HTTP/1.1" 200 16480
+INFO 2024-07-21 13:11:30,746 "POST /sessions/create/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:11:30,771 "GET /session/list/ HTTP/1.1" 200 16868
+INFO 2024-07-21 13:11:35,144 "GET /term/ HTTP/1.1" 200 16210
+INFO 2024-07-21 13:11:36,561 "GET /term/add/ HTTP/1.1" 200 16476
+INFO 2024-07-21 13:11:44,242 "POST /term/add/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:11:44,266 "GET /term/ HTTP/1.1" 200 17079
+INFO 2024-07-21 13:11:46,671 "GET /subject/list/ HTTP/1.1" 200 16207
+INFO 2024-07-21 13:11:47,674 "GET /subject/create/ HTTP/1.1" 200 16887
+INFO 2024-07-21 13:11:52,185 "GET /years/ HTTP/1.1" 200 16141
+INFO 2024-07-21 13:11:53,318 "GET /years/create/ HTTP/1.1" 200 16483
+INFO 2024-07-21 13:12:02,578 "POST /years/create/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:12:02,599 "GET /years/ HTTP/1.1" 200 16871
+INFO 2024-07-21 13:12:06,222 "GET /class/list/ HTTP/1.1" 200 16211
+INFO 2024-07-21 13:12:07,548 "GET /class/create/ HTTP/1.1" 200 16934
+INFO 2024-07-21 13:12:16,493 "POST /class/create/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:12:16,517 "GET /class/list/ HTTP/1.1" 200 16973
+INFO 2024-07-21 13:12:18,974 "GET /sessions/ HTTP/1.1" 200 16684
+INFO 2024-07-21 13:12:21,039 "GET /years/ HTTP/1.1" 200 16684
+INFO 2024-07-21 13:12:23,466 "GET /subject/list/ HTTP/1.1" 200 16207
+INFO 2024-07-21 13:12:25,212 "GET /subject/create/ HTTP/1.1" 200 16941
+INFO 2024-07-21 13:12:33,661 "POST /subject/create/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:12:33,684 "GET /subject/list/ HTTP/1.1" 200 16990
+INFO 2024-07-21 13:12:39,151 "GET /class/list/ HTTP/1.1" 200 16786
+INFO 2024-07-21 13:12:44,967 "GET /result/ HTTP/1.1" 200 15742
+INFO 2024-07-21 13:12:46,073 "GET /result/new/ HTTP/1.1" 200 17573
+INFO 2024-07-21 13:12:58,149 "POST /result/new/ HTTP/1.1" 302 0
+INFO 2024-07-21 13:12:58,171 "GET /result/ HTTP/1.1" 200 15904
+INFO 2024-07-21 13:13:28,467 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-21 13:13:29,513 Watching for file changes with StatReloader
+INFO 2024-07-21 13:13:29,855 "GET /result/ HTTP/1.1" 200 15902
+INFO 2024-07-21 14:19:55,183 "GET /result/delete/1/ HTTP/1.1" 200 15964
+INFO 2024-07-21 14:19:56,347 "GET /result/ HTTP/1.1" 200 15902
+INFO 2024-07-21 14:19:57,237 "GET /result/edit/1/ HTTP/1.1" 200 17572
+INFO 2024-07-21 14:19:59,125 "GET /result/ HTTP/1.1" 200 15902
+INFO 2024-07-21 14:19:59,966 "GET /result/new/ HTTP/1.1" 200 17571
+INFO 2024-07-21 14:20:14,711 "GET /result/ HTTP/1.1" 200 15902
+INFO 2024-07-21 14:20:27,295 "GET /student/students/ HTTP/1.1" 200 17224
+INFO 2024-07-21 14:21:31,733 "GET /student/students/ HTTP/1.1" 200 17224
+INFO 2024-07-21 14:21:34,170 "GET /result/ HTTP/1.1" 200 16680
+INFO 2024-07-21 14:29:46,531 "GET /result/ HTTP/1.1" 200 16629
+INFO 2024-07-21 14:31:28,508 "GET /result/ HTTP/1.1" 200 16489
+INFO 2024-07-21 14:31:49,512 "GET /result/ HTTP/1.1" 200 16492
+INFO 2024-07-21 14:33:35,882 "GET /result/ HTTP/1.1" 200 16492
+INFO 2024-07-21 14:33:36,880 "GET /result/ HTTP/1.1" 200 16492
+INFO 2024-07-21 14:33:37,285 "GET /result/ HTTP/1.1" 200 16492
+ERROR 2024-07-21 14:34:01,425 Internal Server Error: /result/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 125, in get
+    return render(request, 'absences/absence_record_list.html', {'records': records})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 242, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\defaulttags.py", line 479, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\urls\resolvers.py", line 851, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student-detail' with arguments '('',)' not found. 1 pattern(s) tried: ['student/students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2024-07-21 14:34:01,430 "GET /result/ HTTP/1.1" 500 216307
+INFO 2024-07-21 14:34:28,865 "GET /result/ HTTP/1.1" 200 16582
+WARNING 2024-07-21 14:34:30,167 Not Found: /result/undefined
+WARNING 2024-07-21 14:34:30,167 "GET /result/undefined HTTP/1.1" 404 9805
+INFO 2024-07-21 14:34:41,578 "GET /result/ HTTP/1.1" 200 16596
+INFO 2024-07-21 14:35:46,303 "GET /result/ HTTP/1.1" 200 16619
+INFO 2024-07-21 14:35:54,503 "GET /result/ HTTP/1.1" 200 16619
+INFO 2024-07-21 14:36:10,898 "GET /result/ HTTP/1.1" 200 16605
+INFO 2024-07-21 14:36:23,608 "GET /result/ HTTP/1.1" 200 16610
+INFO 2024-07-21 14:36:37,388 "GET /result/ HTTP/1.1" 200 16619
+INFO 2024-07-21 14:37:26,281 "GET /result/ HTTP/1.1" 200 16757
+INFO 2024-07-21 14:37:38,707 "GET /result/ HTTP/1.1" 200 16779
+INFO 2024-07-21 14:37:51,609 "GET /result/ HTTP/1.1" 200 16766
+INFO 2024-07-21 15:14:05,245 C:\Users\K\Documents\GitHub\student-management-system\apps\result\models.py changed, reloading.
+INFO 2024-07-21 15:14:06,395 Watching for file changes with StatReloader
+INFO 2024-07-21 15:18:55,391 Watching for file changes with StatReloader
+INFO 2024-07-21 15:18:58,072 "GET /result/ HTTP/1.1" 200 16709
+INFO 2024-07-21 15:18:58,320 "GET /result/ HTTP/1.1" 200 16709
+INFO 2024-07-21 15:19:02,713 "GET /student/students/ HTTP/1.1" 200 17224
+INFO 2024-07-21 15:19:24,102 "GET /finance/register/ HTTP/1.1" 200 16696
+INFO 2024-07-21 15:19:25,545 "GET /finance/student/form/ HTTP/1.1" 200 3328
+WARNING 2024-07-21 15:21:15,814 Not Found: /api/get_student/
+WARNING 2024-07-21 15:21:15,814 "GET /api/get_student/?studentcode=a004 HTTP/1.1" 404 8595
+INFO 2024-07-21 15:26:03,206 "GET / HTTP/1.1" 200 16930
+INFO 2024-07-21 15:27:06,490 "GET / HTTP/1.1" 200 16930
+INFO 2024-07-21 15:34:05,794 C:\Users\K\Documents\GitHub\student-management-system\school_app\settings.py changed, reloading.
+INFO 2024-07-21 15:34:06,792 Watching for file changes with StatReloader
+INFO 2024-07-21 15:34:34,660 C:\Users\K\Documents\GitHub\student-management-system\school_app\urls.py changed, reloading.
+INFO 2024-07-21 15:34:35,570 Watching for file changes with StatReloader
+INFO 2024-07-21 15:35:07,147 Watching for file changes with StatReloader
+INFO 2024-07-21 15:35:46,376 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\urls.py changed, reloading.
+INFO 2024-07-21 15:35:47,290 Watching for file changes with StatReloader
+INFO 2024-07-21 15:36:06,613 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\urls.py changed, reloading.
+INFO 2024-07-21 15:36:07,391 Watching for file changes with StatReloader
+ERROR 2024-07-21 15:45:18,902 Internal Server Error: /result/view/all
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 94, in get
+    session=request.current_session, term=request.current_term
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WSGIRequest' object has no attribute 'current_term'
+ERROR 2024-07-21 15:45:18,904 "GET /result/view/all HTTP/1.1" 500 84002
+INFO 2024-07-21 15:53:10,745 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\models.py changed, reloading.
+INFO 2024-07-21 15:53:11,634 Watching for file changes with StatReloader
+INFO 2024-07-21 15:55:40,031 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\models.py changed, reloading.
+INFO 2024-07-21 15:55:40,861 Watching for file changes with StatReloader
+INFO 2024-07-21 16:08:00,448 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\urls.py changed, reloading.
+INFO 2024-07-21 16:08:01,259 Watching for file changes with StatReloader
+INFO 2024-07-21 16:17:06,528 C:\Users\K\Documents\GitHub\student-management-system\apps\reports\urls.py changed, reloading.
+INFO 2024-07-21 16:17:07,647 Watching for file changes with StatReloader
+ERROR 2024-07-21 16:17:31,911 Internal Server Error: /result/view/all
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 94, in get
+    session=request.current_session, term=request.current_term
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WSGIRequest' object has no attribute 'current_term'
+ERROR 2024-07-21 16:17:31,913 "GET /result/view/all HTTP/1.1" 500 84002
+INFO 2024-07-21 16:17:34,650 "GET / HTTP/1.1" 200 16922
+INFO 2024-07-21 16:17:37,203 "GET /report/ HTTP/1.1" 200 15734
+INFO 2024-07-21 16:17:39,212 "GET /report/new/ HTTP/1.1" 200 17014
+ERROR 2024-07-21 16:19:57,914 Internal Server Error: /report/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\generic\base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\reports\views.py", line 9, in get
+    return render(request, 'report_students_list.html', {'reports': reports})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader_tags.py", line 228, in do_block
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: 'block' tag with name 'content' appears more than once
+ERROR 2024-07-21 16:19:57,920 "GET /report/ HTTP/1.1" 500 218114
+INFO 2024-07-21 16:20:22,981 "GET /report/ HTTP/1.1" 200 16746
+INFO 2024-07-21 16:20:31,859 "GET /report/ HTTP/1.1" 200 16606
+INFO 2024-07-21 16:20:42,517 "GET /report/ HTTP/1.1" 200 16551
+INFO 2024-07-21 16:32:22,927 "GET /report/ HTTP/1.1" 200 16551

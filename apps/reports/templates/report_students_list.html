@@ -1,0 +1,51 @@
+
+{% extends 'base.html' %}
+
+{% block title %}ລາຍງານຂໍ້ມູນນັກສຶກສາ{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ນັກສຶກສາ</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+    <thead class="thead-light">
+      <tr>
+        <th>ລຳດັບ</th>
+        <th>ລະຫັດນັກສືກສາ</th>
+        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+        <th>ເພດ</th>
+        <th>ອາຍຸ</th>
+        <th>ເບີໂທ</th>
+        <th>ອີເມວ</th>
+        <th>ວັນເດືອນປີເກີດ</th>
+        <th>ບ້ານ</th>
+        <th>ເມືອງ</th>
+        <th>ແຂວງ</th>
+        <th>ຊົນເຜົ່າ</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      {% for student in object_list %}
+      <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
+        <td>{{ forloop.counter }}</td>
+        <td>{{ student.studentcode }}</td>
+        <td>{{ student.studentname }} {{ student.studentsurname }} </td>
+        <td>{{ student.get_gender_display }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.tel }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.date_of_birth }}</td>
+        <td>{{ student.village }}</td>
+        <td>{{ student.district }}</td>
+        <td>{{ student.country }}</td>
+        <td>{{ student.ethnic }}</td>
+      </tr>
+      {% endfor %}
+
+    </tbody>
+  </table>
+</div>
+{% endblock content %}

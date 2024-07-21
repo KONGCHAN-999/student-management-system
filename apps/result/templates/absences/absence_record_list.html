@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}ບັນທຶກການຂາດຮຽນ{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ນັກສຶກສາ</a>
+{% endblock breadcrumb %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+    <thead class="thead-light">
+      <tr>
+        <th>ລຳດັບ</th>
+        <th>ລະຫັດນັກສືກສາ</th>
+        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+        <th>ວິຊາ</th>
+        <th>ຫ້ອງ</th>
+        <th>ພາກຮຽນ</th>
+        <th>ສົກຮຽນ</th>
+        <th>ຈຳນວນຂາດຮຽນ</th>
+        <th>ຈຳນວນເຫດຜົນ</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      {% for record in records %}
+      <tr class='' >
+        <td>{{ forloop.counter }}</td>
+        <td>{{ record.student.studentcode }}</td>
+        <td>{{ record.student.studentname }} {{ record.student.studentsurname }}</td>
+        <td>{{ record.student_class }}</td>
+        <td>{{ record.subject }}</td>
+        <td>{{ record.term }}</td>
+        <td>{{ record.session }}</td>
+        <td>{{ record.ms_amount }}</td>
+        <td>{{ record.not_ms_amount }}</td>
+
+      </tr>
+      {% endfor %}
+
+    </tbody>
+  </table>
+</div>
+{% endblock content %}

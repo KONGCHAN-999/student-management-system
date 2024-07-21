@@ -1,0 +1,11 @@
+{% extends 'base.html' %} 
+
+{% block content %}
+  <h2>{{ form.instance.pk|yesno:"Edit Report,New Report" }}</h2>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+  </form>
+  <a href="{% url 'report_students_list' %}">Cancel</a>
+{% endblock %}

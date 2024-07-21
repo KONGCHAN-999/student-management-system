@@ -1,13 +1,16 @@
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.mixins import LoginRequiredMixin
-from django.shortcuts import redirect, render
+from django.shortcuts import redirect, render, get_object_or_404
 from django.views.generic import DetailView, ListView, View
 
 from apps.students.models import Student
 
 from .forms import CreateResults, EditResults
 from .models import Result
+from .models import AbsenceRecord
+from .forms import AbsenceRecordForm  # We will create this form below
+
 
 
 @login_required
@@ -112,3 +115,47 @@ class ResultListView(LoginRequiredMixin, View):
 
         context = {"results": bulk}
         return render(request, "result/all_results.html", context)
+
+
+#Absence of Students
+
+class AbsenceRecordListView(View):
+    def get(self, request):
+        records = AbsenceRecord.objects.all()
+        return render(request, 'absences/absence_record_list.html', {'records': records})
+
+class AbsenceRecordCreateView(View):
+    def get(self, request):
+        form = AbsenceRecordForm()
+        return render(request, 'absences/absence_record_form.html', {'form': form})
+
+    def post(self, request):
+        form = AbsenceRecordForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('absence_record_list')
+        return render(request, 'absences/absence_record_form.html', {'form': form})
+
+class AbsenceRecordUpdateView(View):
+    def get(self, request, pk):
+        record = get_object_or_404(AbsenceRecord, pk=pk)
+        form = AbsenceRecordForm(instance=record)
+        return render(request, 'absences/absence_record_form.html', {'form': form})
+
+    def post(self, request, pk):
+        record = get_object_or_404(AbsenceRecord, pk=pk)
+        form = AbsenceRecordForm(request.POST, instance=record)
+        if form.is_valid():
+            form.save()
+            return redirect('absence_record_list')
+        return render(request, 'absences/absence_record_form.html', {'form': form})
+
+class AbsenceRecordDeleteView(View):
+    def get(self, request, pk):
+        record = get_object_or_404(AbsenceRecord, pk=pk)
+        return render(request, 'absences/absence_record_confirm_delete.html', {'record': record})
+
+    def post(self, request, pk):
+        record = get_object_or_404(AbsenceRecord, pk=pk)
+        record.delete()
+        return redirect('absence_record_list')

@@ -1,0 +1,11 @@
+{% extends 'base.html' %} 
+
+{% block content %}
+  <h2>Delete Report</h2>
+  <p>Are you sure you want to delete this report?</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Confirm</button>
+  </form>
+  <a href="{% url 'report_students_list' %}">Cancel</a>
+{% endblock %}

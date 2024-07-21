@@ -2,7 +2,7 @@ from django import forms
 from django.forms import modelformset_factory
 
 from apps.corecode.models import AcademicSession, AcademicTerm, Subject
-
+from .models import AbsenceRecord
 from .models import Result
 
 
@@ -17,3 +17,10 @@ class CreateResults(forms.Form):
 EditResults = modelformset_factory(
     Result, fields=("test_score", "exam_score"), extra=0, can_delete=True
 )
+
+
+#Absence of Students
+class AbsenceRecordForm(forms.ModelForm):
+    class Meta:
+        model = AbsenceRecord
+        fields = ['student', 'student_class', 'subject', 'term', 'session', 'ms_amount', 'not_ms_amount']

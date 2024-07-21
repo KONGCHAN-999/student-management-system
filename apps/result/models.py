@@ -5,6 +5,8 @@ from apps.corecode.models import (
     AcademicTerm,
     StudentClass,
     Subject,
+    Year,
+    Session,
 )
 from apps.students.models import Student
 
@@ -32,3 +34,16 @@ class Result(models.Model):
 
     def grade(self):
         return score_grade(self.total_score())
+
+
+class AbsenceRecord(models.Model):
+    student = models.ForeignKey(Student, on_delete=models.CASCADE)
+    student_class = models.ForeignKey(StudentClass, on_delete=models.CASCADE)
+    subject = models.ForeignKey(Subject, on_delete=models.CASCADE)
+    term = models.ForeignKey(AcademicTerm, on_delete=models.CASCADE)
+    session = models.ForeignKey(Session, on_delete=models.CASCADE)
+    ms_amount = models.IntegerField(default=0)       # Amount of missed sessions
+    not_ms_amount = models.IntegerField(default=0)   # Amount of not missed sessions
+
+    def __str__(self):
+        return f"{self.student} - {self.subject} - {self.year}"

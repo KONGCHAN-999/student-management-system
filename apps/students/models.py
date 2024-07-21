@@ -27,7 +27,7 @@ class Student(models.Model):
         ordering = ["studentname", "studentsurname"]
 
     def __str__(self):
-        return f"{self.studentname} {self.studentsurname} )"
+        return f"{self.studentname} {self.studentsurname}"
 
     def get_absolute_url(self):
         return reverse("student-detail", kwargs={"pk": self.pk})

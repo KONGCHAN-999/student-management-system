@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}ລາຍງານຂໍ້ມູນນັກສຶກສາ{% endblock title %}
+
+{% block content %}
+<div class="table-responsive">
+  <table class="table table-bordered">
+    <thead class="thead-light">
+      <tr>
+        <th>ຈຳນວນ</th>
+        <th>ຊາຍ</th>
+        <th>ຍິງ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{{ total_students }}</td>
+        <td>{{ male_students }}</td>
+        <td>{{ female_students }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock content %}

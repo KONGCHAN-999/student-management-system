@@ -15,4 +15,7 @@ urlpatterns = [
     path('teachers/create/', views.TeacherCreateView.as_view(), name='teacher-create'),
     path('teachers/<int:pk>/update/', views.TeacherUpdateView.as_view(), name='teacher-update'),
     path('teachers/<int:pk>/delete/', views.TeacherDeleteView.as_view(), name='teacher-delete'),
+    #report students
+    path('reportstudents/', views.ReportStudentsListView.as_view(), name='report_students_list'),
+
 ]

@@ -7,7 +7,7 @@ from django.http import HttpResponse
 from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
-
+from django.shortcuts import render, get_object_or_404, redirect
 
 from .models import Student, Teachers, StudentBulkUpload
 
@@ -15,7 +15,6 @@ from .models import Student, Teachers, StudentBulkUpload
 class StudentListView(LoginRequiredMixin, ListView):
     model = Student
     template_name = "students/student_list.html"
-
 
 class StudentDetailView(LoginRequiredMixin, DetailView):
     model = Student
@@ -126,3 +125,18 @@ class TeacherDeleteView(DeleteView):
     model = Teachers
     template_name = 'teachers/teacher_confirm_delete.html'
     success_url = reverse_lazy('teacher-list')
+    
+    
+#report students
+
+class ReportStudentsListView(LoginRequiredMixin, ListView):
+    model = Student
+    template_name = "reportstudents/report_students_list.html"
+    context_object_name = "students"
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['total_students'] = Student.objects.count()
+        context['male_students'] = Student.objects.filter(gender='male').count()
+        context['female_students'] = Student.objects.filter(gender='female').count()
+        return context

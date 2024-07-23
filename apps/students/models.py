@@ -31,7 +31,10 @@ class Student(models.Model):
 
     def get_absolute_url(self):
         return reverse("student-detail", kwargs={"pk": self.pk})
- 
+    
+    @classmethod
+    def count_students(cls):
+        return cls.objects.count()
 
 class StudentBulkUpload(models.Model):
     date_uploaded = models.DateTimeField(auto_now=True)

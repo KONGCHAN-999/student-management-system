@@ -8,9 +8,11 @@ from django.urls import reverse_lazy
 from django.views.generic import DetailView, ListView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 from django.shortcuts import render, get_object_or_404, redirect
+from .forms import StudentSearchForm
 
 from .models import Student, Teachers, StudentBulkUpload
-
+from django.http import JsonResponse
+from .models import Student
 
 class StudentListView(LoginRequiredMixin, ListView):
     model = Student
@@ -140,3 +142,39 @@ class ReportStudentsListView(LoginRequiredMixin, ListView):
         context['male_students'] = Student.objects.filter(gender='male').count()
         context['female_students'] = Student.objects.filter(gender='female').count()
         return context
+    
+    
+# def search_student(request):
+#     form = StudentSearchForm()
+#     student = None
+
+#     if 'studentcode' in request.GET:
+#         form = StudentSearchForm(request.GET)
+#         if form.is_valid():
+#             studentcode = form.cleaned_data['studentcode']
+#             try:
+#                 student = Student.objects.get(studentcode=studentcode)
+#             except Student.DoesNotExist:
+#                 student = None
+
+#     return render(request, 'students/search_student.html', {'form': form, 'student': student})
+
+
+def student_search(request):
+    if request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "GET":
+        studentcode = request.GET.get('studentcode', None)
+        if studentcode:
+            try:
+                student = Student.objects.get(studentcode=studentcode)
+                data = {
+                    'studentcode': student.studentcode,
+                    'studentname': student.studentname,
+                    'studentsurname': student.studentsurname,
+                    # Add other fields as needed
+                }
+            except Student.DoesNotExist:
+                data = {'error': 'Student not found'}
+            return JsonResponse(data)
+    else:
+        form = StudentSearchForm()
+        return render(request, 'students/search_student.html', {'form': form})

@@ -1,0 +1,50 @@
+<!-- templates/student_search.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Search</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Search for a Student</h1>
+    <form method="get">
+        {{ form.as_p }}
+    </form>
+
+    <h2>Student Details</h2>
+    <div id="student-details">
+        <p>Student Code: <input type="text" id="studentcode-display" readonly></p>
+        <p>Student Name: <span id="studentname-display"></span></p>
+        <p>Student Surname: <span id="studentsurname-display"></span></p>
+        <!-- Add other fields as needed -->
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $('#studentcode-input').on('input', function() {
+                var studentcode = $(this).val();
+                $.ajax({
+                    url: "{% url 'student_search' %}",
+                    data: {
+                        'studentcode': studentcode
+                    },
+                    dataType: 'json',
+                    success: function(data) {
+                        if (data.error) {
+                            $('#studentcode-display').val('');
+                            $('#studentname-display').text('');
+                            $('#studentsurname-display').text('');
+                            // Clear other fields as needed
+                        } else {
+                            $('#studentcode-display').val(data.studentcode);
+                            $('#studentname-display').text(data.studentname);
+                            $('#studentsurname-display').text(data.studentsurname);
+                            // Update other fields as needed
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

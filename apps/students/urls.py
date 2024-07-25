@@ -17,5 +17,7 @@ urlpatterns = [
     path('teachers/<int:pk>/delete/', views.TeacherDeleteView.as_view(), name='teacher-delete'),
     #report students
     path('reportstudents/', views.ReportStudentsListView.as_view(), name='report_students_list'),
-
+    
+    # path('search/', views.search_student, name='search-student'),
+    path('student-search/', views.student_search, name='student_search'),
 ]

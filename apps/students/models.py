@@ -92,3 +92,13 @@ class Teachers(models.Model):
 
     def get_absolute_url(self):
         return reverse("teacher-detail", kwargs={"pk": self.pk})
+
+
+class StudentRecord(models.Model):
+    studentcode = models.CharField(max_length=200, unique=True)
+    studentname = models.CharField(max_length=200)
+    studentsurname = models.CharField(max_length=200)
+    search_time = models.DateTimeField(default=timezone.now)
+    
+    def __str__(self):
+        return f"{self.studentname} {self.studentsurname} - {self.studentcode}"

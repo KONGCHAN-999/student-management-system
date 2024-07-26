@@ -18,6 +18,7 @@
         <p>Student Surname: <span id="studentsurname-display"></span></p>
         <!-- Add other fields as needed -->
     </div>
+    <button id="save-button" style="display: none;">Save</button>
 
     <script>
         $(document).ready(function() {
@@ -34,12 +35,40 @@
                             $('#studentcode-display').val('');
                             $('#studentname-display').text('');
                             $('#studentsurname-display').text('');
+                            $('#save-button').hide();
                             // Clear other fields as needed
                         } else {
                             $('#studentcode-display').val(data.studentcode);
                             $('#studentname-display').text(data.studentname);
                             $('#studentsurname-display').text(data.studentsurname);
+                            $('#save-button').show();
                             // Update other fields as needed
+                        }
+                    }
+                });
+            });
+
+            $('#save-button').on('click', function() {
+                var studentcode = $('#studentcode-display').val();
+                var studentname = $('#studentname-display').text();
+                var studentsurname = $('#studentsurname-display').text();
+                // Add other fields as needed
+                $.ajax({
+                    type: "POST",
+                    url: "{% url 'student_search' %}",
+                    data: {
+                        'studentcode': studentcode,
+                        'studentname': studentname,
+                        'studentsurname': studentsurname,
+                        // Add other fields as needed
+                        'csrfmiddlewaretoken': '{{ csrf_token }}'
+                    },
+                    dataType: 'json',
+                    success: function(data) {
+                        if (data.success) {
+                            alert(data.success);
+                        } else {
+                            alert(data.error);
                         }
                     }
                 });

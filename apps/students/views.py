@@ -10,9 +10,12 @@ from django.views.generic.edit import CreateView, DeleteView, UpdateView
 from django.shortcuts import render, get_object_or_404, redirect
 from .forms import StudentSearchForm
 
+from .models import StudentRecord
+from .forms import StudentSearchForm
+from django.views.decorators.csrf import csrf_exempt
+
 from .models import Student, Teachers, StudentBulkUpload
 from django.http import JsonResponse
-from .models import Student
 
 class StudentListView(LoginRequiredMixin, ListView):
     model = Student
@@ -160,6 +163,29 @@ class ReportStudentsListView(LoginRequiredMixin, ListView):
 #     return render(request, 'students/search_student.html', {'form': form, 'student': student})
 
 
+# def student_search(request):
+#     if request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "GET":
+#         studentcode = request.GET.get('studentcode', None)
+#         if studentcode:
+#             try:
+#                 student = Student.objects.get(studentcode=studentcode)
+#                 data = {
+#                     'studentcode': student.studentcode,
+#                     'studentname': student.studentname,
+#                     'studentsurname': student.studentsurname,
+#                     # Add other fields as needed
+#                 }
+#             except Student.DoesNotExist:
+#                 data = {'error': 'Student not found'}
+#             return JsonResponse(data)
+#     else:
+#         form = StudentSearchForm()
+#         return render(request, 'students/search_student.html', {'form': form})
+
+
+
+# For save new student in informations
+
 def student_search(request):
     if request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "GET":
         studentcode = request.GET.get('studentcode', None)
@@ -175,6 +201,20 @@ def student_search(request):
             except Student.DoesNotExist:
                 data = {'error': 'Student not found'}
             return JsonResponse(data)
+    elif request.method == "POST":
+        studentcode = request.POST.get('studentcode', None)
+        studentname = request.POST.get('studentname', None)
+        studentsurname = request.POST.get('studentsurname', None)
+        # Add other fields as needed
+        if studentcode and studentname and studentsurname:
+            StudentRecord.objects.create(
+                studentcode=studentcode,
+                studentname=studentname,
+                studentsurname=studentsurname
+                # Add other fields as needed
+            )
+            return JsonResponse({'success': 'Student data saved successfully'})
+        return JsonResponse({'error': 'Failed to save student data'})
     else:
         form = StudentSearchForm()
         return render(request, 'students/search_student.html', {'form': form})

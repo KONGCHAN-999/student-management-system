@@ -5,9 +5,12 @@ from django.urls import reverse_lazy
 from django.http import JsonResponse
 from django.views.generic import DetailView, ListView
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
+from .forms import StudentSearchForm
+from django.views.decorators.csrf import csrf_exempt
+from apps.students.models import Student
 
 from .forms import RegisterStudentForm
-from .models import RegisterStudent, Payment, Student
+from .models import RegisterStudent, Payment
 
 class RegisterStudentListView(LoginRequiredMixin, ListView):
     model = RegisterStudent
@@ -50,30 +53,3 @@ class PaymentListView(ListView):
 #     template_name = 'registers/register_student_form.html'
 #     success_url = reverse_lazy('register_student_list')
 #     success_message = "ບັນທືກຂໍ້ມູນສຳເລັດ"
-
-
-def student_form(request):
-    return render(request, 'my_template.html')
-    
-def get_student(request):
-    student_code = request.GET.get('studentcode')
-    if student_code:
-        try:
-            student = Student.objects.get(studentcode=student_code)
-            data = {
-                'gender': student.gender,
-                'studentname': student.studentname,
-                'studentsurname': student.studentsurname,
-                'date_of_birth': student.date_of_birth.strftime('%Y-%m-%d'),  # format date to string
-                'age': student.age,
-                'tel': student.tel,
-                'email': student.email,
-                'ethnic': student.ethnic,
-                'village': student.village,
-                'district': student.district,
-                'country': student.country,
-            }
-            return JsonResponse(data)
-        except Student.DoesNotExist:
-            return JsonResponse({'error': 'Student not found'}, status=404)
-    return JsonResponse({'error': 'Invalid request'}, status=400)

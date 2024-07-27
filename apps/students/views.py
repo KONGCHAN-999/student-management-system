@@ -186,6 +186,7 @@ class ReportStudentsListView(LoginRequiredMixin, ListView):
 
 # For save new student in informations
 
+@csrf_exempt
 def student_search(request):
     if request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "GET":
         studentcode = request.GET.get('studentcode', None)
@@ -201,7 +202,7 @@ def student_search(request):
             except Student.DoesNotExist:
                 data = {'error': 'Student not found'}
             return JsonResponse(data)
-    elif request.method == "POST":
+    elif request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "POST":
         studentcode = request.POST.get('studentcode', None)
         studentname = request.POST.get('studentname', None)
         studentsurname = request.POST.get('studentsurname', None)

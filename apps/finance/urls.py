@@ -10,6 +10,4 @@ urlpatterns = [
     
     path('payment/', views.PaymentListView.as_view(), name='payment_list'),
     
-    path('student/form/', views.student_form, name='student_form'),
-    path('api/get_student/', views.get_student, name='get_student'),
 ]

@@ -22664,3 +22664,767 @@ INFO 2024-07-26 19:18:43,826 "GET /static/admin/fonts/Roboto-Bold-webfont.woff H
 INFO 2024-07-26 19:18:43,827 "GET /static/admin/fonts/Roboto-Light-webfont.woff HTTP/1.1" 304 0
 INFO 2024-07-26 19:18:46,936 "GET /admin/students/studentrecord/ HTTP/1.1" 200 7054
 INFO 2024-07-26 19:18:46,966 "GET /admin/jsi18n/ HTTP/1.1" 200 3195
+INFO 2024-07-27 12:02:24,797 Watching for file changes with StatReloader
+INFO 2024-07-27 12:02:35,037 "GET / HTTP/1.1" 302 0
+INFO 2024-07-27 12:02:35,114 "GET /accounts/login/?next=/ HTTP/1.1" 200 3305
+INFO 2024-07-27 12:02:35,155 "GET /static/plugins/fontawesome-free/css/all.min.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,161 "GET /static/plugins/toastr/toastr.min.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,164 "GET /static/dist/css/adminlte.min.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,166 "GET /static/plugins/overlayScrollbars/css/OverlayScrollbars.min.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,177 "GET /static/dist/img/images.jfif HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,179 "GET /static/dist/css/login-page.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,179 "GET /static/plugins/jquery/jquery.min.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,181 "GET /static/css/login.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,202 "GET /static/dist/js/jquery.formset.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,203 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,203 "GET /static/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,203 "GET /static/plugins/toastr/toastr.min.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,205 "GET /static/dist/js/adminlte.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,207 "GET /static/dist/js/demo.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:35,318 "GET /static/plugins/fontawesome-free/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+WARNING 2024-07-27 12:02:35,522 Not Found: /favicon.ico
+WARNING 2024-07-27 12:02:35,523 "GET /favicon.ico HTTP/1.1" 404 8670
+INFO 2024-07-27 12:02:42,699 "POST /accounts/login/ HTTP/1.1" 200 3414
+INFO 2024-07-27 12:02:49,807 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2024-07-27 12:02:49,859 "GET / HTTP/1.1" 200 16941
+INFO 2024-07-27 12:02:49,889 "GET /static/assets/data.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,891 "GET /static/plugins/Datatables/datatables.min.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,892 "GET /static/assets/styles.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,892 "GET /static/assets/scripts.js HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,893 "GET /static/plugins/Datatables/datatables.min.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,893 "GET /static/css/home_page2.css HTTP/1.1" 304 0
+INFO 2024-07-27 12:02:49,937 "GET /static/plugins/fontawesome-free/webfonts/fa-regular-400.woff2 HTTP/1.1" 304 0
+INFO 2024-07-27 12:03:02,322 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:03:04,179 "GET /finance/register/new/ HTTP/1.1" 200 19427
+INFO 2024-07-27 12:03:05,822 "GET /student/student-search/ HTTP/1.1" 200 3291
+INFO 2024-07-27 12:03:08,278 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:03:08,543 "GET /student/student-search/?studentcode=st0011 HTTP/1.1" 200 30
+INFO 2024-07-27 12:03:10,045 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:03:21,858 "GET /admin HTTP/1.1" 301 0
+INFO 2024-07-27 12:03:22,065 "GET /admin/ HTTP/1.1" 200 8010
+INFO 2024-07-27 12:03:22,681 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2682
+INFO 2024-07-27 12:03:22,752 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2024-07-27 12:03:22,777 "GET /static/admin/css/base.css HTTP/1.1" 200 21544
+INFO 2024-07-27 12:03:22,797 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2024-07-27 12:03:22,804 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2024-07-27 12:03:22,806 "GET /static/admin/css/responsive.css HTTP/1.1" 200 17905
+INFO 2024-07-27 12:03:22,834 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2024-07-27 12:03:22,838 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2024-07-27 12:03:22,839 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2024-07-27 12:03:24,849 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9669
+INFO 2024-07-27 12:03:24,893 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6811
+INFO 2024-07-27 12:03:24,909 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2024-07-27 12:03:24,921 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2024-07-27 12:03:24,927 "GET /static/admin/js/actions.js HTTP/1.1" 200 8067
+INFO 2024-07-27 12:03:24,933 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9042
+INFO 2024-07-27 12:03:24,937 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2024-07-27 12:03:24,950 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2024-07-27 12:03:24,997 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:03:25,039 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2024-07-27 12:03:25,082 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2024-07-27 12:03:25,152 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2024-07-27 12:03:25,212 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+ERROR 2024-07-27 12:03:29,786 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: students_studentrecord.studentcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 210, in student_search
+    StudentRecord.objects.create(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 1071, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 1112, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: students_studentrecord.studentcode
+ERROR 2024-07-27 12:03:29,800 "POST /student/student-search/ HTTP/1.1" 500 162433
+INFO 2024-07-27 12:03:31,787 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9669
+INFO 2024-07-27 12:03:31,833 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2024-07-27 12:03:33,613 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: students_studentrecord.studentcode
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 210, in student_search
+    StudentRecord.objects.create(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 1071, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\base.py", line 1112, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: students_studentrecord.studentcode
+ERROR 2024-07-27 12:03:33,620 "POST /student/student-search/ HTTP/1.1" 500 162433
+INFO 2024-07-27 12:03:35,244 "GET /student/student-search/?studentcode=st002 HTTP/1.1" 200 78
+INFO 2024-07-27 12:03:36,248 "POST /student/student-search/ HTTP/1.1" 200 46
+INFO 2024-07-27 12:03:38,580 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9972
+INFO 2024-07-27 12:03:38,619 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:04:38,374 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:07:00,397 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:07:02,032 Watching for file changes with StatReloader
+INFO 2024-07-27 12:07:08,334 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-27 12:07:09,746 Watching for file changes with StatReloader
+INFO 2024-07-27 12:07:26,286 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:07:27,789 Watching for file changes with StatReloader
+INFO 2024-07-27 12:08:28,701 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:08:30,219 Watching for file changes with StatReloader
+INFO 2024-07-27 12:09:06,414 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-27 12:09:08,060 Watching for file changes with StatReloader
+INFO 2024-07-27 12:10:05,772 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:10:07,315 Watching for file changes with StatReloader
+INFO 2024-07-27 12:14:15,300 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:14:17,160 Watching for file changes with StatReloader
+INFO 2024-07-27 12:14:34,117 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:14:35,464 Watching for file changes with StatReloader
+INFO 2024-07-27 12:15:01,000 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\forms.py changed, reloading.
+INFO 2024-07-27 12:15:02,556 Watching for file changes with StatReloader
+INFO 2024-07-27 12:17:03,809 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:17:08,558 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:17:10,115 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:17:20,668 "GET /static/plugins/toastr/toastr.js.map HTTP/1.1" 304 0
+INFO 2024-07-27 12:17:20,669 "GET /static/plugins/bootstrap/js/bootstrap.bundle.min.js.map HTTP/1.1" 304 0
+INFO 2024-07-27 12:17:20,671 "GET /static/dist/js/adminlte.js.map HTTP/1.1" 304 0
+INFO 2024-07-27 12:17:20,817 "GET /static/dist/css/adminlte.min.css.map HTTP/1.1" 304 0
+WARNING 2024-07-27 12:17:20,874 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 12:17:22,562 "GET /finance/register/new/ HTTP/1.1" 200 21748
+WARNING 2024-07-27 12:17:23,651 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 12:19:58,862 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:20:01,549 Watching for file changes with StatReloader
+INFO 2024-07-27 12:20:15,038 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:20:17,071 Watching for file changes with StatReloader
+INFO 2024-07-27 12:20:59,364 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:21:00,976 Watching for file changes with StatReloader
+INFO 2024-07-27 12:21:16,342 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:21:17,833 Watching for file changes with StatReloader
+INFO 2024-07-27 12:21:31,792 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:21:33,239 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:21:33,560 "GET /finance/register/new/ HTTP/1.1" 200 21748
+ERROR 2024-07-27 12:21:35,354 Internal Server Error: /finance/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py", line 90, in student_search
+    return render(request, 'student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: student_search.html
+ERROR 2024-07-27 12:21:35,365 "GET /finance/student-search/ HTTP/1.1" 500 90628
+ERROR 2024-07-27 12:22:31,071 Internal Server Error: /finance/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py", line 90, in student_search
+    return render(request, 'student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: student_search.html
+ERROR 2024-07-27 12:22:31,072 "GET /finance/student-search/ HTTP/1.1" 500 90765
+INFO 2024-07-27 12:22:46,493 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\views.py changed, reloading.
+INFO 2024-07-27 12:22:48,136 Watching for file changes with StatReloader
+INFO 2024-07-27 12:22:52,411 C:\Users\K\Documents\GitHub\student-management-system\apps\finance\urls.py changed, reloading.
+INFO 2024-07-27 12:22:53,797 Watching for file changes with StatReloader
+WARNING 2024-07-27 12:22:57,660 Not Found: /finance/student-search/
+WARNING 2024-07-27 12:22:57,661 "GET /finance/student-search/ HTTP/1.1" 404 9821
+INFO 2024-07-27 12:23:02,434 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:23:05,878 "GET /student/student-search/ HTTP/1.1" 200 20244
+INFO 2024-07-27 12:24:00,331 "POST /student/student-search/ HTTP/1.1" 200 40
+INFO 2024-07-27 12:24:02,478 "GET /student/student-search/ HTTP/1.1" 200 20244
+INFO 2024-07-27 12:27:45,605 "GET / HTTP/1.1" 200 16941
+ERROR 2024-07-27 12:27:49,506 Internal Server Error: /result/edit-results/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\result\views.py", line 85, in edit_results
+    session=request.current_session, term=request.current_term
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WSGIRequest' object has no attribute 'current_term'
+ERROR 2024-07-27 12:27:49,511 "GET /result/edit-results/ HTTP/1.1" 500 74707
+INFO 2024-07-27 12:27:59,905 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:28:03,145 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:28:33,372 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-27 12:28:35,348 Watching for file changes with StatReloader
+INFO 2024-07-27 12:29:17,171 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-27 12:29:18,921 Watching for file changes with StatReloader
+INFO 2024-07-27 12:29:32,118 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:29:34,492 "GET /finance/register/new/ HTTP/1.1" 200 21748
+INFO 2024-07-27 12:30:06,078 "GET /costschool/ HTTP/1.1" 200 16250
+INFO 2024-07-27 12:30:07,960 "GET /costschool/create/ HTTP/1.1" 200 16988
+INFO 2024-07-27 12:30:15,697 "POST /costschool/create/ HTTP/1.1" 302 0
+INFO 2024-07-27 12:30:15,738 "GET /costschool/ HTTP/1.1" 200 16826
+INFO 2024-07-27 12:30:20,266 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:30:21,302 "GET /finance/register/new/ HTTP/1.1" 200 21788
+WARNING 2024-07-27 12:31:24,071 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 12:31:58,604 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:32:07,818 "GET /finance/register/new/ HTTP/1.1" 200 21788
+INFO 2024-07-27 12:32:56,132 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:32:56,823 "GET / HTTP/1.1" 200 16941
+INFO 2024-07-27 12:35:49,912 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:35:52,040 Watching for file changes with StatReloader
+INFO 2024-07-27 12:35:54,243 C:\Users\K\Documents\GitHub\student-management-system\apps\students\models.py changed, reloading.
+INFO 2024-07-27 12:35:55,826 Watching for file changes with StatReloader
+INFO 2024-07-27 12:36:00,178 C:\Users\K\Documents\GitHub\student-management-system\apps\students\urls.py changed, reloading.
+INFO 2024-07-27 12:36:01,767 Watching for file changes with StatReloader
+INFO 2024-07-27 12:36:19,780 "GET / HTTP/1.1" 200 16941
+INFO 2024-07-27 12:36:19,976 "GET / HTTP/1.1" 200 16941
+INFO 2024-07-27 12:36:23,632 "GET /student/student-search/ HTTP/1.1" 200 1972
+INFO 2024-07-27 12:36:26,617 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:29,683 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:30,405 "GET /student/student-search/?studentcode=st002 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:35,241 "GET /student/students/ HTTP/1.1" 200 17727
+INFO 2024-07-27 12:36:42,296 "GET /student/student-search/ HTTP/1.1" 200 1972
+INFO 2024-07-27 12:36:44,824 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:45,593 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:46,147 "GET /student/student-search/?studentcode=st003 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:47,485 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:49,897 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:49,930 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:49,955 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:49,967 "GET /student/student-search/?studentcode=st002 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:49,995 "GET /student/student-search/?studentcode=st002 HTTP/1.1" 200 78
+INFO 2024-07-27 12:36:50,267 "GET /student/student-search/?studentcode=st00 HTTP/1.1" 200 30
+INFO 2024-07-27 12:36:50,657 "GET /student/student-search/?studentcode=st002 HTTP/1.1" 200 78
+INFO 2024-07-27 12:37:07,296 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:37:09,067 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:37:10,382 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: student_search.html
+ERROR 2024-07-27 12:37:10,391 "GET /student/student-search/ HTTP/1.1" 500 90769
+INFO 2024-07-27 12:37:30,680 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:37:32,170 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:37:36,974 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:37:36,979 "GET /student/student-search/ HTTP/1.1" 500 91039
+INFO 2024-07-27 12:37:42,307 "GET /student/students/ HTTP/1.1" 200 17727
+ERROR 2024-07-27 12:37:43,826 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:37:43,826 "GET /student/student-search/ HTTP/1.1" 500 90902
+INFO 2024-07-27 12:38:20,392 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:38:22,346 Watching for file changes with StatReloader
+INFO 2024-07-27 12:38:23,093 "GET /student/student-search/ HTTP/1.1" 200 3291
+INFO 2024-07-27 12:38:25,487 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:38:30,812 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9972
+INFO 2024-07-27 12:38:30,969 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:33,994 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9972
+INFO 2024-07-27 12:38:34,071 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:35,545 "GET /admin/students/studentrecord/1/change/ HTTP/1.1" 200 11910
+INFO 2024-07-27 12:38:35,628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:36,230 "GET /static/admin/css/forms.css HTTP/1.1" 200 9090
+INFO 2024-07-27 12:38:36,260 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2024-07-27 12:38:36,276 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2024-07-27 12:38:36,279 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11800
+INFO 2024-07-27 12:38:36,297 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2024-07-27 12:38:36,336 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2024-07-27 12:38:36,478 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2024-07-27 12:38:36,484 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2024-07-27 12:38:37,859 "GET /admin/students/studentrecord/1/delete/ HTTP/1.1" 200 8353
+INFO 2024-07-27 12:38:37,900 "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2024-07-27 12:38:38,731 "POST /admin/students/studentrecord/1/delete/ HTTP/1.1" 302 0
+INFO 2024-07-27 12:38:38,791 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9848
+INFO 2024-07-27 12:38:38,868 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:38,927 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2024-07-27 12:38:40,034 "GET /admin/students/studentrecord/2/change/ HTTP/1.1" 200 11910
+INFO 2024-07-27 12:38:40,098 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:40,950 "GET /admin/students/studentrecord/2/delete/ HTTP/1.1" 200 8353
+INFO 2024-07-27 12:38:41,928 "POST /admin/students/studentrecord/2/delete/ HTTP/1.1" 302 0
+INFO 2024-07-27 12:38:42,003 "GET /admin/students/studentrecord/ HTTP/1.1" 200 8531
+INFO 2024-07-27 12:38:42,087 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:38:45,340 "GET /student/student-search/ HTTP/1.1" 200 3291
+INFO 2024-07-27 12:38:47,800 "GET /student/student-search/?studentcode=st001 HTTP/1.1" 200 78
+INFO 2024-07-27 12:38:51,874 "POST /student/student-search/ HTTP/1.1" 200 46
+INFO 2024-07-27 12:38:56,039 "GET /admin/students/studentrecord/ HTTP/1.1" 200 9669
+INFO 2024-07-27 12:38:56,139 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 12:39:03,226 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:39:05,517 "GET /finance/register/new/ HTTP/1.1" 200 21788
+INFO 2024-07-27 12:39:35,249 "GET /student/student-search/ HTTP/1.1" 200 20244
+INFO 2024-07-27 12:39:36,982 "GET /student/student-search/ HTTP/1.1" 200 20244
+INFO 2024-07-27 12:39:47,595 "GET /student/student-search/ HTTP/1.1" 200 20253
+INFO 2024-07-27 12:39:50,581 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 12:39:53,168 "GET /student/student-search/ HTTP/1.1" 200 20253
+WARNING 2024-07-27 12:40:16,676 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 12:40:56,063 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:40:58,088 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:41:02,464 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:41:02,472 "GET /student/student-search/ HTTP/1.1" 500 91314
+INFO 2024-07-27 12:41:23,748 "GET /finance/register/ HTTP/1.1" 200 16707
+ERROR 2024-07-27 12:41:26,020 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:41:26,022 "GET /student/student-search/ HTTP/1.1" 500 91157
+INFO 2024-07-27 12:41:35,683 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:41:37,300 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:41:37,892 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: student_search.html
+ERROR 2024-07-27 12:41:37,909 "GET /student/student-search/ HTTP/1.1" 500 91024
+INFO 2024-07-27 12:41:41,725 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:41:43,502 Watching for file changes with StatReloader
+INFO 2024-07-27 12:42:13,840 C:\Users\K\Documents\GitHub\student-management-system\apps\students\urls.py changed, reloading.
+INFO 2024-07-27 12:42:15,287 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:42:20,583 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:42:20,596 "GET /student/student-search/ HTTP/1.1" 500 91294
+INFO 2024-07-27 12:42:44,827 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:42:46,594 Watching for file changes with StatReloader
+INFO 2024-07-27 12:42:47,205 "GET /student/student-search/ HTTP/1.1" 200 20253
+INFO 2024-07-27 12:43:23,933 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:43:26,486 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:43:28,271 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: student_search.html
+ERROR 2024-07-27 12:43:28,283 "GET /student/student-search/ HTTP/1.1" 500 90769
+INFO 2024-07-27 12:43:45,805 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:43:47,153 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:43:48,035 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:43:48,041 "GET /student/student-search/ HTTP/1.1" 500 91039
+INFO 2024-07-27 12:59:48,120 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 12:59:50,052 Watching for file changes with StatReloader
+ERROR 2024-07-27 12:59:50,969 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:59:50,984 "GET /student/student-search/ HTTP/1.1" 500 91039
+INFO 2024-07-27 12:59:54,557 "GET /finance/register/ HTTP/1.1" 200 16707
+ERROR 2024-07-27 12:59:56,618 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 12:59:56,620 "GET /student/student-search/ HTTP/1.1" 500 90902
+INFO 2024-07-27 13:04:54,535 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 13:04:56,255 Watching for file changes with StatReloader
+INFO 2024-07-27 13:04:58,055 "GET /student/student-search/ HTTP/1.1" 200 20311
+INFO 2024-07-27 13:05:00,936 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 13:05:03,237 "GET /student/student-search/ HTTP/1.1" 200 20311
+WARNING 2024-07-27 13:05:17,446 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 13:05:18,734 "GET /student/student-search/ HTTP/1.1" 200 20311
+WARNING 2024-07-27 13:05:20,000 "GET /static/plugins/Datatables/pdfmake.min.js.map HTTP/1.1" 404 1870
+INFO 2024-07-27 13:08:27,659 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 13:08:29,636 Watching for file changes with StatReloader
+INFO 2024-07-27 13:08:31,985 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 13:08:33,387 Watching for file changes with StatReloader
+INFO 2024-07-27 13:08:35,469 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 13:08:36,800 Watching for file changes with StatReloader
+ERROR 2024-07-27 13:08:37,457 Internal Server Error: /student/student-search/
+Traceback (most recent call last):
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py", line 221, in student_search
+    return render(request, 'students/student_search.html', {'form': form})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MYFinal_SCHOOL\Django-School-Management-System-master\venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: students/student_search.html
+ERROR 2024-07-27 13:08:37,461 "GET /student/student-search/ HTTP/1.1" 500 91039
+INFO 2024-07-27 13:08:43,488 C:\Users\K\Documents\GitHub\student-management-system\apps\students\views.py changed, reloading.
+INFO 2024-07-27 13:08:45,061 Watching for file changes with StatReloader
+INFO 2024-07-27 13:08:45,695 "GET /student/student-search/ HTTP/1.1" 200 20311
+INFO 2024-07-27 13:09:01,317 "GET /finance/register/ HTTP/1.1" 200 16707
+INFO 2024-07-27 13:09:03,110 "GET /finance/register/new/ HTTP/1.1" 200 21788
+INFO 2024-07-27 13:09:18,050 "GET /finance/register/new/ HTTP/1.1" 200 21797
+INFO 2024-07-27 13:09:50,791 "POST /finance/register/new/ HTTP/1.1" 302 0
+INFO 2024-07-27 13:09:50,879 "GET /finance/register/ HTTP/1.1" 200 17088
+INFO 2024-07-27 13:09:53,091 "GET / HTTP/1.1" 200 16941
+INFO 2024-07-27 13:09:55,621 "GET /student/students/ HTTP/1.1" 200 17727
+INFO 2024-07-27 13:09:57,628 "GET /finance/payment/ HTTP/1.1" 200 16581
+INFO 2024-07-27 13:09:58,983 "GET /finance/register/new/ HTTP/1.1" 200 21797
+INFO 2024-07-27 13:10:14,826 "POST /finance/register/new/ HTTP/1.1" 200 21834
+INFO 2024-07-27 13:10:17,991 "POST /finance/register/new/ HTTP/1.1" 200 21834
+INFO 2024-07-27 13:10:22,015 "GET /finance/payment/ HTTP/1.1" 200 16581
+INFO 2024-07-27 13:10:24,944 "GET /finance/register/ HTTP/1.1" 200 17088
+INFO 2024-07-27 13:10:29,020 "GET /finance/payment/ HTTP/1.1" 200 16581
+INFO 2024-07-27 13:10:31,269 "GET /student/student-search/ HTTP/1.1" 200 20311
+INFO 2024-07-27 13:10:37,100 "GET /result/ HTTP/1.1" 200 16720
+INFO 2024-07-27 13:10:40,649 "GET /student/students/create/ HTTP/1.1" 200 19786
+INFO 2024-07-27 13:10:46,146 "GET /result/ HTTP/1.1" 200 16720
+INFO 2024-07-27 13:10:59,162 "GET /student/students/create/ HTTP/1.1" 200 19786
+INFO 2024-07-27 13:11:04,504 "GET /result/ HTTP/1.1" 200 16720
+INFO 2024-07-27 13:11:10,061 "GET /student/reportstudents/ HTTP/1.1" 200 16070
+INFO 2024-07-27 13:11:14,531 "GET /result/ HTTP/1.1" 200 16720
+INFO 2024-07-27 13:11:42,557 "GET /admin/finance/student/ HTTP/1.1" 200 9585
+INFO 2024-07-27 13:11:42,611 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 13:11:45,579 "GET /admin/finance/student/add/ HTTP/1.1" 200 17033
+INFO 2024-07-27 13:11:45,629 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2024-07-27 13:11:48,200 "GET /admin/finance/student/ HTTP/1.1" 200 9585
+INFO 2024-07-27 13:11:51,971 "GET /student/students/create/ HTTP/1.1" 200 19786
+INFO 2024-07-27 13:12:52,120 "GET /student/students/create/ HTTP/1.1" 200 19786
+INFO 2024-07-27 13:12:58,012 "GET /result/ HTTP/1.1" 200 16707
+INFO 2024-07-27 13:12:59,559 "GET /result/ HTTP/1.1" 200 16707
+INFO 2024-07-27 13:13:01,954 "GET /result/new/ HTTP/1.1" 200 17419
+INFO 2024-07-27 13:13:12,970 "POST /result/new/ HTTP/1.1" 302 0
+INFO 2024-07-27 13:13:13,041 "GET /result/ HTTP/1.1" 200 16957
+INFO 2024-07-27 13:13:33,988 "GET /student/reportstudents/ HTTP/1.1" 200 16070

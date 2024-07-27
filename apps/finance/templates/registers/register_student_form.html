@@ -14,21 +14,28 @@
 
 {% block content %}
 <div class="container mt-4">
-    <form method="post" enctype="multipart/form-data">
+    <form method="post" enctype="multipart/form-data" id="student-form">
         {% csrf_token %}
 
         <div class="form-group">
             <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
-            <!-- <input  type="studentcode" class="form-control"  id="id_studentcode" name="studentcode" value="{{ form.studentcode.value|default_if_none:'' }}" oninput="fetchStudentData()"> -->
-            <input  type="studentcode" class="form-control"  id="id_studentcode" name="studentcode">
-            {% for error in form.studentcode.errors %}
+            <input type="text" class="form-control" id="id_studentcode" name="studentcode">
             <div class="invalid-feedback">This field is required.</div>
-            {% endfor %}
+        </div>
+
+        <div class="form-group">
+            <label for="studentname">ຊື່:</label>
+            <input type="text" class="form-control" id="studentname" name="studentname" readonly>
+        </div>
+
+        <div class="form-group">
+            <label for="studentsurname">ນາມສະກຸນ:</label>
+            <input type="text" class="form-control" id="studentsurname" name="studentsurname" readonly>
         </div>
 
         <div class="form-group">
             <label for="id_registercode">ເລກທີລົງທະບຽນ:</label>
-            <input  type="studentcode" class="form-control"  id="studentname" name="studentname"  >
+            {% render_field form.registercode class="form-control" %}
         </div>
 
         <div class="form-group">
@@ -74,5 +81,58 @@
         <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
     </form>
 </div>
+
+<script>
+    $(document).ready(function() {
+        $('#id_studentcode').on('input', function() {
+            var studentcode = $(this).val();
+            $.ajax({
+                url: "{% url 'student_search' %}",
+                data: {
+                    'studentcode': studentcode
+                },
+                dataType: 'json',
+                success: function(data) {
+                    if (data.error) {
+                        $('#studentname').val('');
+                        $('#studentsurname').val('');
+                        // Clear other fields as needed
+                    } else {
+                        $('#studentname').val(data.studentname);
+                        $('#studentsurname').val(data.studentsurname);
+                        // Update other fields as needed
+                    }
+                }
+            });
+        });
+
+        $('#student-form').on('submit', function(event) {
+            event.preventDefault();
+            var studentcode = $('#id_studentcode').val();
+            var studentname = $('#studentname').val();
+            var studentsurname = $('#studentsurname').val();
+            // Add other fields as needed
+            $.ajax({
+                type: "POST",
+                url: "{% url 'student_search' %}",
+                data: {
+                    'studentcode': studentcode,
+                    'studentname': studentname,
+                    'studentsurname': studentsurname,
+                    // Add other fields as needed
+                    'csrfmiddlewaretoken': '{{ csrf_token }}'
+                },
+                dataType: 'json',
+                success: function(data) {
+                    if (data.success) {
+                        alert(data.success);
+                    } else {
+                        alert(data.error);
+                    }
+                }
+            });
+        });
+    });
+</script>
 
 {% endblock content %}

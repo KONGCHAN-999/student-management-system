@@ -1,131 +1,532 @@
-{% extends 'base.html' %}
-{% load widget_tweaks %}
+{% load static %}
 
-{% block title %}
-<div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
-        href="{% url 'register_student_list' %}">
-        <i class='bx bx-chevron-left'></i>
-        ຍ້ອນກັບ</a>
-    <div>ລົງທະບຽນນັກສືກສາ</div>
-    <div></div>
-</div>
-{% endblock title %}
+<!DOCTYPE html>
+<html lang="en">
 
-{% block content %}
-<div class="container mt-4">
-    <form method="post" enctype="multipart/form-data" id="student-form">
-        {% csrf_token %}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
 
-        <div class="form-group">
-            <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
-            <input type="text" class="form-control" id="id_studentcode" name="studentcode">
-            <div class="invalid-feedback">This field is required.</div>
+  <title>{{ school_name | default:"MySchool" }}</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="{% static 'plugins/fontawesome-free/css/all.min.css' %}">
+  <link rel="stylesheet" href="{% static 'plugins/toastr/toastr.min.css' %}">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!-- overlayScrollbars -->
+  <link rel="stylesheet" href="{% static 'plugins/overlayScrollbars/css/OverlayScrollbars.min.css' %}">
+  <link rel="stylesheet" href="{% static 'plugins/Datatables/datatables.min.css' %}" />
+  <!-- Theme style -->
+  <link rel="stylesheet" href="{% static 'dist/css/adminlte.min.css' %}">
+  <link rel="stylesheet" href="{% static '../static/css/home_page2.css' %}">
+
+  <!-- Google Font: Source Sans Pro -->
+  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+
+  <!-- Dashboard Link -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" />
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700" rel="stylesheet" />
+
+  <link rel="stylesheet" href="{% static 'assets/styles.css' %}" />
+</head>
+
+<body class="hold-transition sidebar-mini layout-fixed layout-navbar-fixed layout-footer-fixed">
+  <div class="wrapper">
+    <!-- Navbar -->
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+      <!-- Left navbar links -->
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+        </li>
+        <li class="nav-item d-none d-sm-inline-block">
+          <a href="{% url 'home' %} " class="nav-link"><i class="fa fa-home"></i></a>
+        </li>
+      </ul>
+
+      <!-- Right navbar links -->
+      <ul class="navbar-nav ml-auto">
+        <!-- Notifications Dropdown Menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link" data-toggle="dropdown" href="#">
+            <i class="far fa-user"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+            <a href="#" class="dropdown-item">
+              <i class="fas fa-user mr-2"></i> ໂປຣໄຟລ໌
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="{% url 'logout' %}" class="dropdown-item">
+              <i class="fas fa-sign-out"></i> ອອກ​ຈາກ ​ລະ​ບົບ
+            </a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-widget="control-sidebar" data-slide="true" href="#" role="button"><i
+              class="fas fa-th-large"></i></a>
+        </li>
+      </ul>
+    </nav>
+    <!-- /.navbar -->
+    <!-- Main Sidebar Container -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+      <!-- Brand Logo -->
+      <a href="{% url 'home' %}" class="brand-link" style="text-align: center;">ວິທະຍາໄລ ລາວ-ເກົາຫຼີ</a>
+
+      <!-- Sidebar -->
+      <div class="sidebar">
+
+        <!-- Sidebar Menu -->
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="/" class="nav-link">
+                <i class='nav-icon bx bxs-dashboard'></i>
+                <p>
+                  ໜ້າຫຼັກ
+                </p>
+              </a>
+            </li>
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class="nav-icon fas fa-bars"></i>
+                <p>
+                  ຈັດການຂໍ້ມູນພື້ນຖານ
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+
+                <li class="nav-item">
+                  <a href="{% url 'student-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-graduation-cap"></i>
+                    <p>
+                      ຂໍ້ມູນນັກສຶກສາ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'staff-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-users"></i>
+                    <p>
+                      ຂໍ້ມູນພະນັກງານ
+                    </p>
+                  </a>
+                </li>
+
+                <li class="nav-item">
+                  <a href="{% url 'teacher-list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-users"></i>
+
+                    <p>
+                      ຂໍ້ມູນອາຈານ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'subjects' %}" class="nav-link">
+                    <i class='nav-icon bx bx-receipt'></i>
+                    <p>
+                      ຂໍ້ມູນວິຊາຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'academic_term_list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-receipt'></i>
+
+                    <p>
+                      ຂໍ້ມູນພາກຮຽນ
+                      <i class="right"></i>
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'year-list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-receipt'></i>
+
+                    <p>
+                      ຂໍ້ມູນຊັ້ນຮຽນ
+                      <i class="right"></i>
+                    </p>
+                  </a>
+                </li>
+
+                <li class="nav-item">
+                  <a href="{% url 'session-list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-receipt'></i>
+
+                    <p>
+                      ຂໍ້ມູນສົກຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'classes' %}" class="nav-link">
+                    <i class='nav-icon bx bx-receipt'></i>
+
+                    <p>
+                      ຂໍ້ມູນຫ້ອງຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'costschool-list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-wallet'></i>
+                    <p>
+                      ຂໍ້ມູນຄ່າຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class='nav-icon bx bxs-user-detail'></i>
+                    <p>
+                      ຂໍ້ມູນຜູ້ໃຊ້
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class="nav-icon fas fa-money-bill-alt"></i>
+                <p>
+                  ລົງທະບຽນ
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class='nav-icon bx bx-wallet'></i>
+                    <p>
+                      ລົງທະບຽນຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'payment_list' %}" class="nav-link">
+                    <i class='nav-icon bx bx-wallet'></i>
+                    <p>
+                      ຊຳລະຄ່າຮຽນ
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class='nav-icon bx bx-notepad'></i>
+                <p>
+                  ການປະເມີນຜົນການຮຽນ
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+                <!-- <li class="nav-item">
+                  <a href="{% url 'create-result' %}" class="nav-link">
+                    <i class='nav-icon bx bx-wallet'></i>
+                    <p>
+                      ໃຫ້ຄະແນນ
+                    </p>
+                  </a>
+                </li> -->
+                <li class="nav-item">
+                  <a href="{% url 'student_search' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ບັນທຶກຄະແນນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'absence_record_list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ບັນທຶກການຂາດຮຽນ
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-header"></li>
+            <li class="nav-item has-treeview">
+              <a href="#" class="nav-link">
+                <i class='nav-icon bx bxs-report'></i>
+                <p>
+                  ລາຍງານ
+                  <i class="fas fa-angle-left right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview box_link_native_menu">
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານການລົງທະບຽນຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານປະເມີນຜົນການຮຽນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="{% url 'report_students_list' %}" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານຂໍ້ມູນສຶກສາ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານຜົນການເລື່ອນຊັ້ນ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານຂໍ້ມູນອາຈານ
+                    </p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="nav-icon fas fa-money-bill-alt"></i>
+                    <p>
+                      ລາຍງານຄ້າງຈ່າຍຄ່າຮຽນ
+                    </p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+
+            <li class="nav-header"></li>
+            <li class="nav-item">
+              <a href="{% url 'configs' %}" class="nav-link">
+                <i class="nav-icon fas fa-cog"></i>
+                <p>
+                  ການຕັ້ງຄ່າ
+                </p>
+              </a>
+            </li>
+
+
+          </ul>
+        </nav>
+        <!-- /.sidebar-menu -->
+      </div>
+      <!-- /.sidebar -->
+    </aside>
+
+    <!-- Content Wrapper. Contains page content -->
+    <div class="content-wrapper">
+      <section class="content-header">
+        <div class="container-fluid">
+          <div class="row mb-1">
+            <div class="col-sm-8">
+              <h1>{% block title %}{% endblock title %}</h1>
+            </div>
+            <div class="col-sm-4">
+              <ol class="breadcrumb float-sm-right">
+                <li class="breadcrumb-item">{% block breadcrumb %}{% endblock breadcrumb %}</li>
+              </ol>
+            </div>
+          </div>
+        </div><!-- /.container-fluid -->
+      </section>
+      <!-- Main content -->
+      <section class="content">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-12">
+              {% block fullcard %}
+              <div class="card">
+                {% block content-header %}{% endblock content-header %}
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col">
+                        <div style="display: flex; justify-content: space-between;">
+                            <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+                                href="{% url 'student_register_list' %}">
+                                <i class='bx bx-chevron-left'></i>
+                                ຍ້ອນກັບ</a>
+                            <div></div>
+                        </div>
+                        {% load widget_tweaks %}
+                        <div>
+                          <div class="container mt-4">
+                            <form method="post" enctype="multipart/form-data" id="student-form">
+                                {% csrf_token %}
+                        
+                                <div class="form-group">
+                                    <label for="id_studentcode">ລະຫັດນັກສືກສາ:</label>
+                                    <input type="text" class="form-control" id="id_studentcode" name="studentcode">
+                                    <div class="invalid-feedback">This field is required.</div>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="studentname">ຊື່:</label>
+                                    <input type="text" class="form-control" id="studentname" name="studentname" readonly>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="studentsurname">ນາມສະກຸນ:</label>
+                                    <input type="text" class="form-control" id="studentsurname" name="studentsurname" readonly>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_registercode">ເລກທີລົງທະບຽນ:</label>
+                                    <input type="text" class="form-control" id="id_registercode" name="registercode">
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_term">ພາກຮຽນ:</label>
+                                    <select class="form-control" id="id_term" name="term">
+                                        {% for term in terms %}
+                                            <option value="{{ term.id }}">{{ term.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_session">ສົກຮຽນ:</label>
+                                    <select class="form-control" id="id_session" name="session">
+                                        {% for session in sessions %}
+                                            <option value="{{ session.id }}">{{ session.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_class_for">ຫ້ອງຮຽນ:</label>
+                                    <select class="form-control" id="id_class_for" name="class_for">
+                                        {% for class in classes %}
+                                            <option value="{{ class.id }}">{{ class.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_date_paid">ວັນທີລົງທະບຽນ:</label>
+                                    <input type="date" class="form-control" id="id_date_paid" name="date_paid">
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_year">ປີ:</label>
+                                    <select class="form-control" id="id_year" name="year">
+                                        {% for year in years %}
+                                            <option value="{{ year.id }}">{{ year.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_cost">ຄ່າຮຽນ:</label>
+                                    <select class="form-control" id="id_cost" name="cost">
+                                        {% for cost in costs %}
+                                            <option value="{{ cost.id }}">{{ cost.cost }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                        
+                                <div class="form-group">
+                                    <label for="id_status">ສະຖານະຈ່າຍ:</label>
+                                    <select class="form-control" id="id_status" name="status">
+                                        <option value="active">ຈ່າຍແລ້ວ</option>
+                                        <option value="closed">ຍັງບໍ່ຈ່າຍ</option>
+                                    </select>
+                                </div>
+                        
+                                <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
+                            </form>
+                        </div>
+                        </div>
+                </div>
+                <!-- ./card-body -->
+
+              </div>
+              {% endblock fullcard %}
+              <!-- /.card -->
+            </div>
+            <!-- /.col -->
+          </div>
+          <!-- /.row -->
         </div>
+        <!--/. container-fluid -->
+      </section>
+      <!-- /.content -->
+    </div>
+    <!-- /.content-wrapper -->
 
-        <!-- <div class="form-group">
-            <label for="studentname">ຊື່:</label>
-            <input type="text" class="form-control" id="studentname" name="studentname" readonly>
-        </div>
+    <!-- Control Sidebar -->
+    <aside class="control-sidebar control-sidebar-dark">
+      <!-- Control sidebar content goes here -->
+    </aside>
+    <!-- /.control-sidebar -->
 
-        <div class="form-group">
-            <label for="studentsurname">ນາມສະກຸນ:</label>
-            <input type="text" class="form-control" id="studentsurname" name="studentsurname" readonly>
-        </div> -->
 
-        <div class="form-group">
-            <label for="id_registercode">ເລກທີລົງທະບຽນ:</label>
-            {% render_field form.registercode class="form-control" %}
-        </div>
+  </div>
 
-        <div class="form-group">
-            <label for="id_student">ນັກສຶກສາ:</label>
-            {% render_field form.student class="form-control" %}
-        </div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-        <div class="form-group">
-            <label for="id_term">ພາກຮຽນ:</label>
-            {% render_field form.term class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_session">ສົກຮຽນ:</label>
-            {% render_field form.session class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_class_for">ຫ້ອງຮຽນ:</label>
-            {% render_field form.class_for class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_date_paid">ວັນທີລົງທະບຽນ:</label>
-            {% render_field form.date_paid class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_year">ປີ:</label>
-            {% render_field form.year class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_cost">ຄ່າຮຽນ:</label>
-            {% render_field form.cost class="form-control" %}
-        </div>
-
-        <div class="form-group">
-            <label for="id_status">ສະຖານະຈ່າຍ:</label>
-            {% render_field form.status class="form-control" %}
-        </div>
-
-        <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
-    </form>
-</div>
-
-<script>
+  <script>
     $(document).ready(function() {
         $('#id_studentcode').on('input', function() {
             var studentcode = $(this).val();
-            $.ajax({
-                url: "{% url 'student_search' %}",
-                data: {
-                    'studentcode': studentcode
-                },
-                dataType: 'json',
-                success: function(data) {
-                    if (data.error) {
-                        $('#studentname').val('');
-                        $('#studentsurname').val('');
-                        // Clear other fields as needed
-                    } else {
-                        $('#studentname').val(data.studentname);
-                        $('#studentsurname').val(data.studentsurname);
-                        // Update other fields as needed
+            if (studentcode) {
+                $.ajax({
+                    type: "GET",
+                    url: "{% url 'student_search' %}",
+                    data: {
+                        'studentcode': studentcode,
+                    },
+                    dataType: 'json',
+                    success: function(data) {
+                        if (data.error) {
+                            alert(data.error);
+                        } else {
+                            $('#studentname').val(data.studentname).prop('readonly', true);
+                            $('#studentsurname').val(data.studentsurname).prop('readonly', true);
+                        }
                     }
-                }
-            });
+                });
+            }
         });
 
-        $('#student-form').on('submit', function(event) {
-            event.preventDefault();
-            var studentcode = $('#id_studentcode').val();
-            var studentname = $('#studentname').val();
-            var studentsurname = $('#studentsurname').val();
-            // Add other fields as needed
+        $('form').on('submit', function(e) {
+            e.preventDefault();
+            var formData = $(this).serialize();
             $.ajax({
                 type: "POST",
                 url: "{% url 'student_search' %}",
-                data: {
-                    'studentcode': studentcode,
-                    'studentname': studentname,
-                    'studentsurname': studentsurname,
-                    // Add other fields as needed
-                    'csrfmiddlewaretoken': '{{ csrf_token }}'
-                },
+                data: formData,
                 dataType: 'json',
                 success: function(data) {
-                    if (data.success) {
-                        alert(data.success);
+                    if (data.redirect) {
+                        window.location.href = data.redirect;
                     } else {
                         alert(data.error);
                     }
@@ -135,4 +536,11 @@
     });
 </script>
 
-{% endblock content %}
+  {% block morejs %}
+
+  {% endblock morejs %}
+
+
+</body>
+
+</html>

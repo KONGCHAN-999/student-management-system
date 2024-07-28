@@ -1,0 +1,16 @@
+<!-- templates/result/update_result.html -->
+{% extends 'base.html' %}
+
+{% block title %}
+    Update Result
+{% endblock title %}
+
+{% block content %}
+<div class="container mt-4">
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Update</button>
+    </form>
+</div>
+{% endblock content %}

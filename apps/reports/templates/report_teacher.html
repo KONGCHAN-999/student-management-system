@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}ລາຍງານຂໍ້ມູນອາຈານ{% endblock title %}
+
+{% block content %}
+<div class="mb-3">
+  <form method="get" action="{% url 'student-report' %}">
+    <label for="session_id"><strong>ປີ: 2023-2024</strong></label>
+  </form>
+</div>
+
+<div class="mb-3">
+  <table class="table table-bordered">
+    <thead>
+      <tr class="thead-light">
+        <th>ຈໍານວນ</th>
+        <th>ຊາຍ</th>
+        <th>ຍິງ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>17</td>
+        <td>10</td>
+        <td>7</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock content %}

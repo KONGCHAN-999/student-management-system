@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content-header %}
+<div class="card-header">
+    <div style="display: flex; justify-content: space-between;">
+        <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
+            href="{% url 'student_register_list' %}">
+            <i class='bx bx-chevron-left'></i>
+            ຍ້ອນກັບ</a>
+        <div style="font-size: 20px;">ລາຍລະອຽດຂໍ້ມູນລົງທະບຽນນັກສືກສາ</div>
+        <div></div>
+    </div>
+    <!-- <div class="card-tools">
+        <a class="btn btn-warning" style="color: #FFF;" href="#">
+            <i class="fas fa-edit"></i>
+            ແກ້ໄຂ</a>
+        <a class="btn btn-danger" href="#">
+            <i class='bx bx-trash '></i>
+            ລົບ</a>
+    </div> -->
+</div>
+{% endblock content-header %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Student Register Detail</h2>
+    <dl class="row" >
+        <dt class="col-sm-3">ລະຫັດນັກສືກສາ</dt>
+        <dd class="col-sm-9">{{ student_register.studentcode }}</dd>
+
+        <dt class="col-sm-3">ຊື່ນັກສືກສາ</dt>
+        <dd class="col-sm-9">{{ student_register.studentname }}</dd>
+
+        <dt class="col-sm-3">ນາມສະກຸນ</dt>
+        <dd class="col-sm-9">{{ student_register.studentsurname }}</dd>
+
+        <dt class="col-sm-3">ເລກທີລົງທະບຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.registercode }}</dd>
+
+        <dt class="col-sm-3">ພາກຮຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.term }}</dd>
+
+        <dt class="col-sm-3">ສົກຮຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.session }}</dd>
+
+        <dt class="col-sm-3">ຫ້ອງຮຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.class_for }}</dd>
+
+        <dt class="col-sm-3">ວັນທີລົງທະບຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.date_paid }}</dd>
+
+        <dt class="col-sm-3">ປີຮຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.year }}</dd>
+
+        <dt class="col-sm-3">ຄ່າຮຽນ</dt>
+        <dd class="col-sm-9">{{ student_register.cost }}</dd>
+
+        <dt class="col-sm-3">ສະຖານະຈ່າຍ</dt>
+        <dd class="col-sm-9">{{ student_register.status }}</dd>
+    </dl>
+</div>
+{% endblock content %}

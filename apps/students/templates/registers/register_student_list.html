@@ -4,7 +4,7 @@
 {% block title %}ຂໍ້ມູນລົງທະບຽນຮຽນ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'register_student_create' %}"><i class="fas fa-plus"></i> ລົງທະບຽນ</a>
+<a class="btn btn-primary" href="{% url 'student_search' %}"><i class="fas fa-plus"></i> ລົງທະບຽນ</a>
 {% endblock breadcrumb %}
 
 {% block content %}
@@ -27,11 +27,11 @@
     </thead>
     <tbody>
       {% for register_student in object_list %}
-      <tr class='clickable-row' data-href="{% url 'register_student_detail' register_student.id %}">
+      <tr class='clickable-row' data-href="{% url 'student_register_detail' register_student.id %}">
         <td>{{ forloop.counter }}</td>
         <td>{{ register_student.registercode }}</td>
         <td>{{ register_student.studentcode }}</td>
-        <td>{{ register_student.student }}</td>
+        <td>{{ register_student.studentname }} {{ register_student.studentsurname }}</td>
         <td>{{ register_student.term }}</td>
         <td>{{ register_student.session }}</td>
         <td>{{ register_student.class_for }}</td>

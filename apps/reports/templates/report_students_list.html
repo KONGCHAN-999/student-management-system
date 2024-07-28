@@ -1,40 +1,35 @@
-
 {% extends 'base.html' %}
 
 {% block title %}ລາຍງານຂໍ້ມູນນັກສຶກສາ{% endblock title %}
 
-{% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ນັກສຶກສາ</a>
-{% endblock breadcrumb %}
-
 {% block content %}
-<div class="table-responsive">
-  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
-    <thead class="thead-light">
-      <tr>
-        <th>ລຳດັບ</th>
-        <th>ລະຫັດນັກສືກສາ</th>
-        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
-        <th>ເພດ</th>
-        <th>ອາຍຸ</th>
-        <th>ເບີໂທ</th>
-        <th>ອີເມວ</th>
-        <th>ວັນເດືອນປີເກີດ</th>
-        <th>ບ້ານ</th>
-        <th>ເມືອງ</th>
-        <th>ແຂວງ</th>
-        <th>ຊົນເຜົ່າ</th>
+<div class="mb-3">
+  <form method="get" action="{% url 'student-report' %}">
+    <label for="session_id"><strong>Select Session:</strong></label>
+    <select name="session_id" id="session_id" onchange="this.form.submit()">
+      <option value="">All Sessions</option>
+      {% for session in sessions %}
+        <option value="{{ session.id }}" {% if session.id|stringformat:"s" == selected_session_id %}selected{% endif %}>{{ session.name }}</option>
+      {% endfor %}
+    </select>
+  </form>
+</div>
+
+<div class="mb-3">
+  <table class="table table-bordered">
+    <thead>
+      <tr class="thead-light">
+        <th>ຈໍານວນ</th>
+        <th>ຊາຍ</th>
+        <th>ຍິງ</th>
       </tr>
     </thead>
     <tbody>
-
-      {% for student in object_list %}
-      <tr class=''>
-        <td>{{ forloop.counter }}</td>
-        <td>{{ student.studentname}}</td>
+      <tr>
+        <td>{{ student_count }}</td>
+        <td>{{ male_count }}</td>
+        <td>{{ female_count }}</td>
       </tr>
-      {% endfor %}
-
     </tbody>
   </table>
 </div>

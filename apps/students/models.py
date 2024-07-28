@@ -4,6 +4,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.core.validators import RegexValidator, EmailValidator
 from apps.corecode.models import StudentClass
+from apps.corecode.models import Session, AcademicTerm, StudentClass, Year, CostSchool2
 
 class Student(models.Model):
    
@@ -102,3 +103,28 @@ class StudentRecord(models.Model):
     
     def __str__(self):
         return f"{self.studentname} {self.studentsurname} - {self.studentcode}"
+    
+class StudentRegister(models.Model):
+    studentcode = models.CharField(max_length=200, unique=True)
+    studentname = models.CharField(max_length=200)
+    studentsurname = models.CharField(max_length=200)
+    search_time = models.DateTimeField(default=timezone.now)
+    registercode = models.CharField(max_length=200, unique=True)
+    term = models.ForeignKey(AcademicTerm, on_delete=models.CASCADE)
+    session = models.ForeignKey(Session, on_delete=models.CASCADE)
+    class_for = models.ForeignKey(StudentClass, on_delete=models.CASCADE)
+    date_paid = models.DateField(default=timezone.now)    
+    year = models.ForeignKey(Year, on_delete=models.CASCADE)
+    cost = models.ForeignKey(CostSchool2, on_delete=models.CASCADE)
+    
+    status = models.CharField(
+        max_length=20,
+        choices=[("active", "ຈ່າຍແລ້ວ"), ("closed", "ຍັງບໍ່ຈ່າຍ")],
+        default="active",
+    )
+    
+    def __str__(self):
+        return f"{self.studentname} {self.studentsurname} - {self.studentcode}"
+    
+    def get_absolute_url(self):
+        return reverse('student_register_detail', kwargs={'pk': self.pk})

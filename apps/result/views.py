@@ -5,11 +5,13 @@ from django.shortcuts import redirect, render, get_object_or_404
 from django.views.generic import DetailView, ListView, View
 
 from apps.students.models import Student
+from apps.corecode.models import AcademicTerm
 
 from .forms import CreateResults, EditResults
 from .models import Result
 from .models import AbsenceRecord
 from .forms import AbsenceRecordForm  # We will create this form below
+from .forms import ResultForm
 
 
 
@@ -72,49 +74,63 @@ def create_result(request):
     return render(request, "result/create_result.html", {"students": students})
 
 
-@login_required
-def edit_results(request):
-    if request.method == "POST":
-        form = EditResults(request.POST)
+# @login_required
+# def edit_results(request):
+#     if request.method == "POST":
+#         form = EditResults(request.POST)
+#         if form.is_valid():
+#             form.save()
+#             messages.success(request, "Results successfully updated")
+#             return redirect("edit-results")
+#     else:
+#         results = Result.objects.filter(
+#             session=request.current_session, term=request.AcademicTerm
+#         )
+#         form = EditResults(queryset=results)
+#     return render(request, "result/edit_results.html", {"formset": form})
+
+
+
+def create_result(request):
+    if request.method == 'POST':
+        form = ResultForm(request.POST)
         if form.is_valid():
             form.save()
-            messages.success(request, "Results successfully updated")
-            return redirect("edit-results")
+            return redirect('student_results')  # Redirect to the results page after saving
     else:
-        results = Result.objects.filter(
-            session=request.current_session, term=request.current_term
-        )
-        form = EditResults(queryset=results)
-    return render(request, "result/edit_results.html", {"formset": form})
+        form = ResultForm()
+    
+    return render(request, 'result/create_result.html', {'form': form})
 
-
-class ResultListView(LoginRequiredMixin, View):
-    def get(self, request, *args, **kwargs):
-        results = Result.objects.filter(
-            session=request.current_session, term=request.current_term
-        )
-        bulk = {}
-
-        for result in results:
-            test_total = 0
-            exam_total = 0
-            subjects = []
-            for subject in results:
-                if subject.student == result.student:
-                    subjects.append(subject)
-                    test_total += subject.test_score
-                    exam_total += subject.exam_score
-
-            bulk[result.student.id] = {
-                "student": result.student,
-                "subjects": subjects,
-                "test_total": test_total,
-                "exam_total": exam_total,
-                "total_total": test_total + exam_total,
+def student_results(request):
+    results = Result.objects.all()
+    results_dict = {}
+    for result in results:
+        if result.student not in results_dict:
+            results_dict[result.student] = {
+                'student': result.student,
+                'subjects': [],
             }
+        results_dict[result.student]['subjects'].append(result)
+    return render(request, 'result/student_results.html', {'results': results_dict})
 
-        context = {"results": bulk}
-        return render(request, "result/all_results.html", context)
+def update_result(request, pk):
+    result = get_object_or_404(Result, pk=pk)
+    if request.method == 'POST':
+        form = ResultForm(request.POST, instance=result)
+        if form.is_valid():
+            form.save()
+            return redirect('student_results')
+    else:
+        form = ResultForm(instance=result)
+    return render(request, 'result/update_result.html', {'form': form})
+
+def delete_result(request, pk):
+    result = get_object_or_404(Result, pk=pk)
+    if request.method == 'POST':
+        result.delete()
+        return redirect('student_results')
+    return render(request, 'result/delete_result.html', {'result': result})
 
 
 #Absence of Students

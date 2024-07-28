@@ -62,7 +62,7 @@ var spark1 = {
   },
   colors: ['#DCE6EC'],
   title: {
-    text: '$424,652',
+    text: '4',
     offsetX: 30,
     style: {
       fontSize: '24px',
@@ -70,7 +70,7 @@ var spark1 = {
     }
   },
   subtitle: {
-    text: 'Sales',
+    text: 'ນັກຮຽນ',
     offsetX: 30,
     style: {
       fontSize: '14px',
@@ -108,7 +108,7 @@ var spark2 = {
   },
   colors: ['#DCE6EC'],
   title: {
-    text: '$235,312',
+    text: '5',
     offsetX: 30,
     style: {
       fontSize: '24px',
@@ -116,7 +116,7 @@ var spark2 = {
     }
   },
   subtitle: {
-    text: 'Expenses',
+    text: 'ອາຈານ',
     offsetX: 30,
     style: {
       fontSize: '14px',
@@ -155,7 +155,7 @@ var spark3 = {
   colors: ['#008FFB'],
   //colors: ['#5564BE'],
   title: {
-    text: '$135,965',
+    text: '5',
     offsetX: 30,
     style: {
       fontSize: '24px',
@@ -163,7 +163,7 @@ var spark3 = {
     }
   },
   subtitle: {
-    text: 'Profits',
+    text: 'ອາຈານ',
     offsetX: 30,
     style: {
       fontSize: '14px',
@@ -202,7 +202,7 @@ var spark4 = {
   colors: ['#008FFB'],
   //colors: ['#5564BE'],
   title: {
-    text: '$135,965',
+    text: '4',
     offsetX: 30,
     style: {
       fontSize: '24px',
@@ -210,7 +210,7 @@ var spark4 = {
     }
   },
   subtitle: {
-    text: 'Profits',
+    text: 'ພານັກງານ',
     offsetX: 30,
     style: {
       fontSize: '14px',

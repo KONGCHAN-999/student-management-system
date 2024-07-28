@@ -29,8 +29,8 @@
 
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
   <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700" rel="stylesheet" />
-
   <link rel="stylesheet" href="{% static 'assets/styles.css' %}" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 
 <body class="hold-transition sidebar-mini layout-fixed layout-navbar-fixed layout-footer-fixed">
@@ -85,7 +85,7 @@
 
             <li class="nav-header"></li>
             <li class="nav-item has-treeview">
-              <a href="/" class="nav-link">
+              <a href="{% url 'dashboard' %}" class="nav-link">
                 <i class='nav-icon bx bxs-dashboard'></i>
                 <p>
                   ໜ້າຫຼັກ
@@ -207,7 +207,7 @@
               </a>
               <ul class="nav nav-treeview box_link_native_menu">
                 <li class="nav-item">
-                  <a href="{% url 'register_student_list' %}" class="nav-link">
+                  <a href="{% url 'student_register_list' %}" class="nav-link">
                     <i class='nav-icon bx bx-wallet'></i>
                     <p>
                       ລົງທະບຽນຮຽນ
@@ -243,7 +243,7 @@
                   </a>
                 </li> -->
                 <li class="nav-item">
-                  <a href="{% url 'student_search' %}" class="nav-link">
+                  <a href="{% url 'student_results' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ບັນທຶກຄະແນນ
@@ -272,7 +272,7 @@
               </a>
               <ul class="nav nav-treeview box_link_native_menu">
                 <li class="nav-item">
-                  <a href="{% url 'edit-results' %}" class="nav-link">
+                  <a href="{% url 'report_register' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານການລົງທະບຽນຮຽນ
@@ -280,7 +280,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'view-results' %}" class="nav-link">
+                  <a href="{% url 'report_stady' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານປະເມີນຜົນການຮຽນ
@@ -288,7 +288,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'report_students_list' %}" class="nav-link">
+                  <a href="{% url 'student-report' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານຂໍ້ມູນສຶກສາ
@@ -296,7 +296,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'view-results' %}" class="nav-link">
+                  <a href="{% url 'uplevel' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານຜົນການເລື່ອນຊັ້ນ
@@ -304,7 +304,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'view-results' %}" class="nav-link">
+                  <a href="{% url 'report_teacher' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານຂໍ້ມູນອາຈານ
@@ -312,7 +312,7 @@
                   </a>
                 </li>
                 <li class="nav-item">
-                  <a href="{% url 'view-results' %}" class="nav-link">
+                  <a href="{% url 'report_notpay' %}" class="nav-link">
                     <i class="nav-icon fas fa-money-bill-alt"></i>
                     <p>
                       ລາຍງານຄ້າງຈ່າຍຄ່າຮຽນ
@@ -321,18 +321,6 @@
                 </li>
               </ul>
             </li>
-
-
-            <li class="nav-header"></li>
-            <li class="nav-item">
-              <a href="{% url 'configs' %}" class="nav-link">
-                <i class="nav-icon fas fa-cog"></i>
-                <p>
-                  ການຕັ້ງຄ່າ
-                </p>
-              </a>
-            </li>
-
 
           </ul>
         </nav>
@@ -445,7 +433,9 @@
   {% block morejs %}
 
   {% endblock morejs %}
-
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>

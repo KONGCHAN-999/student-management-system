@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}ລາຍງານຄ້າງຈ່າຍຄ່າຮຽນ{% endblock title %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+    <thead class="thead-light">
+      <tr>
+        <th>ລຳດັບ</th>
+        <th>ລະຫັດນັກສືກສາ</th>
+        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+        <th>ຫ້ອງ</th>
+        <th>ປີ</th>
+        <th>ສະຖານະຈ່າຍ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class='clickable-row'>
+        <td>1</td>
+        <td>ST001</td>
+        <td>ນາງ ດອກຈັນ ອີນທະສອນ</td>
+        <td>BC021</td>
+        <td>2</td>
+        <td>ຍັງບໍ່ຈ່າຍ</td>
+      </tr>
+      <tr class='clickable-row'>
+        <td>2</td>
+        <td>ST002</td>
+        <td>ນາງ ດາວ ລີ</td>
+        <td>BC021</td>
+        <td>2</td>
+        <td>ຍັງບໍ່ຈ່າຍ</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock content %}
+
+<!-- {% block morejs %}
+<script>
+  $('#studenttable').DataTable({
+  });
+</script>
+{% endblock morejs %} -->
+

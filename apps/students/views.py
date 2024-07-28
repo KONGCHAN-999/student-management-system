@@ -9,8 +9,11 @@ from django.views.generic import DetailView, ListView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 from django.shortcuts import render, get_object_or_404, redirect
 from .forms import StudentSearchForm
+from django.contrib.auth.decorators import login_required
 
-from .models import StudentRecord
+from apps.corecode.models import Session, AcademicTerm, Subject, StudentClass, Year, CostSchool2
+from apps.result.models import Result
+from .models import StudentRecord, StudentRegister
 from .forms import StudentSearchForm
 from django.views.decorators.csrf import csrf_exempt
 
@@ -79,8 +82,8 @@ class StudentBulkUploadView(LoginRequiredMixin, SuccessMessageMixin, CreateView)
     fields = ["csv_file"]
     success_url = "/student/list"
     success_message = "Successfully uploaded students"
-
-
+    
+    
 class DownloadCSVView(LoginRequiredMixin, View):
     def get(self, request, *args, **kwargs):
         response = HttpResponse(content_type="text/csv")
@@ -186,6 +189,15 @@ class ReportStudentsListView(LoginRequiredMixin, ListView):
 
 # For save new student in informations
 
+class StudentRegisterListView(LoginRequiredMixin, ListView):
+    model = StudentRegister
+    template_name = 'registers/register_student_list.html'
+    context_object_name = 'object_list'
+
+def student_register_detail(request, pk):
+    student_register = get_object_or_404(StudentRegister, pk=pk)
+    return render(request, 'registers/student_register_detail.html', {'student_register': student_register})
+
 @csrf_exempt
 def student_search(request):
     if request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "GET":
@@ -202,20 +214,78 @@ def student_search(request):
             except Student.DoesNotExist:
                 data = {'error': 'Student not found'}
             return JsonResponse(data)
-    elif request.headers.get('x-requested-with') == 'XMLHttpRequest' and request.method == "POST":
-        studentcode = request.POST.get('studentcode', None)
-        studentname = request.POST.get('studentname', None)
-        studentsurname = request.POST.get('studentsurname', None)
-        # Add other fields as needed
-        if studentcode and studentname and studentsurname:
-            StudentRecord.objects.create(
+    elif request.method == "POST":
+        studentcode = request.POST.get('studentcode')
+        studentname = request.POST.get('studentname')
+        studentsurname = request.POST.get('studentsurname')
+        registercode = request.POST.get('registercode')
+        term_id = request.POST.get('term')
+        session_id = request.POST.get('session')
+        class_for_id = request.POST.get('class_for')
+        date_paid = request.POST.get('date_paid')
+        year_id = request.POST.get('year')
+        cost_id = request.POST.get('cost')
+        status = request.POST.get('status')
+
+        # Debug statements
+        print("Received data:", request.POST)
+
+        if all([studentcode, studentname, studentsurname, registercode, term_id, session_id, class_for_id, date_paid, year_id, cost_id, status]):
+            term = get_object_or_404(AcademicTerm, id=term_id)
+            session = get_object_or_404(Session, id=session_id)
+            class_for = get_object_or_404(StudentClass, id=class_for_id)
+            year = get_object_or_404(Year, id=year_id)
+            cost = get_object_or_404(CostSchool2, id=cost_id)
+
+            student_register = StudentRegister.objects.create(
                 studentcode=studentcode,
                 studentname=studentname,
-                studentsurname=studentsurname
-                # Add other fields as needed
+                studentsurname=studentsurname,
+                registercode=registercode,
+                term=term,
+                session=session,
+                class_for=class_for,
+                date_paid=date_paid,
+                year=year,
+                cost=cost,
+                status=status
             )
-            return JsonResponse({'success': 'Student data saved successfully'})
+            return JsonResponse({'redirect': student_register.get_absolute_url()})
         return JsonResponse({'error': 'Failed to save student data'})
     else:
+        terms = AcademicTerm.objects.all()
+        sessions = Session.objects.all()
+        classes = StudentClass.objects.all()
+        years = Year.objects.all()
+        costs = CostSchool2.objects.all()
         form = StudentSearchForm()
-        return render(request, 'students/search_student.html', {'form': form})
+        context = {
+            'form': form,
+            'terms': terms,
+            'sessions': sessions,
+            'classes': classes,
+            'years': years,
+            'costs': costs,
+        }
+        return render(request, 'registers/register_student_form.html', context)
+    
+    
+
+@login_required
+def dashboard(request):
+    total_students = Student.objects.count()
+    total_results = Result.objects.count()
+    total_teachers = Teachers.objects.count()
+    total_subject = Subject.objects.count()
+    
+    recent_results = Result.objects.select_related('student', 'session', 'term', 'subject').order_by('-id')[:10]
+    
+    context = {
+        'total_students': total_students,
+        'total_results': total_results,
+        'total_teachers': total_teachers,
+        'recent_results': recent_results,
+        'total_subject': total_subject,
+    }
+    
+    return render(request, 'dashboard.html', context)

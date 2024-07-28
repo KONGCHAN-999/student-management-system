@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}ລາຍງານຜົນການເລື່ອນຊັ້ນ{% endblock title %}
+
+{% block content %}
+<div class="table-responsive">
+  <table id="studenttable" class="table table-bordered table-hover" data-page-length='100'>
+    <thead class="thead-light">
+      <tr>
+        <th>ລຳດັບ</th>
+        <th>ລະຫັດນັກສືກສາ</th>
+        <th>ຊື່ ແລະ ນາມສະກຸນ</th>
+        <th>ຫ້ອງ</th>
+        <th>ປີ</th>
+        <th>ສະຖານະ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class='clickable-row'>
+        <td>1</td>
+        <td>ST001</td>
+        <td>ນາງ ດອກຈັນ ອີນທະສອນ</td>
+        <td>BC021</td>
+        <td>2</td>
+        <td>ຕົກ</td>
+      </tr>
+      <tr class='clickable-row'>
+        <td>2</td>
+        <td>ST002</td>
+        <td>ນາງ ດາວ ລີ</td>
+        <td>BC021</td>
+        <td>2</td>
+        <td>ຜ່ານ</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock content %}

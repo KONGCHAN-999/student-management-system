@@ -3,7 +3,7 @@
 {% block title %}ຂໍ້ມູນນັກສຶກສາ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ນັກສຶກສາ</a>
+<a data-modal class="btn btn-primary" href="{% url 'student-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ນັກສຶກສາ</a>
 <a class="btn btn-primary" href="{% url 'student-upload' %}"><i class="fas fa-upload"></i> ອັບໂຫຼດນັກສືກສາ</a>
 {% endblock breadcrumb %}
 
@@ -29,7 +29,7 @@
     <tbody>
 
       {% for student in object_list %}
-      <tr class='clickable-row' data-href="{% url 'student-detail' student.id %}">
+      <tr data-modal class='clickable-row' data-href="{% url 'student-detail' student.id %}">
         <td>{{ forloop.counter }}</td>
         <td>{{ student.studentcode }}</td>
         <td>{{ student.studentname }} {{ student.studentsurname }} </td>

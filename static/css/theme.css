@@ -628,6 +628,33 @@ hr { border-top-color: var(--c-border); }
 .modal-content { border: 0; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
 .modal-header, .modal-footer { border-color: var(--c-border); }
 
+/* --------------------------------------------------------------------------
+   Page popup (#pageModal): add / edit / detail pages shown in a dialog
+   -------------------------------------------------------------------------- */
+#pageModal .modal-header {
+  align-items: center; gap: 10px; padding: 16px 20px;
+  position: sticky; top: 0; background: var(--c-surface); z-index: 2;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+#pageModal .modal-title { font-size: 1.15rem; font-weight: 600; margin-right: auto; }
+#pageModal .modal-header-actions { display: flex; gap: 8px; }
+#pageModal .modal-header-actions:empty { display: none; }
+#pageModal .close {
+  margin: 0; padding: 0; width: 36px; height: 36px; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 24px; opacity: .6; text-shadow: none;
+}
+#pageModal .close:hover { opacity: 1; background: var(--c-surface-2); }
+#pageModal .modal-body { padding: 20px 24px 24px; }
+#pageModal .modal-body > .row { margin: 0; }
+#pageModal .card { box-shadow: none; border: 0; margin: 0; }
+#pageModal .card-body { padding: 0; }
+#pageModal .container, #pageModal .container.mt-4, #pageModal form .container.mt-4 { max-width: none; margin-top: 0 !important; padding: 0; }
+#pageModal form .btn.w-100[type="submit"] { position: sticky; bottom: 0; }
+#pageModal .form-grid { column-gap: 16px; }
+.pm-loading { display: flex; align-items: center; justify-content: center; min-height: 200px; }
+@media (min-width: 1200px) { #pageModal .modal-xl { max-width: 1000px; } }
+
 /* Mobile */
 @media (max-width: 767.98px) {
   html { font-size: 14.5px; }

@@ -209,6 +209,20 @@
       </section>
     </div>
 
+    <!-- Page popup: add / edit / detail pages load here (app.js, links with data-modal) -->
+    <div class="modal fade" id="pageModal" tabindex="-1" role="dialog" aria-labelledby="pageModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pageModalTitle"></h5>
+            <div class="modal-header-actions"></div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="ປິດ"><i class="bx bx-x"></i></button>
+          </div>
+          <div class="modal-body" id="pageModalBody"></div>
+        </div>
+      </div>
+    </div>
+
     <!-- Delete confirmation popup (opened by app.js for any link to a /delete/ URL) -->
     <div class="modal fade" id="confirmDeleteModal" tabindex="-1" role="dialog" aria-labelledby="confirmDeleteTitle" aria-hidden="true">
       <div class="modal-dialog modal-dialog-centered" role="document" style="max-width:440px">
@@ -273,6 +287,7 @@
     // Rows that open a detail page
     $(document).on('click', '.clickable-row', function (e) {
       if ($(e.target).closest('a, button, input, select, form').length) return;
+      if ($(this).is('[data-modal]') && !(e.ctrlKey || e.metaKey || e.shiftKey)) return;   // app.js opens a popup
       var href = $(this).data('href');
       if (href) window.location = href;
     });

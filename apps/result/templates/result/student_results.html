@@ -3,7 +3,7 @@
 {% block title %}ບັນທຶກຄະແນນ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'create_result' %}"><i class="bx bx-plus"></i> ເພີ່ມຄະແນນ</a>
+<a data-modal class="btn btn-primary" href="{% url 'create_result' %}"><i class="bx bx-plus"></i> ເພີ່ມຄະແນນ</a>
 {% endblock breadcrumb %}
 
 {% block fullcard %}
@@ -33,7 +33,7 @@
             <td class="text-right">{{ subject.total_score }}</td>
             <td class="text-center">{% if subject.grade %}<span class="badge badge-primary">{{ subject.grade }}</span>{% endif %}</td>
             <td class="text-right">
-              <a href="{% url 'update_result' subject.pk %}" class="btn btn-sm btn-outline-primary"><i class="bx bx-edit"></i> ແກ້ໄຂ</a>
+              <a data-modal href="{% url 'update_result' subject.pk %}" class="btn btn-sm btn-outline-primary"><i class="bx bx-edit"></i> ແກ້ໄຂ</a>
               <a href="{% url 'delete_result' subject.pk %}" class="btn btn-sm btn-outline-danger"
                  data-name="{{ result.student }} · {{ subject.subject }}"><i class="bx bx-trash"></i> ລົບ</a>
             </td>

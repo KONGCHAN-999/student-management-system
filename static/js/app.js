@@ -74,12 +74,14 @@
     });
   }
 
-  /* 4. Required fields get a star; long forms get two columns on desktop. */
-  function enhanceForms() {
-    $('.content form').find('input[required], select[required], textarea[required]').each(function () {
-      if (this.id) $('label[for="' + this.id + '"]').addClass('required');
+  /* 4. Forms: required stars, two columns for long forms, and the small
+        helpers several forms share (age from date of birth, phone prefix). */
+  function enhanceForms($root) {
+    $root = $root || $('.content');
+    $root.find('form').find('input[required], select[required], textarea[required]').each(function () {
+      if (this.id) $root.find('label[for="' + this.id + '"]').addClass('required');
     });
-    $('.content form').each(function () {
+    $root.find('form').each(function () {
       var $f = $(this);
       if ($f.find('table').length) return;
       if ($f.children('.form-group').length >= 8) {
@@ -87,6 +89,27 @@
         $f.children('.form-group').has('textarea, input[type="file"]').addClass('span-2');
       }
     });
+    formHelpers($root);
+  }
+
+  function ageFrom(value) {
+    var dob = new Date(value);
+    if (isNaN(dob)) return '';
+    var now = new Date(), age = now.getFullYear() - dob.getFullYear();
+    var m = now.getMonth() - dob.getMonth();
+    if (m < 0 || (m === 0 && now.getDate() < dob.getDate())) age--;
+    return age >= 0 ? age : '';
+  }
+
+  function formHelpers($root) {
+    var $dob = $root.find('#id_date_of_birth');
+    if ($dob.length) {
+      $dob.attr('max', new Date().toISOString().slice(0, 10));
+      var $age = $root.find('#id_age');
+      $dob.off('change.age').on('change.age', function () { if ($age.length) $age.val(ageFrom(this.value)); });
+    }
+    var $tel = $root.find('#id_tel');
+    if ($tel.length && !$.trim($tel.val())) $tel.val('+856 20 ');
   }
 
   /* 5. Delete links open a confirmation popup instead of a separate page.
@@ -106,16 +129,18 @@
     return title;
   }
 
-  $(document).on('click', 'a[href*="/delete/"]:not([data-no-popup])', function (e) {
-    if (e.ctrlKey || e.metaKey || e.shiftKey || e.which === 2) return;   // allow open-in-new-tab
-    var $modal = $('#confirmDeleteModal');
-    if (!$modal.length || !$.fn.modal) return;                          // fall back to the delete page
-    e.preventDefault();
-    var name = itemName($(this));
-    $('#confirmDeleteForm').attr('action', this.getAttribute('href'));
+  function confirmDelete(href, name) {
+    $('#confirmDeleteForm').attr('action', href);
     var $what = $('#confirmDeleteWhat').empty();
     if (name) $what.append(document.createTextNode('ທ່ານກຳລັງຈະລົບ '), $('<strong>').text('"' + name + '"'), '.<br>');
-    $modal.modal('show');
+    $('#confirmDeleteModal').modal('show');
+  }
+
+  $(document).on('click', 'a[href*="/delete/"]:not([data-no-popup])', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.which === 2) return;   // allow open-in-new-tab
+    if (!$('#confirmDeleteModal').length || !$.fn.modal) return;        // fall back to the delete page
+    e.preventDefault();
+    confirmDelete(this.getAttribute('href'), itemName($(this)));
   });
   $('#confirmDeleteModal').on('shown.bs.modal', function () {
     $(this).find('[data-dismiss="modal"]').trigger('focus');            // safe default: Cancel
@@ -142,6 +167,113 @@
       var l = $(this).data('label'); if (l) $(this).html(l);
     });
   });
+
+  /* 7. Popup pages: links and rows with data-modal load the add / edit /
+        detail page into #pageModal. Forms submit from inside the popup:
+        a redirect means saved, so the current page reloads and shows the
+        toast; any other answer (validation errors) is shown in the popup. */
+  var $pm = $('#pageModal'), $pmBody = $('#pageModalBody'), $pmTitle = $('#pageModalTitle'),
+      $pmActions = $pm.find('.modal-header-actions'), pmUrl = null;
+
+  function pmLoading() {
+    $pmBody.html('<div class="pm-loading"><span class="spinner-border text-primary"></span></div>');
+  }
+
+  function pmError(msg) {
+    $pmBody.prepend($('<div class="alert alert-danger"></div>').text(msg));
+  }
+
+  function pmRender(html, url) {
+    var $doc = $('<div>').append($.parseHTML(html, document, false));   // scripts are not run
+    if ($doc.find('#login-form').length) { window.location = url; return; }   // session ended
+    var $content = $doc.find('.content > .container-fluid').first();
+    if (!$content.length) { window.location = url; return; }
+
+    // Title: the page heading without its back button
+    var $title = $doc.find('.page-title').first().clone();
+    $title.find('.btn-back').remove();
+    var title = $.trim($title.text());
+    var $cardHeader = $content.find('.card-header').first();
+    if (!title && $cardHeader.length) {
+      var $t = $cardHeader.find('.title-text, .card-title').first();
+      title = $.trim($t.text());
+    }
+    $pmTitle.text(title);
+
+    // Header buttons (edit / delete on detail pages) move to the popup header
+    $pmActions.empty();
+    if ($cardHeader.length) {
+      $cardHeader.find('.card-tools').children('a, button').appendTo($pmActions);
+      $cardHeader.remove();
+    }
+    $content.find('.btn-back').remove();
+    $content.find('.title-row').each(function () { if (!$.trim($(this).text())) $(this).remove(); });
+
+    $pmBody.empty().append($content.children());
+    var big = $pmBody.find('form').children('.form-group').length >= 8 || $pmBody.find('.form-group.border-bottom.row').length;
+    $pm.find('.modal-dialog').toggleClass('modal-xl', !!big).toggleClass('modal-lg', !big);
+    pmUrl = url;
+    enhanceForms($pmBody);
+    $pmBody.find('input:visible, select:visible, textarea:visible').not('[readonly]').first().trigger('focus');
+  }
+
+  function pmOpen(url) {
+    $pmTitle.text(''); $pmActions.empty(); pmLoading();
+    if (!$pm.hasClass('show')) $pm.modal('show');
+    $.ajax({ url: url, dataType: 'html' })
+      .done(function (html) { pmRender(html, url); })
+      .fail(function () { window.location = url; });       // fall back to the full page
+  }
+
+  $(document).on('click', 'a[data-modal]', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.which === 2 || !$pm.length) return;
+    e.preventDefault();
+    pmOpen(this.getAttribute('href'));
+  });
+  $(document).on('click', 'tr[data-modal]', function (e) {
+    if ($(e.target).closest('a, button, input, select, form').length) return;
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !$pm.length) return;
+    var href = $(this).data('href');
+    if (href) pmOpen(href);
+  });
+
+  // Delete from inside the popup: close it first, then ask for confirmation
+  $pm.on('click', 'a[href*="/delete/"]', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.which === 2) return;
+    e.preventDefault(); e.stopPropagation();
+    var href = this.getAttribute('href');
+    var name = $(this).data('name') || $.trim($pmBody.find('h5:first').text()) || $pmTitle.text();
+    $pm.one('hidden.bs.modal', function () { confirmDelete(href, name); });
+    $pm.modal('hide');
+  });
+
+  $pmBody.on('submit', 'form', function (e) {
+    var form = this, method = (form.getAttribute('method') || 'get').toLowerCase();
+    if (method !== 'post') return;
+    e.preventDefault();
+    var $btn = $(form).find('button[type="submit"], input[type="submit"]');
+    var label = $btn.first().html();
+    $btn.prop('disabled', true).filter('button').html('<span class="spinner-border spinner-border-sm mr-1"></span> ກຳລັງບັນທຶກ...');
+    var action = form.getAttribute('action') || pmUrl;
+    fetch(action, { method: 'POST', body: new FormData(form), credentials: 'same-origin', redirect: 'manual' })
+      .then(function (res) {
+        if (res.type === 'opaqueredirect' || (res.status >= 300 && res.status < 400)) {
+          window.location.reload();                          // saved: reload shows the toast
+          return null;
+        }
+        return res.text().then(function (html) {
+          if (res.ok) { pmRender(html, pmUrl); return; }
+          $btn.prop('disabled', false).first().html(label);
+          pmError('ບັນທຶກບໍ່ສຳເລັດ (' + res.status + '). ກະລຸນາລອງໃໝ່.');
+        });
+      })
+      .catch(function () {
+        $btn.prop('disabled', false).first().html(label);
+        pmError('ເຊື່ອມຕໍ່ບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.');
+      });
+  });
+
+  $pm.on('hidden.bs.modal', function () { $pmBody.empty(); $pmActions.empty(); pmUrl = null; });
 
   $(function () {
     markActiveNav();

@@ -1,6 +1,6 @@
 {% extends 'base.html' %} {% block title %}ຂໍ້ມູນພະນັກງານ{% endblock title %} 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'staff-create' %}">
+<a data-modal class="btn btn-primary" href="{% url 'staff-create' %}">
   <i class="fas fa-plus"></i> ເພີ່ມ ພະນັກງານ
 </a>
 {% endblock breadcrumb %} 
@@ -25,7 +25,7 @@
   </thead>
   <tbody>
     {% for staff in object_list %}
-    <tr class="clickable-row" data-href="{% url 'staff-detail' staff.id %}">
+    <tr data-modal class="clickable-row" data-href="{% url 'staff-detail' staff.id %}">
       <td>{{ forloop.counter }}</td>
       <td>{{ staff.staffcode }}</td>
       <td>{{ staff.last_name }} {{ staff.first_name }}</td>

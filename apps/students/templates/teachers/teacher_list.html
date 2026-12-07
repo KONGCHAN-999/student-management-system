@@ -3,7 +3,7 @@
 {% block title %}ຂໍ້ມູນອາຈານ{% endblock title %}
 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'teacher-create' %}"><i class="fas fa-plus"></i> ເພີ່ມອາຈານ</a>
+<a data-modal class="btn btn-primary" href="{% url 'teacher-create' %}"><i class="fas fa-plus"></i> ເພີ່ມອາຈານ</a>
 {% endblock breadcrumb %}
 
 {% block content %}
@@ -28,7 +28,7 @@
     <tbody>
 
       {% for teacher in object_list %}
-      <tr class='clickable-row' data-href="{% url 'teacher-detail' teacher.id %}">
+      <tr data-modal class='clickable-row' data-href="{% url 'teacher-detail' teacher.id %}">
         <td>{{ forloop.counter }}</td>
         <td>{{ teacher.teachercode }}</td>
         <td>{{ teacher.teachername }} {{ teacher.teachersurname }} </td>

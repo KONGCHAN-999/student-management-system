@@ -1,7 +1,7 @@
 {% extends 'base.html' %} {% load widget_tweaks %} {% block title %}
 ຂໍ້ມູນວິຊາ {% endblock title %} 
 {% block breadcrumb %}
-<a class="btn btn-primary" href="{% url 'subject-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ວິຊາໃໝ່</a>
+<a data-modal class="btn btn-primary" href="{% url 'subject-create' %}"><i class="fas fa-plus"></i> ເພີ່ມ ວິຊາໃໝ່</a>
 {% endblock breadcrumb %}
 {% block content %}
 <div class="row">
@@ -23,7 +23,7 @@
           <td>{{ object }}</td>
           <td>{{ object.year }}</td>
           <td>
-            <a href="{% url 'subject-update' object.id %}" class="btn btn-sm btn-outline-primary"
+            <a data-modal href="{% url 'subject-update' object.id %}" class="btn btn-sm btn-outline-primary"
               ><i class="fa fa-edit"></i> ແກ້ໄຂ</a
             >
             <a href="{% url 'subject-delete' object.id %}" class="btn btn-sm btn-outline-danger">

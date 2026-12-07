@@ -18,15 +18,18 @@ def create_result(request):
         # after visiting the second page
         if "finish" in request.POST:
             form = CreateResults(request.POST)
+            studentlist = request.POST.get("students", "")
             if form.is_valid():
                 subjects = form.cleaned_data["subjects"]
                 session = form.cleaned_data["session"]
                 term = form.cleaned_data["term"]
-                students = request.POST["students"]
                 results = []
-                for student in students.split(","):
+                skipped = []
+                for student in studentlist.split(","):
                     stu = Student.objects.get(pk=student)
-                    if stu.current_class:
+                    if not stu.current_class:
+                        skipped.append(str(stu))
+                    else:
                         for subject in subjects:
                             check = Result.objects.filter(
                                 session=session,
@@ -47,7 +50,23 @@ def create_result(request):
                                 )
 
                 Result.objects.bulk_create(results)
+                if skipped:
+                    messages.warning(
+                        request,
+                        "Skipped students with no class: " + ", ".join(skipped),
+                    )
                 return redirect("edit-results")
+
+            # Invalid form: show page 2 again with the errors and the same students.
+            return render(
+                request,
+                "result/create_result_page2.html",
+                {
+                    "students": studentlist,
+                    "form": form,
+                    "count": len([s for s in studentlist.split(",") if s]),
+                },
+            )
 
         # after choosing students
         id_list = request.POST.getlist("students")

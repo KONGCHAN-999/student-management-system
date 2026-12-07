@@ -1,67 +1,74 @@
-# Django-School-Management-System
+# School Management System (Lao localization)
 
-This app is meant to be used by school manager to manage their school records:
- - student data
- - staff
- - results and
- - finances.
+A Django web app that school administrators use to manage student and staff records, academic sessions and terms, exam results, and fee invoices.
 
-It currently doesn't allow students/staff to login.
+> **About this project.** This is a fork of the open-source
+> [Django-School-Management-System](https://github.com/adigunsherif/Django-School-Management-System)
+> by Adigun Sherif (MIT License). I used it as a base while I was a student,
+> to learn Django and to adapt it for a Lao-speaking school. The section
+> [What I changed](#what-i-changed) lists my own work.
 
+## Features
 
-## Demo
-Demo has stopped working on https://django-school-app.herokuapp.com/ since Heroku has stopped their free version.
+From the original project:
+
+- Student and staff records (create, edit, list, detail pages)
+- Academic sessions, terms, classes and subjects
+- Result entry and result sheets per class
+- Invoices and receipts for school fees
+- Site settings (school name, address and so on)
+- Admin login (students and staff cannot log in)
+
+## What I changed
+
+| Change | Why |
+|---|---|
+| **Lao-language navigation.** The sidebar menu is translated to Lao (ຈັດການຂໍ້ມູນນັກຮຽນ, ອາຈານ, ປີ, ເທີມ, ວິຊາຮຽນ, ຫ້ອງຮຽນ). | The target users are Lao school staff. |
+| **Flatter menu.** Sessions, terms, subjects and classes are top-level links instead of a collapsed sub-menu. | These pages are used every day, so they should be one click away. |
+| **Longer term names.** `AcademicTerm.name` grew from 20 to 255 characters, with a migration (`corecode/0005`). | Term names written in Lao did not fit in 20 characters. |
+| **No crash without a current session or term.** Middleware, the context processor and the "current session" view now handle having no current session or term, instead of raising `DoesNotExist` or `AttributeError` on every page. Tests in `apps/corecode/tests/test_context_processors.py`. | On a fresh database, or after the current term was deleted, the whole site went down. |
+| **Upgraded to Django 5.0 and Python 3.13.** | The original pinned Django 3.2, which is no longer supported. |
+| Small UI tweaks, such as centering the school name in the sidebar. | |
+
+## Tech stack
+
+Python 3.13 · Django 5.0 · SQLite · AdminLTE 3 (Bootstrap 4) · jQuery DataTables
+
+## Getting started
+
 ```bash
+git clone <this-repo-url>
+cd student-management-system
+
+python -m venv venv
+# Windows (cmd):        venv\Scripts\activate.bat
+# Windows (PowerShell): .\venv\Scripts\Activate.ps1
+# macOS / Linux:        source venv/bin/activate
+
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+
+Open http://127.0.0.1:8000 and log in with the demo admin account that `migrate` creates:
+
+```
 username: admin
 password: admin123
 ```
 
-## Usage
-Install in a Virtual Environment. Once you have set up a VE, clone this project
-```bash
-git clone https://github.com/adigunsherif/Django-School-Management-System.git
-```
-Then
+If port 8000 is in use, run `python manage.py runserver 8080`.
+
+## Running tests
 
 ```bash
-cd Django-School-Management-System
-```
-Run
-
-```python
-pip install -r requirements.txt #install required packages
-python manage.py migrate # run first migration
-python manage.py runserver # run the server
-```
-Then locate http://172.0.0.1:8000
-
-## Admin Login
-When you run migrate, a superuser is created.
-```bash
-username: admin
-password: admin123
-```
-
-## Roadmap
-To build a fully fledged open source school management.
-
-## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-Please make sure to update tests as appropriate.
-
-## Coding Standards
-```bash
-isort .
-black .
-```
-
-## Test
-```base
 python manage.py test
 ```
 
-## License
-[MIT](https://choosealicense.com/licenses/mit/)
+## Note on production use
 
-## Actively under development
+This is a portfolio and learning project. The settings are for local development only (`DEBUG = True`, a hard-coded `SECRET_KEY`, a default admin password). Change these before you deploy it anywhere.
+
+## License
+
+MIT. See [LICENSE.txt](LICENSE.txt). Original work © 2020 Adigun Sherif.

@@ -2,8 +2,8 @@
 {% load widget_tweaks %}
 
 {% block title %}
-<div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; margin-right: 14rem;"
+<div class="title-row">
+    <a class="btn btn-light btn-back"
         href="{% url 'staff-detail' object.id %}">
         <i class='bx bx-chevron-left'></i>
         ຍ້ອນກັບ</a>
@@ -16,7 +16,26 @@
 <div class="container mt-4">
     <form method="post" enctype="multipart/form-data">
         {% csrf_token %}
-        {{ form|crispy }}
+        {% if form.non_field_errors %}
+        <div class="alert alert-danger">{{ form.non_field_errors|join:" " }}</div>
+        {% endif %}
+        {% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}
+        {% for field in form.visible_fields %}
+        <div class="form-group">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {% if field.field.widget.input_type == 'file' %}
+            {% render_field field class="form-control-file" %}
+            {% elif field.field.widget.input_type == 'checkbox' %}
+            {% render_field field class="ml-2" %}
+            {% elif field.errors %}
+            {% render_field field class="form-control is-invalid" %}
+            {% else %}
+            {% render_field field class="form-control" %}
+            {% endif %}
+            {% for error in field.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+            {% if field.help_text %}<small class="form-text">{{ field.help_text }}</small>{% endif %}
+        </div>
+        {% endfor %}
         <button type="submit" class="btn btn-primary w-100 p-2">ບັນທຶກ</button>
     </form>
 </div>

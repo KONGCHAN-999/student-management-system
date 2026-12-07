@@ -10,6 +10,8 @@ from django.views.generic.edit import CreateView, DeleteView, UpdateView
 from django.shortcuts import render, get_object_or_404, redirect
 from .forms import StudentSearchForm
 from django.contrib.auth.decorators import login_required
+from django.contrib import messages
+from apps.corecode.mixins import DeleteMessageMixin
 
 from apps.corecode.models import Session, AcademicTerm, Subject, StudentClass, Year, CostSchool2
 from apps.result.models import Result
@@ -71,9 +73,10 @@ class StudentUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
             return self.form_invalid(form)
         return super().form_valid(form)
 
-class StudentDeleteView(LoginRequiredMixin, DeleteView):
+class StudentDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = Student
     success_url = reverse_lazy("student-list")
+    success_message = "ລົບຂໍ້ມູນນັກສຶກສາສຳເລັດ"
 
 
 class StudentBulkUploadView(LoginRequiredMixin, SuccessMessageMixin, CreateView):
@@ -129,10 +132,11 @@ class TeacherUpdateView(SuccessMessageMixin, UpdateView):
     template_name = 'teachers/teacher_form.html'
     success_message = "ອັບເດດຂໍ້ມູນອາຈານສຳເລັດ."
 
-class TeacherDeleteView(DeleteView):
+class TeacherDeleteView(DeleteMessageMixin, DeleteView):
     model = Teachers
     template_name = 'teachers/teacher_confirm_delete.html'
     success_url = reverse_lazy('teacher-list')
+    success_message = "ລົບຂໍ້ມູນອາຈານສຳເລັດ"
     
     
 #report students
@@ -250,8 +254,9 @@ def student_search(request):
                 cost=cost,
                 status=status
             )
+            messages.success(request, "ລົງທະບຽນຮຽນສຳເລັດ")
             return JsonResponse({'redirect': student_register.get_absolute_url()})
-        return JsonResponse({'error': 'Failed to save student data'})
+        return JsonResponse({'error': 'ກະລຸນາປ້ອນຂໍ້ມູນໃຫ້ຄົບທຸກຊ່ອງ'})
     else:
         terms = AcademicTerm.objects.all()
         sessions = Session.objects.all()

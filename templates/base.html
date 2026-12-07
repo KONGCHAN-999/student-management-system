@@ -1,447 +1,286 @@
-{% load static %}
-
-<!DOCTYPE html>
-<html lang="en">
+{% load static %}<!DOCTYPE html>
+<html lang="lo">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>{% block page_title %}{{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}{% endblock page_title %}</title>
 
-  <title>{{ school_name | default:"MySchool" }}</title>
+  <!-- Fonts: Inter for Latin, Noto Sans Lao for Lao -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Lao:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome Icons -->
+  <!-- Icons -->
   <link rel="stylesheet" href="{% static 'plugins/fontawesome-free/css/all.min.css' %}">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+  <!-- Plugins -->
   <link rel="stylesheet" href="{% static 'plugins/toastr/toastr.min.css' %}">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  <!-- overlayScrollbars -->
   <link rel="stylesheet" href="{% static 'plugins/overlayScrollbars/css/OverlayScrollbars.min.css' %}">
-  <link rel="stylesheet" href="{% static 'plugins/Datatables/datatables.min.css' %}" />
-  <!-- Theme style -->
+  <link rel="stylesheet" href="{% static 'plugins/Datatables/datatables.min.css' %}">
+
+  <!-- AdminLTE (includes Bootstrap 4) + our theme -->
   <link rel="stylesheet" href="{% static 'dist/css/adminlte.min.css' %}">
-  <link rel="stylesheet" href="{% static '../static/css/home_page2.css' %}">
-
-  <!-- Google Font: Source Sans Pro -->
-  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
-
-  <!-- Dashboard Link -->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" />
-
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700" rel="stylesheet" />
-  <link rel="stylesheet" href="{% static 'assets/styles.css' %}" />
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+  {% block extra_css %}{% endblock extra_css %}
 </head>
 
-<body class="hold-transition sidebar-mini layout-fixed layout-navbar-fixed layout-footer-fixed">
+<body class="hold-transition sidebar-mini layout-fixed layout-navbar-fixed">
   <div class="wrapper">
-    <!-- Navbar -->
-    <nav class="main-header navbar navbar-expand navbar-white navbar-light">
-      <!-- Left navbar links -->
-      <ul class="navbar-nav">
+
+    <!-- Top bar -->
+    <nav class="main-header navbar navbar-expand">
+      <ul class="navbar-nav align-items-center">
         <li class="nav-item">
-          <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+          <a class="nav-link topbar-toggle" data-widget="pushmenu" href="#" role="button" aria-label="ເປີດ/ປິດ ເມນູ">
+            <i class="bx bx-menu"></i>
+          </a>
         </li>
-        <li class="nav-item d-none d-sm-inline-block">
-          <a href="{% url 'home' %} " class="nav-link"><i class="fa fa-home"></i></a>
+        {% if current_session %}
+        <li class="nav-item d-flex">
+          <span class="session-chip" title="ສົກຮຽນປັດຈຸບັນ">
+            <i class="bx bx-calendar"></i><span>ສົກຮຽນ</span> {{ current_session }}
+          </span>
         </li>
+        {% endif %}
       </ul>
 
-      <!-- Right navbar links -->
-      <ul class="navbar-nav ml-auto">
-        <!-- Notifications Dropdown Menu -->
+      <ul class="navbar-nav ml-auto align-items-center">
         <li class="nav-item dropdown">
-          <a class="nav-link" data-toggle="dropdown" href="#">
-            <i class="far fa-user"></i>
+          <a class="nav-link user-menu-btn" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false">
+            <span class="user-avatar">{{ request.user.get_username|slice:":1"|default:"U" }}</span>
+            <span class="user-name">{{ request.user.get_full_name|default:request.user.get_username }}</span>
+            <i class="bx bx-chevron-down text-muted"></i>
           </a>
-          <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
-            <a href="#" class="dropdown-item">
-              <i class="fas fa-user mr-2"></i> ໂປຣໄຟລ໌
-            </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <div class="dropdown-header">ເຂົ້າສູ່ລະບົບໃນນາມ <strong>{{ request.user.get_username }}</strong></div>
+            {% if request.user.is_staff %}
+            <a href="{% url 'admin:index' %}" class="dropdown-item"><i class="bx bx-shield-quarter"></i> ໜ້າຜູ້ດູແລລະບົບ</a>
+            {% endif %}
+            <a href="{% url 'configs' %}" class="dropdown-item"><i class="bx bx-cog"></i> ການຕັ້ງຄ່າ</a>
             <div class="dropdown-divider"></div>
-            <a href="{% url 'logout' %}" class="dropdown-item">
-              <i class="fas fa-sign-out"></i> ອອກ​ຈາກ ​ລະ​ບົບ
-            </a>
+            <form method="post" action="{% url 'logout' %}" class="m-0">
+              {% csrf_token %}
+              <button type="submit" class="dropdown-item text-danger"><i class="bx bx-log-out"></i> ອອກຈາກລະບົບ</button>
+            </form>
           </div>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" data-widget="control-sidebar" data-slide="true" href="#" role="button"><i
-              class="fas fa-th-large"></i></a>
         </li>
       </ul>
     </nav>
-    <!-- /.navbar -->
-    <!-- Main Sidebar Container -->
-    <aside class="main-sidebar sidebar-dark-primary elevation-4">
-      <!-- Brand Logo -->
-      <a href="{% url 'home' %}" class="brand-link" style="text-align: center;">ວິທະຍາໄລ ລາວ-ເກົາຫຼີ</a>
 
-      <!-- Sidebar -->
+    <!-- Sidebar -->
+    <aside class="main-sidebar sidebar-dark-primary">
+      <a href="{% url 'dashboard' %}" class="brand-link">
+        <span class="brand-mark"><i class="bx bxs-graduation"></i></span>
+        <span class="brand-text">{{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}<small>ລະບົບຈັດການນັກສຶກສາ</small></span>
+      </a>
+
       <div class="sidebar">
-
-        <!-- Sidebar Menu -->
-        <nav class="mt-2">
+        <nav>
           <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
 
-            <li class="nav-header"></li>
-            <li class="nav-item has-treeview">
+            <li class="nav-item">
               <a href="{% url 'dashboard' %}" class="nav-link">
-                <i class='nav-icon bx bxs-dashboard'></i>
-                <p>
-                  ໜ້າຫຼັກ
-                </p>
+                <i class="nav-icon bx bxs-dashboard"></i>
+                <p>ໜ້າຫຼັກ</p>
               </a>
             </li>
 
-            <li class="nav-header"></li>
+            <li class="nav-header">ນັກສຶກສາ</li>
+            <li class="nav-item">
+              <a href="{% url 'student-list' %}" class="nav-link">
+                <i class="nav-icon bx bxs-graduation"></i>
+                <p>ຂໍ້ມູນນັກສຶກສາ</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'student_register_list' %}" class="nav-link" data-match="/finance/register/,/student/student-register/">
+                <i class="nav-icon bx bx-edit"></i>
+                <p>ລົງທະບຽນຮຽນ</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'payment_list' %}" class="nav-link">
+                <i class="nav-icon bx bx-wallet"></i>
+                <p>ຊຳລະຄ່າຮຽນ</p>
+              </a>
+            </li>
+
+            <li class="nav-header">ການຮຽນ</li>
+            <li class="nav-item">
+              <a href="{% url 'student_results' %}" class="nav-link">
+                <i class="nav-icon bx bx-spreadsheet"></i>
+                <p>ບັນທຶກຄະແນນ</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'absence_record_list' %}" class="nav-link">
+                <i class="nav-icon bx bx-calendar-x"></i>
+                <p>ບັນທຶກການຂາດຮຽນ</p>
+              </a>
+            </li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-bars"></i>
-                <p>
-                  ຈັດການຂໍ້ມູນພື້ນຖານ
-                  <i class="fas fa-angle-left right"></i>
-                </p>
+                <i class="nav-icon bx bx-bar-chart-alt-2"></i>
+                <p>ລາຍງານ <i class="bx bx-chevron-left right"></i></p>
               </a>
-              <ul class="nav nav-treeview box_link_native_menu">
-
-                <li class="nav-item">
-                  <a href="{% url 'student-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-graduation-cap"></i>
-                    <p>
-                      ຂໍ້ມູນນັກສຶກສາ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'staff-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-users"></i>
-                    <p>
-                      ຂໍ້ມູນພະນັກງານ
-                    </p>
-                  </a>
-                </li>
-
-                <li class="nav-item">
-                  <a href="{% url 'teacher-list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-users"></i>
-
-                    <p>
-                      ຂໍ້ມູນອາຈານ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'subjects' %}" class="nav-link">
-                    <i class='nav-icon bx bx-receipt'></i>
-                    <p>
-                      ຂໍ້ມູນວິຊາຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'academic_term_list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-receipt'></i>
-
-                    <p>
-                      ຂໍ້ມູນພາກຮຽນ
-                      <i class="right"></i>
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'year-list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-receipt'></i>
-
-                    <p>
-                      ຂໍ້ມູນຊັ້ນຮຽນ
-                      <i class="right"></i>
-                    </p>
-                  </a>
-                </li>
-
-                <li class="nav-item">
-                  <a href="{% url 'session-list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-receipt'></i>
-
-                    <p>
-                      ຂໍ້ມູນສົກຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'classes' %}" class="nav-link">
-                    <i class='nav-icon bx bx-receipt'></i>
-
-                    <p>
-                      ຂໍ້ມູນຫ້ອງຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'costschool-list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-wallet'></i>
-                    <p>
-                      ຂໍ້ມູນຄ່າຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#" class="nav-link">
-                    <i class='nav-icon bx bxs-user-detail'></i>
-                    <p>
-                      ຂໍ້ມູນຜູ້ໃຊ້
-                    </p>
-                  </a>
-                </li>
+              <ul class="nav nav-treeview">
+                <li class="nav-item"><a href="{% url 'report_register' %}" class="nav-link"><p>ການລົງທະບຽນຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'report_stady' %}" class="nav-link"><p>ປະເມີນຜົນການຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'student-report' %}" class="nav-link"><p>ຂໍ້ມູນນັກສຶກສາ</p></a></li>
+                <li class="nav-item"><a href="{% url 'uplevel' %}" class="nav-link"><p>ຜົນການເລື່ອນຊັ້ນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'report_teacher' %}" class="nav-link"><p>ຂໍ້ມູນອາຈານ</p></a></li>
+                <li class="nav-item"><a href="{% url 'report_notpay' %}" class="nav-link"><p>ຄ້າງຈ່າຍຄ່າຮຽນ</p></a></li>
               </ul>
             </li>
 
-            <li class="nav-header"></li>
-            <li class="nav-item has-treeview">
-              <a href="#" class="nav-link">
-                <i class="nav-icon fas fa-money-bill-alt"></i>
-                <p>
-                  ລົງທະບຽນ
-                  <i class="fas fa-angle-left right"></i>
-                </p>
+            <li class="nav-header">ບຸກຄະລາກອນ</li>
+            <li class="nav-item">
+              <a href="{% url 'teacher-list' %}" class="nav-link">
+                <i class="nav-icon bx bx-chalkboard"></i>
+                <p>ຂໍ້ມູນອາຈານ</p>
               </a>
-              <ul class="nav nav-treeview box_link_native_menu">
-                <li class="nav-item">
-                  <a href="{% url 'student_register_list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-wallet'></i>
-                    <p>
-                      ລົງທະບຽນຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'payment_list' %}" class="nav-link">
-                    <i class='nav-icon bx bx-wallet'></i>
-                    <p>
-                      ຊຳລະຄ່າຮຽນ
-                    </p>
-                  </a>
-                </li>
-              </ul>
             </li>
-            <li class="nav-header"></li>
-            <li class="nav-item has-treeview">
-              <a href="#" class="nav-link">
-                <i class='nav-icon bx bx-notepad'></i>
-                <p>
-                  ການປະເມີນຜົນການຮຽນ
-                  <i class="fas fa-angle-left right"></i>
-                </p>
+            <li class="nav-item">
+              <a href="{% url 'staff-list' %}" class="nav-link">
+                <i class="nav-icon bx bx-group"></i>
+                <p>ຂໍ້ມູນພະນັກງານ</p>
               </a>
-              <ul class="nav nav-treeview box_link_native_menu">
-                <!-- <li class="nav-item">
-                  <a href="{% url 'create-result' %}" class="nav-link">
-                    <i class='nav-icon bx bx-wallet'></i>
-                    <p>
-                      ໃຫ້ຄະແນນ
-                    </p>
-                  </a>
-                </li> -->
-                <li class="nav-item">
-                  <a href="{% url 'student_results' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ບັນທຶກຄະແນນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'absence_record_list' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ບັນທຶກການຂາດຮຽນ
-                    </p>
-                  </a>
-                </li>
-              </ul>
             </li>
 
-            <li class="nav-header"></li>
+            <li class="nav-header">ຕັ້ງຄ່າ</li>
             <li class="nav-item has-treeview">
               <a href="#" class="nav-link">
-                <i class='nav-icon bx bxs-report'></i>
-                <p>
-                  ລາຍງານ
-                  <i class="fas fa-angle-left right"></i>
-                </p>
+                <i class="nav-icon bx bx-data"></i>
+                <p>ຂໍ້ມູນພື້ນຖານ <i class="bx bx-chevron-left right"></i></p>
               </a>
-              <ul class="nav nav-treeview box_link_native_menu">
-                <li class="nav-item">
-                  <a href="{% url 'report_register' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານການລົງທະບຽນຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'report_stady' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານປະເມີນຜົນການຮຽນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'student-report' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານຂໍ້ມູນສຶກສາ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'uplevel' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານຜົນການເລື່ອນຊັ້ນ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'report_teacher' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານຂໍ້ມູນອາຈານ
-                    </p>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="{% url 'report_notpay' %}" class="nav-link">
-                    <i class="nav-icon fas fa-money-bill-alt"></i>
-                    <p>
-                      ລາຍງານຄ້າງຈ່າຍຄ່າຮຽນ
-                    </p>
-                  </a>
-                </li>
+              <ul class="nav nav-treeview">
+                <li class="nav-item"><a href="{% url 'subjects' %}" class="nav-link"><p>ວິຊາຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'classes' %}" class="nav-link"><p>ຫ້ອງຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'year-list' %}" class="nav-link"><p>ຊັ້ນຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'academic_term_list' %}" class="nav-link"><p>ພາກຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'session-list' %}" class="nav-link"><p>ສົກຮຽນ</p></a></li>
+                <li class="nav-item"><a href="{% url 'costschool-list' %}" class="nav-link"><p>ຄ່າຮຽນ</p></a></li>
               </ul>
             </li>
-
+            <li class="nav-item">
+              <a href="{% url 'configs' %}" class="nav-link">
+                <i class="nav-icon bx bx-cog"></i>
+                <p>ການຕັ້ງຄ່າ</p>
+              </a>
+            </li>
+            {% if request.user.is_staff %}
+            <li class="nav-item">
+              <a href="{% url 'admin:auth_user_changelist' %}" class="nav-link">
+                <i class="nav-icon bx bx-user-circle"></i>
+                <p>ຜູ້ໃຊ້ລະບົບ</p>
+              </a>
+            </li>
+            {% endif %}
           </ul>
         </nav>
-        <!-- /.sidebar-menu -->
       </div>
-      <!-- /.sidebar -->
     </aside>
 
-    <!-- Content Wrapper. Contains page content -->
+    <!-- Content -->
     <div class="content-wrapper">
       <section class="content-header">
         <div class="container-fluid">
-          <div class="row mb-1">
-            <div class="col-sm-8">
-              <h1>{% block title %}{% endblock title %}</h1>
-            </div>
-            <div class="col-sm-4">
-              <ol class="breadcrumb float-sm-right">
-                <li class="breadcrumb-item">{% block breadcrumb %}{% endblock breadcrumb %}</li>
-              </ol>
-            </div>
+          <div class="page-head">
+            <h1 class="page-title">{% block title %}{% endblock title %}</h1>
+            <div class="page-actions">{% block breadcrumb %}{% endblock breadcrumb %}</div>
           </div>
-        </div><!-- /.container-fluid -->
+        </div>
       </section>
-      <!-- Main content -->
+
       <section class="content">
         <div class="container-fluid">
-          <div class="row">
-            <div class="col-md-12">
-              {% block fullcard %}
-              <div class="card">
-                {% block content-header %}{% endblock content-header %}
-                <div class="card-body">
-                  <div class="row">
-                    <div class="col">
-                      {% block content %}
-
-                      {% endblock content %}
-                    </div>
-                  </div>
-                  <!-- /.row -->
-                </div>
-                <!-- ./card-body -->
-
-              </div>
-              {% endblock fullcard %}
-              <!-- /.card -->
+          {% block fullcard %}
+          <div class="card">
+            {% block content-header %}{% endblock content-header %}
+            <div class="card-body">
+              {% block content %}{% endblock content %}
             </div>
-            <!-- /.col -->
           </div>
-          <!-- /.row -->
+          {% endblock fullcard %}
         </div>
-        <!--/. container-fluid -->
       </section>
-      <!-- /.content -->
     </div>
-    <!-- /.content-wrapper -->
 
-    <!-- Control Sidebar -->
-    <aside class="control-sidebar control-sidebar-dark">
-      <!-- Control sidebar content goes here -->
-    </aside>
-    <!-- /.control-sidebar -->
+    <!-- Delete confirmation popup (opened by app.js for any link to a /delete/ URL) -->
+    <div class="modal fade" id="confirmDeleteModal" tabindex="-1" role="dialog" aria-labelledby="confirmDeleteTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document" style="max-width:440px">
+        <div class="modal-content">
+          <form method="post" id="confirmDeleteForm" class="m-0">
+            {% csrf_token %}
+            <div class="modal-body text-center pt-4 px-4">
+              <div class="confirm-icon"><i class="bx bx-trash"></i></div>
+              <h4 id="confirmDeleteTitle" class="mb-2">ລົບຂໍ້ມູນນີ້ບໍ?</h4>
+              <p class="mb-0 text-muted">
+                <span id="confirmDeleteWhat"></span>
+                ເມື່ອລົບແລ້ວຈະບໍ່ສາມາດກູ້ຄືນໄດ້.
+              </p>
+            </div>
+            <div class="modal-footer justify-content-center border-0 pb-4" style="gap:8px">
+              <button type="button" class="btn btn-light px-4" data-dismiss="modal">ຍົກເລີກ</button>
+              <button type="submit" class="btn btn-danger px-4"><i class="bx bx-trash"></i> ແມ່ນແລ້ວ, ລົບ</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
 
-
+    <footer class="main-footer">
+      © {% now "Y" %} {{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}
+    </footer>
   </div>
 
-  <!-- Dashboard -->
-
-
-  <!-- ./wrapper -->
-
-  <!-- REQUIRED SCRIPTS -->
-  <!-- jQuery -->
+  <!-- Scripts: jQuery once, Bootstrap once -->
   <script src="{% static 'plugins/jquery/jquery.min.js' %}"></script>
-  <script src="{% static 'dist/js/jquery.formset.js' %}"> </script>
-  <!-- Bootstrap -->
+  <script src="{% static 'dist/js/jquery.formset.js' %}"></script>
   <script src="{% static 'plugins/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
   <script src="{% static 'plugins/toastr/toastr.min.js' %}"></script>
-  <!-- overlayScrollbars -->
   <script src="{% static 'plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js' %}"></script>
-
-  <!-- AdminLTE App -->
   <script src="{% static 'dist/js/adminlte.js' %}"></script>
-
-  <!-- OPTIONAL SCRIPTS -->
-  <script src="{% static 'dist/js/demo.js' %}"></script>
-
-  {% if messages %}
-  {% for message in messages %}
-  <script type=text/javascript>
-    toastr.options.progressBar = true;
-    toastr.{{ message.tags }}('{{ message }}')
-  </script>
-  {% endfor %}
-  {% endif %}
-
   <script src="{% static 'plugins/Datatables/datatables.min.js' %}"></script>
 
   <script>
-    (function ($) {
-      $('.clickable-row').css('cursor', 'pointer');
-      $(".clickable-row").click(function () {
-        window.location = $(this).data("href");
-      });
-    })(jQuery)
+    // One look and Lao text for every DataTable, including ones pages create themselves
+    $.extend(true, $.fn.dataTable.defaults, {
+      language: {
+        search: '', searchPlaceholder: 'ຄົ້ນຫາ...',
+        lengthMenu: 'ສະແດງ _MENU_ ລາຍການ',
+        info: 'ສະແດງ _START_–_END_ ຈາກ _TOTAL_ ລາຍການ',
+        infoEmpty: 'ບໍ່ມີລາຍການ', infoFiltered: '(ຄົ້ນຫາຈາກທັງໝົດ _MAX_ ລາຍການ)',
+        zeroRecords: 'ບໍ່ພົບຂໍ້ມູນທີ່ຄົ້ນຫາ', emptyTable: 'ຍັງບໍ່ມີຂໍ້ມູນ',
+        paginate: { previous: '‹', next: '›', first: '«', last: '»' }
+      },
+      pageLength: 25,
+      lengthMenu: [10, 25, 50, 100],
+      order: [],
+      autoWidth: false,
+      dom: '<"dt-toolbar"fl><"dt-table-frame"t><"dt-footer"ip>'
+    });
+    $.fn.dataTable.ext.errMode = 'none';
 
+    toastr.options ={ progressBar: true, positionClass: 'toast-top-right', timeOut: 3500, newestOnTop: true };
+    {% for message in messages %}
+    toastr["{% if message.tags == 'error' %}error{% elif message.tags %}{{ message.tags|cut:' ' }}{% else %}info{% endif %}"]("{{ message|escapejs }}");
+    {% endfor %}
+
+    // Rows that open a detail page
+    $(document).on('click', '.clickable-row', function (e) {
+      if ($(e.target).closest('a, button, input, select, form').length) return;
+      var href = $(this).data('href');
+      if (href) window.location = href;
+    });
   </script>
 
-  {% block morejs %}
+  {% block morejs %}{% endblock morejs %}
 
-  {% endblock morejs %}
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
-  <script src="{% static 'assets/data.js' %}"></script>
-  <script src="{% static 'assets/scripts.js' %}"></script>
-
+  <script src="{% static 'js/app.js' %}"></script>
 </body>
 
 </html>

@@ -1,23 +1,12 @@
 {% extends 'base.html' %}
 
-
 {% block title %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="javascript:history.back()"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
+</div>
 {% endblock title %}
 
-
 {% block content %}
-
-<form action="" method="POST">
-  {% csrf_token %}
-
-  <div class="alert">
-    <p>Are you sure you want to delete invoice "{{ object }}"?</p>
-    <p>All receipts attached to this invoice will be deleted</p>
-  </div>
-
-  <input type="submit" class="btn btn-primary" value="Confirm">
-
-</form>
-
-
+{% include 'includes/confirm_delete.html' with name=object cancel_url=cancel_url note="ໃບຮັບເງິນທີ່ຕິດກັບໃບແຈ້ງໜີ້ນີ້ຈະຖືກລົບນຳ." %}
 {% endblock content %}

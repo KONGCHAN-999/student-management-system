@@ -1,31 +1,12 @@
 {% extends 'base.html' %}
 
-{% block title %}
-<div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px; "
-        href="{% url 'register_student_detail' register_student.pk %}">
-        <i class='bx bx-chevron-left'></i>
-        ຍ້ອນກັບ</a>
-    <div style="font-size: 30px;">ຢືນຍັນການລົບ</div>
-    <div></div>
+{% block title %}{% url 'student_register_list' as cancel_url %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="{{ cancel_url }}"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
 </div>
-
-
 {% endblock title %}
 
-{% block breadcrumb %}
-
-{% endblock breadcrumb %}
-
-{% block content %}
-<p>ຕ້ອງການລົບແທ້ບໍ່? ຂໍ້ມູນ: {{ register_student }}</p>
-<form method="post" style="display: flex; gap: 2rem;">
-    {% csrf_token %}
-    <button class="btn btn-danger"
-        style="color: #FFF; font-size: 18px; border: none;   padding: 5px 60px; border-radius: 7px"
-        type="submit">ລົບ</button>
-    <a class="btn btn-warning" style="color: #FFF; padding: 5px 60px;"
-        href="{% url 'register_student_detail' register_student.pk %}">
-        ຍົກເລີກ</a>
-</form>
+{% block content %}{% url 'student_register_list' as cancel_url %}
+{% include 'includes/confirm_delete.html' with name=object cancel_url=cancel_url %}
 {% endblock content %}

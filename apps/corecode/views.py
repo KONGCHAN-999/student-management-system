@@ -7,6 +7,7 @@ from django.urls import reverse_lazy
 from django.views.generic import ListView, TemplateView, View
 from django.views.generic.edit import CreateView, DeleteView, UpdateView
 from django.views.generic import DetailView, ListView, CreateView, UpdateView, DeleteView
+from .mixins import DeleteMessageMixin
 from .forms import (
     AcademicSessionForm,
     AcademicTermForm,
@@ -29,8 +30,11 @@ from .models import (
 )
 
 
-class IndexView(LoginRequiredMixin, TemplateView):
-    template_name = "index.html"
+class IndexView(LoginRequiredMixin, View):
+    """The home URL sends people straight to the dashboard."""
+
+    def get(self, request, *args, **kwargs):
+        return redirect("dashboard")
 
 
 class SiteConfigView(LoginRequiredMixin, View):
@@ -135,16 +139,11 @@ class TermUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     success_url = reverse_lazy('academic_term_list')
     fields = '__all__'
 
-class TermDeleteView(LoginRequiredMixin, DeleteView):
+class TermDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = AcademicTerm
     success_url = reverse_lazy("academic_term_list")
     template_name = "trems/academic_term_confirm_delete.html"
     success_message = "ລົບຂໍ້ມູນພາກຮຽນສຳເລັດ"
-
-    def delete(self, request, *args, **kwargs):
-        obj = self.get_object()
-        messages.success(self.request, self.success_message.format(obj.name))
-        return super(TermDeleteView, self).delete(request, *args, **kwargs)
 
 
 
@@ -171,16 +170,11 @@ class SubjectUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     success_url = reverse_lazy('subjects')
     fields = '__all__'
 
-class SubjectDeleteView(LoginRequiredMixin, DeleteView):
+class SubjectDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = Subject
     success_url = reverse_lazy("subjects")
     template_name = "subjects/subject_delete.html"
     success_message = "ລົບຂໍ້ມູນວິຊາສຳເລັດ"
-
-    def delete(self, request, *args, **kwargs):
-        obj = self.get_object()
-        messages.success(self.request, self.success_message.format(obj.name))
-        return super(SubjectDeleteView, self).delete(request, *args, **kwargs)
 
 
 #Years
@@ -203,10 +197,11 @@ class YearUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     success_url = reverse_lazy('year-list')
     success_message = "ອັບເດດຂໍ້ມູນຊັ້ນຮຽນສຳເລັດ"
 
-class YearDeleteView(LoginRequiredMixin, DeleteView):
+class YearDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = Year
     template_name = 'years/year_confirm_delete.html'
     success_url = reverse_lazy('year-list')
+    success_message = "ລົບຂໍ້ມູນຊັ້ນຮຽນສຳເລັດ"
 
 
 #Session
@@ -232,17 +227,11 @@ class SessionUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     template_name = "sessions/session_update_form.html"
 
 
-class SessionDeleteView(LoginRequiredMixin, DeleteView):
+class SessionDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = Session
     success_url = reverse_lazy("sessions")
     template_name = "sessions/session_confirm_delete.html"
     success_message = "ລົບຂໍ້ມູນສົກຮຽນສຳເລັດ"
-
-    def delete(self, request, *args, **kwargs):
-        obj = self.get_object()
-        print(obj.name)
-        messages.success(self.request, self.success_message.format(obj.name))
-        return super(SessionDeleteView, self).delete(request, *args, **kwargs)
 
 
 
@@ -271,17 +260,11 @@ class ClassUpdateView(LoginRequiredMixin, SuccessMessageMixin, UpdateView):
     template_name = "classes/class_update_form.html"
 
 
-class ClassDeleteView(LoginRequiredMixin, DeleteView):
+class ClassDeleteView(LoginRequiredMixin, DeleteMessageMixin, DeleteView):
     model = StudentClass
     success_url = reverse_lazy("classes")
     template_name = "classes/class_delete.html"
     success_message = "ລົບຂໍ້ມູນຫ້ອງຮຽນສຳເລັດ"
-
-    def delete(self, request, *args, **kwargs):
-        obj = self.get_object()
-        print(obj.name)
-        messages.success(self.request, self.success_message.format(obj.name))
-        return super(ClassDeleteView, self).delete(request, *args, **kwargs)
 
 
 
@@ -292,7 +275,7 @@ class CostSchoolListView(ListView):
     context_object_name = 'costschools'
     fields = '__all__'
 
-class CostSchoolCreateView(CreateView):
+class CostSchoolCreateView(SuccessMessageMixin, CreateView):
     model = CostSchool2
     fields = '__all__'
     template_name = 'costschool/costschool_form.html'
@@ -300,13 +283,15 @@ class CostSchoolCreateView(CreateView):
     success_url = reverse_lazy("costschool-list")
     fields = '__all__'
     
-class CostSchoolUpdateView(UpdateView):
+class CostSchoolUpdateView(SuccessMessageMixin, UpdateView):
     model = CostSchool2
     template_name = 'costschool/costschool_update_form.html'
     success_message = "ອັບເດດຂໍ້ມູນຄ່າຮຽນສຳເລັດ"
+    success_url = reverse_lazy("costschool-list")
     fields = '__all__'
 
-class CostSchoolDeleteView(DeleteView):
+class CostSchoolDeleteView(DeleteMessageMixin, DeleteView):
     model = CostSchool2
     template_name = 'costschool/costschool_confirm_delete.html'
     success_url = reverse_lazy('costschool-list')
+    success_message = "ລົບຂໍ້ມູນຄ່າຮຽນສຳເລັດ"

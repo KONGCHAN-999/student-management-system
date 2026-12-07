@@ -23,10 +23,8 @@
           <td>{{ object.contain }}</td>
           <td>{{ object.year }}</td>
           <td>
-            <a href="{% url 'class-update' object.id %}" class="btn-primary"
-              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;"><i class="fa fa-edit"></i> ແກ້ໄຂ</a>
-            <a href="{% url 'class-delete' object.id %}" class="btn-danger"
-              style="border-radius: 7px; padding: 3px 10px; text-decoration: none;">
+            <a href="{% url 'class-update' object.id %}" class="btn btn-sm btn-outline-primary"><i class="fa fa-edit"></i> ແກ້ໄຂ</a>
+            <a href="{% url 'class-delete' object.id %}" class="btn btn-sm btn-outline-danger">
 
               <i class='bx bx-trash-alt'></i> ລົບຫ້ອງຮຽນ</a>
           </td>

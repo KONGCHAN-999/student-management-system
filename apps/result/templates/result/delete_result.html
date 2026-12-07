@@ -1,17 +1,12 @@
-<!-- templates/result/delete_result.html -->
 {% extends 'base.html' %}
 
-{% block title %}
-    Delete Result
+{% block title %}{% url 'student_results' as cancel_url %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="{{ cancel_url }}"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
+</div>
 {% endblock title %}
 
-{% block content %}
-<div class="container mt-4">
-    <p>Are you sure you want to delete the result for {{ result.student }} - {{ result.subject }}?</p>
-    <form method="post">
-        {% csrf_token %}
-        <button type="submit" class="btn btn-danger">Delete</button>
-        <a href="{% url 'student_results' %}" class="btn btn-secondary">Cancel</a>
-    </form>
-</div>
+{% block content %}{% url 'student_results' as cancel_url %}
+{% with result_label=result.student|stringformat:"s"|add:" - "|add:result.subject|stringformat:"s" %}{% include 'includes/confirm_delete.html' with name=result_label cancel_url=cancel_url %}{% endwith %}
 {% endblock content %}

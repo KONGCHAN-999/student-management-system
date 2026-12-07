@@ -3,22 +3,20 @@
 
 {% block content-header %}
 <div class="card-header">
-  <div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px;" href="{% url 'staff-list' %}">
+  <div class="title-row">
+    <a class="btn btn-light btn-back" href="{% url 'staff-list' %}">
       <i class='bx bx-chevron-left'></i>
       ຍ້ອນກັບ
     </a>
-    <div style="font-size: 20px;">ລາຍລະອຽດຂໍ້ມູນພະນັກງານ</div>
+    <div class="title-text">ລາຍລະອຽດຂໍ້ມູນພະນັກງານ</div>
     <div></div>
   </div>
   <div class="card-tools">
-    <a href="{% url 'staff-update' object.id %}" class="btn btn-tool"
-      style="color: #FFF; font-size: 17px; background-color: rgb(1, 153, 255); padding: 3px 10px; border-radius: 7px">
+    <a href="{% url 'staff-update' object.id %}" class="btn btn-sm btn-primary">
       <i class="fas fa-edit"></i>
       ແກ້ໄຂ
     </a>
-    <a href="{% url 'staff-delete' object.id %}" class="btn btn-tool"
-      style="color: #FFF; font-size: 18px; background-color: red; padding: 3px 10px; border-radius: 7px">
+    <a href="{% url 'staff-delete' object.id %}" class="btn btn-sm btn-outline-danger">
       <i class='bx bx-trash '></i>
       ລົບ
     </a>
@@ -31,11 +29,9 @@
   <div class="col-sm-4">
     <div class="row mb-2">
       {% if object.profileimage %}
-      <img src="{{ object.profileimage.url }}" class="float-left rounded-circle mr-3"
-        style="width: 120px; height: 120px;">
+      <img src="{{ object.profileimage.url }}" class="float-left rounded-circle mr-3 avatar-lg">
       {% else %}
-      <img src="{% static 'dist/img/userImage.png' %}" class="float-left rounded-circle mr-3"
-        style="width: 120px; height: 120px;">
+      <img src="{% static 'dist/img/userImage.png' %}" class="float-left rounded-circle mr-3 avatar-lg">
       {% endif %}
       <div class="float-right">
         <h5>ຊື່: {{ object.first_name }}</h5>

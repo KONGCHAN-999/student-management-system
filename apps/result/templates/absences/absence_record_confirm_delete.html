@@ -1,11 +1,12 @@
-{% extends 'base.html' %} 
+{% extends 'base.html' %}
 
-{% block content %}
-  <h2>Delete Record</h2>
-  <p>Are you sure you want to delete this record?</p>
-  <form method="post">
-    {% csrf_token %}
-    <button type="submit">Confirm</button>
-  </form>
-  <a href="{% url 'absence_record_list' %}">Cancel</a>
-{% endblock %}
+{% block title %}{% url 'absence_record_list' as cancel_url %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="{{ cancel_url }}"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
+</div>
+{% endblock title %}
+
+{% block content %}{% url 'absence_record_list' as cancel_url %}
+{% include 'includes/confirm_delete.html' with name=record cancel_url=cancel_url %}
+{% endblock content %}

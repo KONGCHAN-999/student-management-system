@@ -1,110 +1,133 @@
-{% load static %}
-{% load widget_tweaks %}
-
-<!DOCTYPE html> 
-<html lang="en">
+{% load static %}<!DOCTYPE html>
+<html lang="lo">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-
-  <title>{{ school_name | default:"MySchool" }}</title>
-
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="{% static 'plugins/fontawesome-free/css/all.min.css' %}">
-
-  <link rel="stylesheet" href="{% static 'plugins/toastr/toastr.min.css' %}">
-  <!-- overlayScrollbars -->
-  <link rel="stylesheet" href="{% static 'plugins/overlayScrollbars/css/OverlayScrollbars.min.css' %}">
-  <!-- Theme style -->
+  <title>ເຂົ້າສູ່ລະບົບ · {{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Lao:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
   <link rel="stylesheet" href="{% static 'dist/css/adminlte.min.css' %}">
-
-  <!--Login Page Csss-->
-  <link rel="stylesheet" href="{% static 'css/login.css' %}">
-
-  <link rel="stylesheet" href="{% static 'dist/css/login-page.css' %}">
-
-  <!-- Google Font: Source Sans Pro -->
-  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+  <style>
+    body { min-height: 100vh; margin: 0; background: var(--c-surface); }
+    .auth { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 100vh; }
+    .auth-visual {
+      position: relative; color: #fff; padding: 48px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: #0f1b33 url("{% static 'dist/img/bg_lkc.jpeg' %}") center / cover no-repeat;
+    }
+    .auth-visual::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(15, 27, 51, .55) 0%, rgba(30, 58, 138, .85) 100%);
+    }
+    .auth-visual > * { position: relative; }
+    .auth-brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 1.05rem; }
+    .auth-brand img { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; background: #fff; }
+    .auth-visual h1 { color: #fff; font-size: 2.2rem; line-height: 1.3; font-weight: 700; margin-bottom: 12px; }
+    .auth-visual p { color: rgba(255, 255, 255, .8); font-size: 1.05rem; max-width: 460px; }
+    .auth-form { display: flex; align-items: center; justify-content: center; padding: 40px 24px; }
+    .auth-card { width: 100%; max-width: 400px; }
+    .auth-card h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 6px; }
+    .auth-card .lead { color: var(--c-muted); font-size: 1rem; margin-bottom: 28px; }
+    .input-icon { position: relative; }
+    .input-icon > i { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 20px; color: #94a3b8; pointer-events: none; }
+    .input-icon .form-control { padding-left: 44px; min-height: 48px; }
+    .pw-toggle { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); border: 0; background: none; color: #94a3b8; padding: 6px 8px; border-radius: 8px; }
+    .pw-toggle:hover { color: var(--c-text); background: var(--c-surface-2); }
+    .btn-login { min-height: 48px; font-size: 1rem; width: 100%; margin-top: 8px; }
+    .auth-foot { margin-top: 32px; color: var(--c-muted); font-size: .85rem; text-align: center; }
+    .mobile-brand { display: none; }
+    @media (max-width: 900px) {
+      .auth { grid-template-columns: 1fr; }
+      .auth-visual { display: none; }
+      .mobile-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; font-weight: 600; }
+      .mobile-brand img { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; }
+    }
+  </style>
 </head>
 
 <body>
-  <div class="limiter">
-    <div class="container_box_frist">
-      <div class="a">
-        <form class="validate-form box_content_l" method="post" action="{% url 'login' %}">
-          {% csrf_token %}
-          <span class="login100-form-title">
-            <img src="{% static 'dist/img/images.jfif' %}">
-          </span>
-          <span class="error-msg">
-            {% if form.errors %}
-            <p class="error-msg">Your username and password didn't match. Please try again.</p>
-            {% endif %}
-
-            {% if next %}
-            {% if user.is_authenticated %}
-            <p class="error-msg"> Your account doesn't have access to this page. To proceed,
-              please login with an account that has access.</p>
-            {% else %}
-          </span>
-          <p>Login ເພື່ອເຂົ້າສູ່ລະບົບ</p>
-          {% endif %}
-          {% endif %}
-          </span>
-          
-          <div class="wrap-input100 validate-input" data-validate="Valid email is required: ex@abc.xyz">
-            <input class="input100" id="id_username" name="username" type="text" placeholder="ຊື່...">
-            <span class="symbol-input100">
-              <i class="fa fa-envelope" aria-hidden="true"></i>
-            </span>
-          </div>
-
-          <div class="wrap-input100 validate-input" data-validate="Password is required">
-            <input class="input100" type="password" id="id_password" name="password" placeholder="ລະຫັດຜ່ານ...">
-            <span class="focus-input100"></span>
-            <span class="symbol-input100">
-              <i class="fa fa-lock" aria-hidden="true"></i>
-            </span>
-          </div>
-
-          <div class="container-login100-form-btn">
-            <button class="form-btn color_bg" type="submit" value="Login">
-              ເຂົ້າສູ່ລະບົບ
-            </button>
-            <input type="hidden" name="next" value="{{ next }}">
-
-          </div>
-
-        </form>
+  <div class="auth">
+    <aside class="auth-visual">
+      <div class="auth-brand">
+        <img src="{% static 'dist/img/images.jfif' %}" alt="">
+        <span>{{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}</span>
       </div>
-    </div>
+      <div>
+        <h1>ລະບົບຈັດການ<br>ນັກສຶກສາ</h1>
+        <p>ລົງທະບຽນ, ຊຳລະຄ່າຮຽນ, ບັນທຶກຄະແນນ ແລະ ລາຍງານ ໃນບ່ອນດຽວ.</p>
+      </div>
+      <small style="opacity:.6">© {% now "Y" %}</small>
+    </aside>
+
+    <main class="auth-form">
+      <div class="auth-card">
+        <div class="mobile-brand">
+          <img src="{% static 'dist/img/images.jfif' %}" alt="">
+          <span>{{ school_name|default:"ວິທະຍາໄລ ລາວ-ເກົາຫຼີ" }}</span>
+        </div>
+
+        <h2>ຍິນດີຕ້ອນຮັບ 👋</h2>
+        <p class="lead">ກະລຸນາເຂົ້າສູ່ລະບົບເພື່ອດຳເນີນການຕໍ່</p>
+
+        {% if form.errors %}
+        <div class="alert alert-danger d-flex align-items-center" style="gap:8px">
+          <i class="bx bx-error-circle" style="font-size:20px"></i>
+          ຊື່ຜູ້ໃຊ້ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ. ກະລຸນາລອງໃໝ່.
+        </div>
+        {% elif next and user.is_authenticated %}
+        <div class="alert alert-warning">ບັນຊີຂອງທ່ານບໍ່ມີສິດເຂົ້າເຖິງໜ້ານີ້. ກະລຸນາເຂົ້າສູ່ລະບົບດ້ວຍບັນຊີອື່ນ.</div>
+        {% endif %}
+
+        <form method="post" action="{% url 'login' %}" id="login-form">
+          {% csrf_token %}
+          <div class="form-group">
+            <label for="id_username">ຊື່ຜູ້ໃຊ້</label>
+            <div class="input-icon">
+              <i class="bx bx-user"></i>
+              <input class="form-control{% if form.errors %} is-invalid{% endif %}" id="id_username" name="username" type="text"
+                     value="{{ form.username.value|default_if_none:'' }}" placeholder="ໃສ່ຊື່ຜູ້ໃຊ້"
+                     autocomplete="username" autocapitalize="none" autofocus required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="id_password">ລະຫັດຜ່ານ</label>
+            <div class="input-icon">
+              <i class="bx bx-lock-alt"></i>
+              <input class="form-control{% if form.errors %} is-invalid{% endif %}" id="id_password" name="password" type="password"
+                     placeholder="ໃສ່ລະຫັດຜ່ານ" autocomplete="current-password" required>
+              <button type="button" class="pw-toggle" id="pw-toggle" aria-label="ສະແດງລະຫັດຜ່ານ"><i class="bx bx-show" style="font-size:20px"></i></button>
+            </div>
+          </div>
+          <input type="hidden" name="next" value="{{ next }}">
+          <button class="btn btn-primary btn-login" type="submit" id="login-btn">ເຂົ້າສູ່ລະບົບ <i class="bx bx-right-arrow-alt"></i></button>
+        </form>
+
+        <div class="auth-foot">ລືມລະຫັດຜ່ານ? ກະລຸນາຕິດຕໍ່ຜູ້ດູແລລະບົບ</div>
+      </div>
+    </main>
   </div>
 
-  <!-- REQUIRED SCRIPTS -->
-  <!-- jQuery -->
-  <script src="{% static 'plugins/jquery/jquery.min.js' %}"></script>
-  <script src="{% static 'dist/js/jquery.formset.js' %}"> </script>
-  <!-- Bootstrap -->
-  <script src="{% static 'plugins/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
-  <script src="{% static 'plugins/toastr/toastr.min.js' %}"></script>
-  <!-- overlayScrollbars -->
-  <script src="{% static 'plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js' %}"></script>
-
-  <!-- AdminLTE App -->
-  <script src="{% static 'dist/js/adminlte.js' %}"></script>
-
-  <!-- OPTIONAL SCRIPTS -->
-  <script src="{% static 'dist/js/demo.js' %}"></script>
-
-  {% if messages %}
-  {% for message in messages %}
-  <script type=text/javascript>
-      toastr.options.progressBar = true;
-      toastr.{{ message.tags }}('{{ message }}')
-    </script>
-  {% endfor %}
-  {% endif %}
-
+  <script>
+    (function () {
+      var pw = document.getElementById('id_password');
+      var t = document.getElementById('pw-toggle');
+      t.addEventListener('click', function () {
+        var show = pw.type === 'password';
+        pw.type = show ? 'text' : 'password';
+        t.innerHTML = '<i class="bx ' + (show ? 'bx-hide' : 'bx-show') + '" style="font-size:20px"></i>';
+        pw.focus();
+      });
+      document.getElementById('login-form').addEventListener('submit', function () {
+        var b = document.getElementById('login-btn');
+        setTimeout(function () { b.disabled = true; b.innerHTML = '<span class="spinner-border spinner-border-sm mr-2"></span>ກຳລັງເຂົ້າສູ່ລະບົບ...'; }, 0);
+      });
+      {% if form.errors %}document.getElementById('id_password').focus();{% endif %}
+    })();
+  </script>
 </body>
+
+</html>

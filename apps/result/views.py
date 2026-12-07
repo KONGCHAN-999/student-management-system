@@ -96,6 +96,7 @@ def create_result(request):
         form = ResultForm(request.POST)
         if form.is_valid():
             form.save()
+            messages.success(request, "ບັນທຶກຄະແນນສຳເລັດ")
             return redirect('student_results')  # Redirect to the results page after saving
     else:
         form = ResultForm()
@@ -120,6 +121,7 @@ def update_result(request, pk):
         form = ResultForm(request.POST, instance=result)
         if form.is_valid():
             form.save()
+            messages.success(request, "ອັບເດດຄະແນນສຳເລັດ")
             return redirect('student_results')
     else:
         form = ResultForm(instance=result)
@@ -129,6 +131,7 @@ def delete_result(request, pk):
     result = get_object_or_404(Result, pk=pk)
     if request.method == 'POST':
         result.delete()
+        messages.success(request, "ລົບຄະແນນສຳເລັດ")
         return redirect('student_results')
     return render(request, 'result/delete_result.html', {'result': result})
 
@@ -149,6 +152,7 @@ class AbsenceRecordCreateView(View):
         form = AbsenceRecordForm(request.POST)
         if form.is_valid():
             form.save()
+            messages.success(request, "ບັນທຶກການຂາດຮຽນສຳເລັດ")
             return redirect('absence_record_list')
         return render(request, 'absences/absence_record_form.html', {'form': form})
 
@@ -163,6 +167,7 @@ class AbsenceRecordUpdateView(View):
         form = AbsenceRecordForm(request.POST, instance=record)
         if form.is_valid():
             form.save()
+            messages.success(request, "ອັບເດດການຂາດຮຽນສຳເລັດ")
             return redirect('absence_record_list')
         return render(request, 'absences/absence_record_form.html', {'form': form})
 
@@ -174,4 +179,5 @@ class AbsenceRecordDeleteView(View):
     def post(self, request, pk):
         record = get_object_or_404(AbsenceRecord, pk=pk)
         record.delete()
+        messages.success(request, "ລົບການຂາດຮຽນສຳເລັດ")
         return redirect('absence_record_list')

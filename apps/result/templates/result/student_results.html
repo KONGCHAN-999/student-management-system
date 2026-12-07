@@ -1,48 +1,52 @@
-<!-- templates/result/student_results.html -->
 {% extends 'base.html' %}
 
-{% block title %}
-ບັນທຶກຄະແນນ
-<a class="btn btn-primary" href="{% url 'create_result' %}"><i class="fas fa-plus"></i> ເພີ່ມຄະແນນ</a>
-{% endblock title %}
+{% block title %}ບັນທຶກຄະແນນ{% endblock title %}
+
+{% block breadcrumb %}
+<a class="btn btn-primary" href="{% url 'create_result' %}"><i class="bx bx-plus"></i> ເພີ່ມຄະແນນ</a>
+{% endblock breadcrumb %}
 
 {% block fullcard %}
 {% for key, result in results.items %}
-<div class="card mb-4">
+<div class="card">
   <div class="card-header">
-    {{ result.student }}
-    <a href="{% url 'update_result' result.student.pk %}" class="btn btn-sm btn-info">Update</a>
-    <a href="{% url 'delete_result' result.student.pk %}" class="btn btn-sm btn-danger">Delete</a>
+    <h3 class="card-title"><i class="bx bxs-graduation text-muted mr-1"></i> {{ result.student }}</h3>
+    <span class="badge badge-secondary">{{ result.subjects|length }} ວິຊາ</span>
   </div>
-  <div class="card-body">
-    <table class="table table-bordered table-sm">
-      <thead class="thead-light">
-        <tr>
-          <th>#</th>
-          <th>Subject</th>
-          <th>Total Score</th>
-          <th>Grade</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for subject in result.subjects %}
-        <tr>
-          <td>{{ forloop.counter }}</td>
-          <td>{{ subject.subject }}</td>
-          <td>{{ subject.total_score }}</td>
-          <td>{{ subject.grade }}</td>
-        </tr>
-        {% endfor %}
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="2"></td>
-          <td>{{ result.total_total }}</td>
-          <td></td>
-        </tr>
-      </tfoot>
-    </table>
+  <div class="card-body p-0">
+    <div class="table-responsive border-0 rounded-0">
+      <table class="table no-datatable mb-0">
+        <thead>
+          <tr>
+            <th style="width:60px">#</th>
+            <th>ວິຊາ</th>
+            <th class="text-right">ຄະແນນລວມ</th>
+            <th class="text-center">ເກຣດ</th>
+            <th class="text-right" style="width:180px">ຈັດການ</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for subject in result.subjects %}
+          <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ subject.subject }}</td>
+            <td class="text-right">{{ subject.total_score }}</td>
+            <td class="text-center">{% if subject.grade %}<span class="badge badge-primary">{{ subject.grade }}</span>{% endif %}</td>
+            <td class="text-right">
+              <a href="{% url 'update_result' subject.pk %}" class="btn btn-sm btn-outline-primary"><i class="bx bx-edit"></i> ແກ້ໄຂ</a>
+              <a href="{% url 'delete_result' subject.pk %}" class="btn btn-sm btn-outline-danger"
+                 data-name="{{ result.student }} · {{ subject.subject }}"><i class="bx bx-trash"></i> ລົບ</a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
   </div>
+</div>
+{% empty %}
+<div class="card">
+  <div class="card-body table-empty"><i class="bx bx-folder-open"></i>ຍັງບໍ່ມີຄະແນນທີ່ບັນທຶກ</div>
 </div>
 {% endfor %}
 {% endblock fullcard %}

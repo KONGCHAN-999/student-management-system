@@ -1,26 +1,12 @@
 {% extends 'base.html' %}
 
-{% block content-header %}
-<div class="card-header">
-  <div style="display: flex; justify-content: space-between;">
-    <a class="btn btn-secondary" style="display: flex; align-items: center; gap: 3px;"
-      href="{% url 'staff-detail' object.id %}">
-      <i class='bx bx-chevron-left'></i>
-      ຍ້ອນກັບ
-    </a>
-    <div style="font-size: 20px;">ລົບຂໍ້ມູນພະນັກງານ</div>
-    <div></div>
-  </div>
+{% block title %}{% url 'staff-detail' object.pk as cancel_url %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="{{ cancel_url }}"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
 </div>
-{% endblock content-header %}
+{% endblock title %}
 
-{% block content %}
-<div class="container mt-4">
-  <form method="post">
-    {% csrf_token %}
-    <p>ທ່ານແນ່ໃຈວ່າຈະລົບຂໍ້ມູນ "{{ object }}"?</p>
-    <button type="submit" class="btn btn-danger">ລົບ</button>
-    <a href="{% url 'staff-detail' object.id %}" class="btn btn-secondary">ຍົກເລີກ</a>
-  </form>
-</div>
+{% block content %}{% url 'staff-detail' object.pk as cancel_url %}
+{% include 'includes/confirm_delete.html' with name=object cancel_url=cancel_url %}
 {% endblock content %}

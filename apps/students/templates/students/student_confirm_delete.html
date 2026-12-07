@@ -1,23 +1,12 @@
 {% extends 'base.html' %}
 
-
-{% block title %}
+{% block title %}{% url 'student-detail' object.pk as cancel_url %}
+<div class="title-row">
+  <a class="btn btn-light btn-back" href="{{ cancel_url }}"><i class="bx bx-chevron-left"></i> ຍ້ອນກັບ</a>
+  <div>ຢືນຍັນການລົບ</div>
+</div>
 {% endblock title %}
 
-
-{% block content %}
-
-<form action="" method="POST">
-  {% csrf_token %}
-
-  <div class="alert">
-    <p>ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບ "{{ object }}"?</p>
-    <p>All contents attached to this student will be deleted</p>
-  </div>
-
-  <input type="submit" class="btn btn-primary" value="Confirm">
-
-</form>
-
-
+{% block content %}{% url 'student-detail' object.pk as cancel_url %}
+{% include 'includes/confirm_delete.html' with name=object cancel_url=cancel_url note="ຂໍ້ມູນທີ່ກ່ຽວຂ້ອງກັບນັກສຶກສາຄົນນີ້ຈະຖືກລົບນຳ." %}
 {% endblock content %}

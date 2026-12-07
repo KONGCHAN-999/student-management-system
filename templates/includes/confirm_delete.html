@@ -1,0 +1,11 @@
+{# Usage: {% include 'includes/confirm_delete.html' with name=object cancel_url=url note="..." %} #}
+<div class="confirm-box">
+  <div class="confirm-icon"><i class="bx bx-trash"></i></div>
+  <h4>ລົບຂໍ້ມູນນີ້ບໍ?</h4>
+  <p>ທ່ານກຳລັງຈະລົບ <strong>"{{ name }}"</strong>.<br>{{ note|default:"ເມື່ອລົບແລ້ວຈະບໍ່ສາມາດກູ້ຄືນໄດ້." }}</p>
+  <form method="post" class="form-actions">
+    {% csrf_token %}
+    <a href="{{ cancel_url|default:'javascript:history.back()' }}" class="btn btn-light px-4">ຍົກເລີກ</a>
+    <button type="submit" class="btn btn-danger px-4"><i class="bx bx-trash"></i> ແມ່ນແລ້ວ, ລົບ</button>
+  </form>
+</div>

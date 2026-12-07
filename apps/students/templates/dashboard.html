@@ -1,91 +1,116 @@
-<!-- templates/dashboard.html -->
 {% extends 'base.html' %}
 
-{% block title %}
-    Dashboard
-{% endblock title %}
+{% block title %}{% endblock title %}
 
-{% block content %}
-<div class="container mt-4">
-    <!-- Summary Cards -->
-    <div class="row">
-        <div class="col-md-4 mb-4">
-            <div class="card text-white bg-primary shadow">
-                <div class="card-header">ນັກຮຽນທັງໝົດ</div>
-                <div class="card-body">
-                    <h5 class="card-title display-4">{{ total_students }}</h5>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card text-white bg-success shadow">
-                <div class="card-header">ວິຊາທັງໝົດ</div>
-                <div class="card-body">
-                    <h5 class="card-title display-4">{{ total_subject }}</h5>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card text-white bg-info shadow">
-                <div class="card-header">ອາຈານທັງໝົດ</div>
-                <div class="card-body">
-                    <h5 class="card-title display-4">{{ total_teachers }}</h5>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Recent Results Table -->
-    <div class="card shadow">
-        <div class="card-header">
-            <h5>Recent Results</h5>
-        </div>
-        <div class="card-body">
-            <table class="table table-striped table-hover">
-                <thead class="thead-light">
-                    <tr>
-                        <th>Student</th>
-                        <th>Session</th>
-                        <th>Term</th>
-                        <th>Subject</th>
-                        <th>Total Score</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {% for result in recent_results %}
-                        <tr>
-                            <td>{{ result.student }}</td>
-                            <td>{{ result.session }}</td>
-                            <td>{{ result.term }}</td>
-                            <td>{{ result.subject }}</td>
-                            <td>{{ result.total_score }}</td>
-                        </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        </div>
-    </div>
+{% block fullcard %}
+<div class="welcome">
+  <div>
+    <h2>ສະບາຍດີ, {{ request.user.get_full_name|default:request.user.get_username }} 👋</h2>
+    <p>{% now "d/m/Y" %}{% if current_session %} · ສົກຮຽນ {{ current_session }}{% endif %}</p>
+  </div>
+  <div class="d-flex flex-wrap" style="gap:8px">
+    <a href="{% url 'student_search' %}" class="btn btn-light"><i class="bx bx-edit"></i> ລົງທະບຽນຮຽນ</a>
+    <a href="{% url 'student-create' %}" class="btn btn-ghost"><i class="bx bx-user-plus"></i> ເພີ່ມນັກສຶກສາ</a>
+  </div>
 </div>
 
-<style>
-    .card {
-        border-radius: 10px;
-    }
-    .card-header {
-        font-weight: bold;
-    }
-    .card-body h5 {
-        font-size: 2rem;
-        font-weight: bold;
-    }
-    .table-striped tbody tr:nth-of-type(odd) {
-        background-color: rgba(0, 0, 0, 0.05);
-    }
-    .table-hover tbody tr:hover {
-        background-color: rgba(0, 0, 0, 0.1);
-    }
-    .shadow {
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    }
-</style>
-{% endblock content %}
+<div class="row">
+  <div class="col-sm-6 col-xl-3 mb-4">
+    <a href="{% url 'student-list' %}" class="stat-card">
+      <div class="stat-icon blue"><i class="bx bxs-graduation"></i></div>
+      <div>
+        <div class="stat-label">ນັກສຶກສາທັງໝົດ</div>
+        <div class="stat-value">{{ total_students }}</div>
+      </div>
+    </a>
+  </div>
+  <div class="col-sm-6 col-xl-3 mb-4">
+    <a href="{% url 'teacher-list' %}" class="stat-card">
+      <div class="stat-icon violet"><i class="bx bx-chalkboard"></i></div>
+      <div>
+        <div class="stat-label">ອາຈານທັງໝົດ</div>
+        <div class="stat-value">{{ total_teachers }}</div>
+      </div>
+    </a>
+  </div>
+  <div class="col-sm-6 col-xl-3 mb-4">
+    <a href="{% url 'subjects' %}" class="stat-card">
+      <div class="stat-icon green"><i class="bx bx-book-open"></i></div>
+      <div>
+        <div class="stat-label">ວິຊາທັງໝົດ</div>
+        <div class="stat-value">{{ total_subject }}</div>
+      </div>
+    </a>
+  </div>
+  <div class="col-sm-6 col-xl-3 mb-4">
+    <a href="{% url 'student_results' %}" class="stat-card">
+      <div class="stat-icon amber"><i class="bx bx-spreadsheet"></i></div>
+      <div>
+        <div class="stat-label">ຄະແນນທີ່ບັນທຶກແລ້ວ</div>
+        <div class="stat-value">{{ total_results }}</div>
+      </div>
+    </a>
+  </div>
+</div>
+
+<h3 class="section-title">ວຽກທີ່ໃຊ້ເລື້ອຍໆ</h3>
+<div class="row mb-2">
+  <div class="col-6 col-lg-3 mb-4">
+    <a href="{% url 'student_search' %}" class="quick-action">
+      <i class="bx bx-edit"></i>
+      <div><strong>ລົງທະບຽນຮຽນ</strong><br><span>ລົງທະບຽນນັກສຶກສາເຂົ້າຫ້ອງ</span></div>
+    </a>
+  </div>
+  <div class="col-6 col-lg-3 mb-4">
+    <a href="{% url 'payment_list' %}" class="quick-action">
+      <i class="bx bx-wallet"></i>
+      <div><strong>ຊຳລະຄ່າຮຽນ</strong><br><span>ເບິ່ງ ແລະ ບັນທຶກການຈ່າຍ</span></div>
+    </a>
+  </div>
+  <div class="col-6 col-lg-3 mb-4">
+    <a href="{% url 'student_results' %}" class="quick-action">
+      <i class="bx bx-spreadsheet"></i>
+      <div><strong>ບັນທຶກຄະແນນ</strong><br><span>ໃສ່ຄະແນນຕາມວິຊາ</span></div>
+    </a>
+  </div>
+  <div class="col-6 col-lg-3 mb-4">
+    <a href="{% url 'report_notpay' %}" class="quick-action">
+      <i class="bx bx-error-circle"></i>
+      <div><strong>ຄ້າງຈ່າຍຄ່າຮຽນ</strong><br><span>ລາຍງານຜູ້ທີ່ຍັງບໍ່ຈ່າຍ</span></div>
+    </a>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h3 class="card-title">ຄະແນນທີ່ບັນທຶກລ່າສຸດ</h3>
+    <a href="{% url 'student_results' %}" class="btn btn-sm btn-light">ເບິ່ງທັງໝົດ <i class="bx bx-chevron-right"></i></a>
+  </div>
+  <div class="card-body p-0">
+    <div class="table-responsive border-0 rounded-0">
+      <table class="table table-hover no-datatable">
+        <thead>
+          <tr>
+            <th>ນັກສຶກສາ</th>
+            <th>ສົກຮຽນ</th>
+            <th>ພາກຮຽນ</th>
+            <th>ວິຊາ</th>
+            <th class="text-right">ຄະແນນລວມ</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for result in recent_results %}
+          <tr>
+            <td class="font-weight-500">{{ result.student }}</td>
+            <td>{{ result.session }}</td>
+            <td>{{ result.term }}</td>
+            <td>{{ result.subject }}</td>
+            <td class="text-right"><span class="badge badge-primary">{{ result.total_score }}</span></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock fullcard %}

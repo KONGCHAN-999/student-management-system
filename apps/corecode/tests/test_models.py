@@ -5,6 +5,7 @@ from apps.corecode.models import (
     AcademicTerm,
     SiteConfig,
     Subject,
+    Year,
 )
 
 
@@ -22,11 +23,13 @@ class AcademicSessionTest(TestCase):
 
 class AcademicTermTest(TestCase):
     def test_academicterm(self):
-        term = AcademicTerm.objects.create(name="test Term", current=True)
+        term = AcademicTerm.objects.create(name="test Term")
         self.assertEqual(str(term), "test Term")
 
 
 class SubjectTest(TestCase):
     def test_subject(self):
-        subject = Subject.objects.create(name="a_subject")
+        subject = Subject.objects.create(
+            name="a_subject", subjectcode="SUB1", year=Year.objects.create(name="Y1")
+        )
         self.assertEqual(str(subject), "a_subject")

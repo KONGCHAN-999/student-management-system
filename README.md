@@ -37,7 +37,7 @@ Python 3.13 · Django 5.0 · SQLite · AdminLTE 3 (Bootstrap 4) · jQuery DataTa
 ## Getting started
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/KONGCHAN-999/student-management-system.git
 cd student-management-system
 
 python -m venv venv
